@@ -8,11 +8,18 @@
 |---|---|
 | 금지 목록(`qwen38-flash-next.foreign.ids.json`) | Unsloth `Qwen3.8-Flash-Next` GGUF에서 생성. 어휘 248,320개 중 96,037개. Strata 팩의 토크나이저로 만든 목록과 같음을 확인 |
 | 프록시의 `--ids-file`, 실행기, 점검 스크립트 | llama.cpp 서버(Qwen4-35B-A3B, 같은 금지 목록)를 상대로 동작 확인 |
-| Basalt에서의 동작 | **확인하지 않음.** 이 묶음을 만든 PC는 Basalt를 실행할 수 없음 |
-| `.basalt` 팩의 어휘가 GGUF 어휘와 같은지 | **확인하지 않음.** `check_basalt.py`가 대조함 |
-| `run-basalt-ko.bat` | **실행해 보지 않음.** Basalt의 윈도우 실행 파일 경로와 포트는 추정값 |
+| Basalt에서의 동작 | **DGX Spark에서 확인.** Basalt v0.6.2(리눅스 arm64) + `Qwen3.8-FN-UD-Q4_K_XL.basalt`. 프록시 경유로 한자 0자, 스트리밍과 도구 호출 동작 |
+| `.basalt` 팩의 어휘가 GGUF 어휘와 같은지 | **확인.** `Qwen3.8-FN-UD-Q4_K_XL.basalt`에서 꺼낸 어휘로 만든 목록이 이 목록과 96,037개 전부 같음. 다른 팩(NVFP4 등)은 확인하지 않음 |
+| 프록시 옵션 | **`--messages-mode translate --bias-format object`** (실행기의 기본값). Basalt 0.6.2는 `logit_bias`를 `/v1/chat/completions`에서 객체 형식으로만 받음 |
+| `run-basalt-ko.bat` | **실행해 보지 않음.** 실행 파일 경로(`bin\basalt.exe`)와 기본 포트(8080)는 윈도우 배포본과 문서에서 확인 |
+| 윈도우에서의 동작 | **확인하지 않음** |
 
-Basalt 문서에는 요청에서 `logit_bias`를 읽는다고 되어 있지만 형식과 `/v1/messages` 지원 여부는 적혀 있지 않습니다. 그래서 적용 전에 `check_basalt.py`로 직접 확인하는 순서로 되어 있습니다. DGX Spark에서 검증한 결과가 있으면 같은 폴더의 `RESULTS-basalt.md`를 먼저 보세요.
+검증 내용과 설치에서 알게 된 것은 같은 폴더의 [RESULTS-basalt.md](RESULTS-basalt.md)에 있습니다. Basalt 버전이나 팩이 다르면 적용 전에 `check_basalt.py`로 다시 확인하세요.
+
+**주의 두 가지**
+
+- Basalt를 `--parallel`(병렬 슬롯)로 띄우면 서버가 `logit_bias`를 거부합니다. 이 필터는 병렬 슬롯을 끈 상태에서만 쓸 수 있습니다.
+- `/v1/messages` 요청은 프록시가 chat 형식으로 바꿔 보냅니다. 텍스트, 이미지, 도구 호출, thinking 블록은 다루지만 그 밖의 필드(`thinking` 설정 등)는 넘기지 않습니다.
 
 ## 파일
 
@@ -48,8 +55,8 @@ Basalt 문서에는 요청에서 `logit_bias`를 읽는다고 되어 있지만 �
 
    - `2. 어휘 대조`가 전부 일치해야 합니다. 불일치가 있으면 이 금지 목록을 쓰지 마세요.
    - `3. logit_bias 적용`에서 `none`은 한자가 나오고 `pairs`나 `object`는 0자여야 합니다.
-   - `4. 결론`이 권하는 `--messages-mode`와 `--bias-format`을 적어 둡니다.
-4. **bat 수정.** `run-basalt-ko.bat` 위쪽의 `BASALT_DIR`, `BASALT_ARGS`, `BASALT_PORT`, `KO_PORT`를 이 PC에 맞게 고칩니다. 점검이 기본값(`inject`, `pairs`)과 다른 값을 권했으면 실행 전에 `set KO_MESSAGES_MODE=translate`나 `set KO_BIAS_FORMAT=object`를 줍니다. bat은 영문만 들어 있어 인코딩 걱정 없이 고칠 수 있습니다.
+   - `4. 결론`이 `--messages-mode translate --bias-format object`를 권하면 실행기의 기본값과 같으니 그대로 쓰면 됩니다. Basalt 0.6.2에서는 `chat pairs`가 HTTP 400, `messages`의 세 줄이 모두 한자가 나오는 것이 정상입니다.
+4. **bat 수정.** `run-basalt-ko.bat` 위쪽의 `BASALT_DIR`, `BASALT_ARGS`, `BASALT_PORT`, `KO_PORT`를 이 PC에 맞게 고칩니다. 점검이 기본값(`translate`, `object`)과 다른 값을 권했으면 실행 전에 `set KO_MESSAGES_MODE=inject`나 `set KO_BIAS_FORMAT=pairs`를 줍니다. bat은 영문만 들어 있어 인코딩 걱정 없이 고칠 수 있습니다.
 5. **실행과 확인.** `run-basalt-ko.bat`으로 띄우고 프록시 포트로 요청을 보냅니다. 응답 헤더에 `X-Ko-Filter: on`이 있으면 필터가 걸린 것입니다.
 
    ```
@@ -67,7 +74,9 @@ Basalt 문서에는 요청에서 `logit_bias`를 읽는다고 되어 있지만 �
 | 증상 | 확인할 것 |
 |---|---|
 | 점검에서 `logit_bias가 적용된 조합이 없습니다` | 이 Basalt 버전은 이 방식으로 막을 수 없음. 결과 파일(`check_basalt.json`)의 오류 문구를 기록 |
-| 점검에서 HTTP 400 | 오류 문구 확인. `model` 값이 문제면 `--model 이름`으로 서버가 받는 이름을 지정 |
+| 점검의 `chat pairs`만 HTTP 400 | 정상. Basalt는 객체 형식만 받음 |
+| 프록시 경유 요청이 HTTP 400 (`not supported with parallel slots`) | Basalt를 `--parallel` 없이 띄워야 함 |
+| 점검의 다른 줄에서 HTTP 400 | 오류 문구 확인. `model` 값이 문제면 `--model 이름`으로 서버가 받는 이름을 지정 |
 | 점검에서 HTTP 401 | `BASALT_API_KEY` 환경변수 |
 | `어휘 대조: 확인 불가` | 서버에 `/detokenize`, `/tokenize`가 없거나 형식이 다름. 3번 항목 결과로 판단하되 어휘는 미확인으로 기록 |
 | bat이 `not found`로 끝남 | `BASALT_DIR`. 실행 파일이 `bin\basalt.exe`가 아니면 bat의 `BASALT_EXE` 줄도 수정 |
@@ -78,5 +87,5 @@ Basalt 문서에는 요청에서 `logit_bias`를 읽는다고 되어 있지만 �
 - 한자가 막힌 자리에 영어 조각(`전happy`)이나 한글 반복 표기(`인(인)`)가 남을 수 있습니다.
 - 필터가 켜진 동안은 중국어·일본어 출력이 불가능합니다.
 - 생각(reasoning) 구간도 함께 막힙니다.
-- 요청마다 금지 목록(약 1.3MB)이 붙습니다. llama.cpp와 Strata에서는 속도 저하가 2~5%였고, Basalt에서는 측정하지 않았습니다.
+- 요청마다 금지 목록(약 1.3MB)이 붙습니다. llama.cpp와 Strata에서는 속도 저하가 2~5%였습니다. Basalt에서는 1회 측정에서 차이가 오차 범위였습니다(필터 없음 55.4, 프록시 52.1 ~ 56.0 tok/s).
 - Qwen3.8-Flash-Next 전용 목록입니다. 다른 모델에는 그 모델의 어휘로 만든 목록이 필요합니다.

@@ -10,8 +10,8 @@
 
 환경변수:
   KO_FILTER=0            프록시 없이 Basalt 만 띄운다.
-  KO_MESSAGES_MODE=...   /v1/messages 처리 방식. 기본 inject. check_basalt.py 가 translate 를 권하면 바꾼다.
-  KO_BIAS_FORMAT=...     logit_bias 형식. 기본 pairs. check_basalt.py 가 object 를 권하면 바꾼다.
+  KO_MESSAGES_MODE=...   /v1/messages 처리 방식. 기본 translate (Basalt 0.6.2 는 /v1/messages 의 logit_bias 를 무시함).
+  KO_BIAS_FORMAT=...     logit_bias 형식. 기본 object (Basalt 0.6.2 는 쌍 배열 형식을 400 으로 거부함).
 """
 import argparse
 import os
@@ -54,8 +54,8 @@ def main():
     if not os.path.isfile(args.ids_file):
         sys.exit("오류: 금지 목록 파일이 없습니다: %s" % args.ids_file)
     proxy_cmd = [sys.executable, find_proxy(), "--ids-file", args.ids_file,
-                 "--messages-mode", os.environ.get("KO_MESSAGES_MODE") or "inject",
-                 "--bias-format", os.environ.get("KO_BIAS_FORMAT") or "pairs",
+                 "--messages-mode", os.environ.get("KO_MESSAGES_MODE") or "translate",
+                 "--bias-format", os.environ.get("KO_BIAS_FORMAT") or "object",
                  "--listen-host", args.listen_host, "--listen-port", str(args.listen_port),
                  "--upstream-host", args.upstream_host, "--upstream-port", str(args.upstream_port)]
     print("[ko-filter] 클라이언트 주소: http://%s:%d  (Basalt 서버는 포트 %d, 직접 접속하면 필터 없음)"

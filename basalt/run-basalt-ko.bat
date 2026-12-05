@@ -3,8 +3,8 @@ setlocal
 rem Basalt + ko-filter proxy launcher. Edit the four values below for this PC.
 rem Clients must connect to KO_PORT. BASALT_PORT must match the port Basalt listens on.
 rem   set KO_FILTER=0            run Basalt only (no filter)
-rem   set KO_MESSAGES_MODE=...   inject (default) or translate
-rem   set KO_BIAS_FORMAT=...     pairs (default) or object
+rem   set KO_MESSAGES_MODE=...   translate (default, verified on Basalt 0.6.2) or inject
+rem   set KO_BIAS_FORMAT=...     object (default, verified on Basalt 0.6.2) or pairs
 rem Details: README-basalt.md
 set "BASALT_DIR=C:\basalt"
 set "BASALT_ARGS=serve --config basalt_config.json"
