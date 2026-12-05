@@ -6,6 +6,7 @@ llama.cpp(`llama-server`)로 Qwen 계열 모델을 돌릴 때 **한국어 답변
 - 파이썬 파일 하나입니다(표준 라이브러리 + `gguf` 패키지).
 - 프록시만 빼면 원래대로 돌아갑니다.
 - Claude Code가 쓰는 `/v1/messages`(Anthropic 형식)에서도 동작합니다.
+- llama.cpp와 Strata 두 엔진에서 확인했습니다.
 
 [아카라이브 글](https://arca.live/b/alpaca/190849269)의 `qwen38-fn-ko-output`(Strata 엔진, 리눅스 + CUDA 전용)과 같은 발상을 llama.cpp + 윈도우 환경에서 쓸 수 있게 만든 것입니다.
 
@@ -43,7 +44,24 @@ Qwen4-35B-A3B 어휘(248,320개) 기준 금지 토큰 수:
 
 스트리밍, 도구 호출, 도구 결과가 포함된 다중 턴도 프록시 경유로 정상 동작했습니다.
 
+### Strata (DGX Spark)
+
+환경: NVIDIA DGX Spark, Strata 0.2.25, `--ban foreign`, 한국어 질문 6개, 조건당 1회 실행.
+
+| 모델 | 조건 | 한자 수 | 다른 문자 | 속도 |
+|---|---|---|---|---|
+| Qwen3.8-Flash-Next (UD-IQ4_XS) | 필터 없음 | 69자 | 0자 | 56.2 tok/s |
+| Qwen3.8-Flash-Next (UD-IQ4_XS) | 필터 적용 | 0자 | 0자 | 54.4 tok/s |
+| Qwen4-35B-A3B (UD-Q4_K_XL) | 필터 없음 | 522자 | 11자 | 81.1 tok/s |
+| Qwen4-35B-A3B (UD-Q4_K_XL) | 필터 적용 | 0자 | 0자 | 77.4 tok/s |
+
+- Strata는 `/v1/messages`에서도 `logit_bias`를 받으므로 형식 변환 없이 금지 목록만 붙입니다(`--messages-mode inject`).
+- Qwen 4는 Strata가 공식 지원하지 않아 실험용 구성에서 측정했습니다.
+- 기존 애드온(`qwen38-fn-ko-output`)과의 비교, 재현 명령, 실패한 시도는 [RESULTS-strata.md](RESULTS-strata.md)에 있습니다. 원자료는 `results` 폴더, 측정 스크립트는 `strata_eval.py`입니다.
+
 ## 사용법
+
+### llama.cpp
 
 ```
 pip install gguf
@@ -60,12 +78,24 @@ python ko_filter_proxy.py --model 모델.gguf --listen-port 8080 --upstream-port
 
 | 옵션 | 기본값 | 설명 |
 |---|---|---|
-| `--model` | (필수) | 어휘를 읽을 GGUF 경로 |
+| `--model` | | 어휘를 읽을 GGUF 경로. `--tokenizer`와 둘 중 하나를 지정 |
+| `--tokenizer` | | GGUF 대신 `vocab.json` / `tokenizer.json` 파일이나 그것이 든 폴더(Strata pack의 `tokenizer` 폴더). `gguf` 패키지 불필요 |
 | `--listen-host` / `--listen-port` | `127.0.0.1` / `8080` | 프록시가 받는 주소 |
 | `--upstream-host` / `--upstream-port` | `127.0.0.1` / `8081` | 실제 `llama-server` 주소 |
 | `--ban` | `foreign` | 금지할 문자 체계. `han`, `han,kana`, `han,kana,cyrillic` 등 |
-| `--no-translate` | 꺼짐 | `/v1/messages`를 변환 없이 전달(이 경로에는 필터 미적용) |
+| `--messages-mode` | `translate` | `/v1/messages` 처리. `translate`: chat 형식으로 변환(llama.cpp). `inject`: 변환 없이 금지 목록만 붙임(Strata). `pass`: 그대로 전달(필터 미적용) |
+| `--bias-format` | `pairs` | `pairs`: `[[id,false],...]`. `object`: `{"id":-100,...}`(OpenAI 표준) |
 | `--dump-ids` | | 금지 토큰 수만 출력하고 종료 |
+
+요청 본문에 `"ko_filter": "off"`를 넣으면 그 요청만 필터 없이 넘깁니다(번역처럼 한자가 필요한 경우).
+
+### Strata
+
+Strata를 내부 포트로 띄우고 프록시가 원래 포트를 받게 합니다.
+
+```
+python3 ko_filter_proxy.py --tokenizer /path/to/pack/tokenizer --messages-mode inject --listen-port 8080 --upstream-port 8081
+```
 
 ### 윈도우 배치 파일에 넣는 예
 
@@ -81,7 +111,9 @@ taskkill /fi "WINDOWTITLE eq ko-filter-proxy*" /t /f >nul 2>&1
 ## 한계
 
 - **로마자 대체**: 모델이 한자를 쓰려던 자리에 `하ikai`, `신분(신분)` 같은 어색한 로마자나 중복 표기가 가끔 남습니다. 한자는 사라지지만 문장이 완전히 매끈해지지는 않습니다.
-- **중국어·일본어 출력 불가**: 필터가 켜진 동안은 번역을 요청해도 한자·가나를 출력하지 못합니다. 필요하면 프록시를 거치지 않는 포트로 직접 요청하세요.
+- **중국어·일본어 출력 불가**: 필터가 켜진 동안은 번역을 요청해도 한자·가나를 출력하지 못합니다. 필요하면 요청에 `"ko_filter": "off"`를 넣거나 프록시를 거치지 않는 포트로 직접 요청하세요.
 - **생각(reasoning) 구간도 함께 막힙니다.**
 - `/v1/messages` 변환은 텍스트, 이미지, 도구 호출, thinking 블록을 다룹니다. 그 밖의 필드(`thinking` 설정 등)는 넘기지 않습니다. 요청을 해석하지 못하면 필터 없이 그대로 전달하고 로그를 남깁니다.
-- 한 가지 모델과 빌드에서만 시험했습니다. byte-level BPE(`gpt2` 방식) 토크나이저를 쓰는 다른 GGUF에서도 동작하도록 만들었지만 확인하지는 않았습니다.
+- **라틴 문자 혼입은 막지 못합니다.** Qwen 4는 필터와 무관하게 영어·베트남어 단어를 한글에 붙여 쓰는 경우가 있습니다(`거울처럼flat`).
+- 시험한 것은 llama.cpp b12977의 Qwen4-35B-A3B와 Strata 0.2.25의 Qwen 3.8 Flash-Next, Qwen4-35B-A3B입니다. byte-level BPE(`gpt2` 방식) 토크나이저를 쓰는 다른 모델에서도 동작하도록 만들었지만 확인하지는 않았습니다.
+- Strata용 옵션을 추가한 뒤의 프록시는 llama.cpp에서 금지 토큰 수(96,037개)만 다시 확인했고, 서버를 띄워 요청을 보내 보지는 않았습니다.

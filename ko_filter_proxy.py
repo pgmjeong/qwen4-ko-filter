@@ -5,10 +5,13 @@
 요청 JSON 에 "logit_bias": [[id, false], ...] 를 추가할 뿐이다.
 (false = 해당 토큰이 절대 뽑히지 않음)
 
-사용 예:
+사용 예 (llama.cpp):
   python ko_filter_proxy.py --model X.gguf --listen-port 8080 --upstream-port 8081
+사용 예 (Strata: pack 의 tokenizer 폴더에서 어휘를 읽고, /v1/messages 에는 변환 없이 바로 주입):
+  python ko_filter_proxy.py --tokenizer /path/to/pack/tokenizer --messages-mode inject \
+      --listen-port 8080 --upstream-port 8081
 
-표준 라이브러리 + gguf 패키지(어휘 읽기용, 캐시가 있으면 불필요)만 사용한다.
+표준 라이브러리만 사용한다. --model 로 GGUF 에서 어휘를 읽을 때만 gguf 패키지가 필요하다(캐시가 있으면 불필요).
 """
 import argparse
 import http.client
@@ -95,17 +98,51 @@ def gpt2_char_to_byte():
     return {chr(c): b for b, c in zip(bs, cs)}
 
 
-def find_banned_ids(model_path, ban):
-    from gguf import GGUFReader  # 지연 import: 캐시가 있으면 필요 없음
+def vocab_file(path):
+    """--tokenizer 값(폴더 또는 파일)에서 실제로 읽을 어휘 파일 경로."""
+    if os.path.isdir(path):
+        for name in ("vocab.json", "tokenizer.json"):
+            if os.path.exists(os.path.join(path, name)):
+                return os.path.join(path, name)
+        raise SystemExit("[ko-filter] %s 에 vocab.json 이나 tokenizer.json 이 없습니다" % path)
+    return path
+
+
+def read_json_vocab(path):
+    """vocab.json({토큰 문자열: id}) 또는 Hugging Face tokenizer.json 에서 (id 순 토큰 문자열 목록, byte-level 여부)."""
+    with open(path, encoding="utf-8") as f:
+        data = json.load(f)
+    byte_level = True
+    if isinstance(data.get("model"), dict) and isinstance(data["model"].get("vocab"), dict):   # tokenizer.json
+        vocab = dict(data["model"]["vocab"])
+        for t in data.get("added_tokens") or []:
+            vocab.setdefault(t["content"], t["id"])
+        byte_level = "ByteLevel" in json.dumps([data.get("pre_tokenizer"), data.get("decoder")])
+    else:                                                                                        # vocab.json
+        vocab = data
+    tokens = [""] * (max(vocab.values()) + 1)
+    for text, tid in vocab.items():
+        tokens[tid] = text
+    return tokens, byte_level
+
+
+def read_gguf_vocab(model_path):
+    from gguf import GGUFReader  # 지연 import: 캐시가 있거나 --tokenizer 를 쓰면 필요 없음
 
     reader = GGUFReader(model_path)
     tok_model = bytes(reader.fields["tokenizer.ggml.model"].parts[-1]).decode()
-    byte_level = tok_model == "gpt2"
-    c2b = gpt2_char_to_byte()
     field = reader.fields["tokenizer.ggml.tokens"]
+    return [bytes(field.parts[idx]).decode("utf-8", "replace") for idx in field.data], tok_model == "gpt2"
+
+
+def find_banned_ids(vocab_path, ban):
+    if vocab_path.lower().endswith(".json"):
+        tokens, byte_level = read_json_vocab(vocab_path)
+    else:
+        tokens, byte_level = read_gguf_vocab(vocab_path)
+    c2b = gpt2_char_to_byte()
     ids = []
-    for tid, idx in enumerate(field.data):
-        s = bytes(field.parts[idx]).decode("utf-8", "replace")
+    for tid, s in enumerate(tokens):
         if byte_level:
             try:
                 raw = bytes(c2b[ch] for ch in s)
@@ -126,13 +163,16 @@ def find_banned_ids(model_path, ban):
             if 0xE4 <= b <= 0xE9 and all(0x80 <= x <= 0xBF for x in tail[k + 1:]):
                 ids.append(tid)
                 break
-    return ids, len(field.data)
+    return ids, len(tokens)
 
 
 def load_banned_ids(model_path, ban, cache_dir):
     st = os.stat(model_path)
     tag = "foreign" if ban == set(ALL_SCRIPTS) else "+".join(sorted(ban))
-    name = "%s.%s.json" % (os.path.basename(model_path), tag)
+    base = os.path.basename(model_path)
+    if base.lower().endswith(".json"):   # pack 마다 vocab.json 이름이 같으므로 상위 폴더 이름을 붙인다
+        base = "-".join(os.path.abspath(model_path).replace("\\", "/").split("/")[-3:])
+    name = "%s.%s.json" % (base, tag)
     cache = os.path.join(cache_dir, name)
     if os.path.exists(cache):
         try:
@@ -391,9 +431,11 @@ class StreamTranslator:
 class Proxy(BaseHTTPRequestHandler):
     protocol_version = "HTTP/1.1"
     upstream = ("127.0.0.1", 8081)
-    bias_json = b"[]"  # 미리 직렬화해 둔 [[id,false],...]
+    bias_json = b"[]"  # 미리 직렬화해 둔 [[id,false],...] 또는 {"id":-100,...}
     verbose = False
-    translate = True  # /v1/messages 를 chat/completions 로 변환할지
+    # /v1/messages 처리: translate = chat/completions 로 변환(llama.cpp), inject = 그대로 두고 logit_bias 만 붙임(Strata),
+    # pass = 손대지 않고 전달(필터 없음)
+    messages_mode = "translate"
 
     def log_message(self, fmt, *args):
         if self.verbose:
@@ -407,6 +449,10 @@ class Proxy(BaseHTTPRequestHandler):
             return body, False
         if not isinstance(obj, dict) or "logit_bias" in obj:
             return body, False
+        if "ko_filter" in obj:   # 요청별 끄기: "ko_filter": "off" (또는 false). 이 필드는 upstream 에 넘기지 않는다.
+            off = obj.pop("ko_filter") in ("off", False)
+            if off:
+                return json.dumps(obj, ensure_ascii=False).encode("utf-8"), False
         head = json.dumps(obj, ensure_ascii=False).encode("utf-8")
         sep = b"" if head == b"{}" else b","
         return head[:-1] + sep + b'"logit_bias":' + self.bias_json + b"}", True
@@ -427,7 +473,7 @@ class Proxy(BaseHTTPRequestHandler):
         변환하지 않고 그대로 넘겨야 하면 False 를 돌려준다."""
         try:
             req = json.loads(body)
-            if not isinstance(req, dict):
+            if not isinstance(req, dict) or "logit_bias" in req or req.get("ko_filter") in ("off", False):
                 return False
             oai = anthropic_to_openai(req)
         except Exception as e:  # 예상 못 한 요청 형태: 원래 경로로 넘긴다(필터 없이)
@@ -502,11 +548,12 @@ class Proxy(BaseHTTPRequestHandler):
         length = int(self.headers.get("Content-Length") or 0)
         body = self.rfile.read(length) if length else b""
         path = self.path.split("?", 1)[0].rstrip("/")
-        if self.command == "POST" and path == "/v1/messages" and body and self.translate:
+        if self.command == "POST" and path == "/v1/messages" and body and self.messages_mode == "translate":
             if self._messages(body):
                 return
         injected = False
-        if self.command == "POST" and path in GEN_PATHS and body:
+        if self.command == "POST" and path in GEN_PATHS and body and not (
+                path == "/v1/messages" and self.messages_mode == "pass"):
             body, injected = self._inject(body)
 
         headers = {k: v for k, v in self.headers.items() if k.lower() not in HOP_HEADERS}
@@ -573,13 +620,17 @@ class Proxy(BaseHTTPRequestHandler):
 
 class Server(ThreadingHTTPServer):
     daemon_threads = True
-    allow_reuse_address = False
+    # 리눅스: 프록시를 끄고 바로 다시 켤 때 남은 연결(TIME_WAIT) 때문에 포트를 못 여는 일을 막는다.
+    # 윈도우에서는 SO_REUSEADDR 가 이미 열린 포트를 가로챌 수 있어 끈 채로 둔다.
+    allow_reuse_address = os.name != "nt"
     request_queue_size = 64
 
 
 def main():
     ap = argparse.ArgumentParser(description="llama-server 한자 혼입 억제 프록시")
-    ap.add_argument("--model", required=True, help="GGUF 경로 (분할 파일이면 00001 번)")
+    ap.add_argument("--model", help="어휘를 읽을 GGUF 경로 (분할 파일이면 00001 번). gguf 패키지 필요")
+    ap.add_argument("--tokenizer", help="GGUF 대신 어휘를 읽을 곳: vocab.json / tokenizer.json 파일, 또는 그것이 든 폴더 "
+                                        "(Strata pack 의 tokenizer 폴더)")
     ap.add_argument("--listen-host", default="127.0.0.1")
     ap.add_argument("--listen-port", type=int, default=8080)
     ap.add_argument("--upstream-host", default="127.0.0.1")
@@ -588,21 +639,31 @@ def main():
                     help="금지할 문자 체계(쉼표 구분). foreign = 한글·라틴·그리스 외 전부. 가능: " + ", ".join(ALL_SCRIPTS))
     ap.add_argument("--cache-dir", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "ko_filter_cache"))
     ap.add_argument("--dump-ids", action="store_true", help="금지 토큰 수만 출력하고 종료")
-    ap.add_argument("--no-translate", action="store_true",
-                    help="/v1/messages 를 변환하지 않고 그대로 전달 (이 경로에는 필터가 적용되지 않음)")
+    ap.add_argument("--messages-mode", choices=["translate", "inject", "pass"], default="translate",
+                    help="/v1/messages 처리. translate(기본): /v1/chat/completions 로 변환해 보냄 (llama.cpp 는 /v1/messages 의 "
+                         "logit_bias 를 버림). inject: 변환 없이 logit_bias 만 붙임 (Strata 는 /v1/messages 에서도 받음). "
+                         "pass: 그대로 전달 (이 경로에는 필터 미적용)")
+    ap.add_argument("--no-translate", action="store_true", help="--messages-mode pass 와 같음 (이전 버전 호환)")
+    ap.add_argument("--bias-format", choices=["pairs", "object"], default="pairs",
+                    help="logit_bias 형식. pairs(기본): [[id,false],...] (llama.cpp, Strata). object: {\"id\":-100,...} (OpenAI 표준, Strata)")
     ap.add_argument("--verbose", action="store_true")
     args = ap.parse_args()
 
+    if bool(args.model) == bool(args.tokenizer):
+        ap.error("--model 과 --tokenizer 중 하나만 지정하세요")
     ban = parse_ban(args.ban)
-    ids, vocab, cached = load_banned_ids(args.model, ban, args.cache_dir)
+    ids, vocab, cached = load_banned_ids(args.model or vocab_file(args.tokenizer), ban, args.cache_dir)
     print("[ko-filter] 어휘 %d 개 중 금지 토큰 %d 개 (%s, 대상: %s)" % (vocab, len(ids), "캐시" if cached else "새로 분석", args.ban))
     if args.dump_ids:
         return 0
 
     Proxy.upstream = (args.upstream_host, args.upstream_port)
-    Proxy.bias_json = ("[" + ",".join("[%d,false]" % i for i in ids) + "]").encode("ascii")
+    if args.bias_format == "object":
+        Proxy.bias_json = ("{" + ",".join('"%d":-100' % i for i in ids) + "}").encode("ascii")
+    else:
+        Proxy.bias_json = ("[" + ",".join("[%d,false]" % i for i in ids) + "]").encode("ascii")
     Proxy.verbose = args.verbose
-    Proxy.translate = not args.no_translate
+    Proxy.messages_mode = "pass" if args.no_translate else args.messages_mode
     try:
         srv = Server((args.listen_host, args.listen_port), Proxy)
     except OSError as e:
