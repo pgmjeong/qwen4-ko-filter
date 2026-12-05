@@ -135,21 +135,31 @@ def read_gguf_vocab(model_path):
     return [bytes(field.parts[idx]).decode("utf-8", "replace") for idx in field.data], tok_model == "gpt2"
 
 
-def find_banned_ids(vocab_path, ban):
+def token_bytes(vocab_path):
+    """id 순으로 각 토큰의 원래 바이트열. <|im_start|> 같은 특수 토큰은 None."""
     if vocab_path.lower().endswith(".json"):
         tokens, byte_level = read_json_vocab(vocab_path)
     else:
         tokens, byte_level = read_gguf_vocab(vocab_path)
     c2b = gpt2_char_to_byte()
-    ids = []
-    for tid, s in enumerate(tokens):
+    out = []
+    for s in tokens:
         if byte_level:
             try:
-                raw = bytes(c2b[ch] for ch in s)
+                out.append(bytes(c2b[ch] for ch in s))
             except KeyError:
-                continue  # <|im_start|> 같은 특수 토큰
+                out.append(None)
         else:
-            raw = s.replace("▁", " ").encode("utf-8")
+            out.append(s.replace("▁", " ").encode("utf-8"))
+    return out
+
+
+def find_banned_ids(vocab_path, ban, raws=None):
+    raws = token_bytes(vocab_path) if raws is None else raws
+    ids = []
+    for tid, raw in enumerate(raws):
+        if raw is None:
+            continue
         text = raw.decode("utf-8", "ignore")
         if any(char_script(ch) in ban for ch in text):
             ids.append(tid)
@@ -163,7 +173,45 @@ def find_banned_ids(vocab_path, ban):
             if 0xE4 <= b <= 0xE9 and all(0x80 <= x <= 0xBF for x in tail[k + 1:]):
                 ids.append(tid)
                 break
-    return ids, len(tokens)
+    return ids, len(raws)
+
+
+def export_ids(vocab_path, ban, ban_spec, out_path, n_probe=40):
+    """금지 목록을 어휘 파일 없이 쓸 수 있는 JSON 으로 저장한다 (--ids-file 로 읽음).
+
+    probes 는 [id, 그 토큰의 글자] 표본이다. 다른 엔진의 /detokenize 결과와 맞춰 보면
+    이 목록을 만든 어휘와 실제로 돌아가는 모델의 어휘가 같은지 확인할 수 있다.
+    """
+    raws = token_bytes(vocab_path)
+    ids, vocab = find_banned_ids(vocab_path, ban, raws)
+    banned = set(ids)
+
+    def whole(i):   # 온전한 UTF-8 이고 눈에 보이는 글자가 있는 토큰만 표본으로 쓴다
+        try:
+            return raws[i] is not None and raws[i].decode("utf-8").strip() != ""
+        except UnicodeDecodeError:
+            return False
+
+    def sample(pool):
+        pool = [i for i in pool if whole(i)]
+        step = max(len(pool) // n_probe, 1)
+        return [[i, raws[i].decode("utf-8")] for i in pool[::step][:n_probe]]
+
+    data = {"source": os.path.basename(vocab_path), "ban": ban_spec, "vocab": vocab,
+            "probes_banned": sample(ids),
+            "probes_allowed": sample([i for i in range(vocab) if i not in banned]),
+            "ids": ids}
+    with open(out_path, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False)
+    return len(ids), vocab
+
+
+def read_ids_file(path):
+    with open(path, encoding="utf-8") as f:
+        data = json.load(f)
+    if isinstance(data, list):
+        return [int(i) for i in data], 0
+    return [int(i) for i in data["ids"]], int(data.get("vocab") or 0)
 
 
 def load_banned_ids(model_path, ban, cache_dir):
@@ -631,6 +679,9 @@ def main():
     ap.add_argument("--model", help="어휘를 읽을 GGUF 경로 (분할 파일이면 00001 번). gguf 패키지 필요")
     ap.add_argument("--tokenizer", help="GGUF 대신 어휘를 읽을 곳: vocab.json / tokenizer.json 파일, 또는 그것이 든 폴더 "
                                         "(Strata pack 의 tokenizer 폴더)")
+    ap.add_argument("--ids-file", help="--export-ids 로 만든 금지 목록 JSON. 어휘 파일 없이 쓸 때 (예: Basalt 의 .basalt 팩). "
+                                       "--ban 은 무시됨")
+    ap.add_argument("--export-ids", metavar="PATH", help="금지 목록을 PATH 에 저장하고 종료 (--model 또는 --tokenizer 필요)")
     ap.add_argument("--listen-host", default="127.0.0.1")
     ap.add_argument("--listen-port", type=int, default=8080)
     ap.add_argument("--upstream-host", default="127.0.0.1")
@@ -649,11 +700,26 @@ def main():
     ap.add_argument("--verbose", action="store_true")
     args = ap.parse_args()
 
-    if bool(args.model) == bool(args.tokenizer):
-        ap.error("--model 과 --tokenizer 중 하나만 지정하세요")
-    ban = parse_ban(args.ban)
-    ids, vocab, cached = load_banned_ids(args.model or vocab_file(args.tokenizer), ban, args.cache_dir)
-    print("[ko-filter] 어휘 %d 개 중 금지 토큰 %d 개 (%s, 대상: %s)" % (vocab, len(ids), "캐시" if cached else "새로 분석", args.ban))
+    if sum(bool(x) for x in (args.model, args.tokenizer, args.ids_file)) != 1:
+        ap.error("--model, --tokenizer, --ids-file 중 하나만 지정하세요")
+    if args.ids_file:
+        if args.export_ids:
+            ap.error("--export-ids 는 --model 또는 --tokenizer 와 함께 쓰세요")
+        try:
+            ids, vocab = read_ids_file(args.ids_file)
+        except (OSError, ValueError, KeyError, TypeError) as e:
+            print("[ko-filter] 금지 목록 파일을 읽지 못했습니다: %s (%s)" % (args.ids_file, e))
+            return 1
+        print("[ko-filter] 금지 토큰 %d 개 (목록 파일: %s, 어휘 %d 개 기준)" % (len(ids), os.path.basename(args.ids_file), vocab))
+    else:
+        ban = parse_ban(args.ban)
+        source = args.model or vocab_file(args.tokenizer)
+        if args.export_ids:
+            n, vocab = export_ids(source, ban, args.ban, args.export_ids)
+            print("[ko-filter] 어휘 %d 개 중 금지 토큰 %d 개를 %s 에 저장했습니다 (대상: %s)" % (vocab, n, args.export_ids, args.ban))
+            return 0
+        ids, vocab, cached = load_banned_ids(source, ban, args.cache_dir)
+        print("[ko-filter] 어휘 %d 개 중 금지 토큰 %d 개 (%s, 대상: %s)" % (vocab, len(ids), "캐시" if cached else "새로 분석", args.ban))
     if args.dump_ids:
         return 0
 

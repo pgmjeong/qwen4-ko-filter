@@ -114,6 +114,17 @@ Strata를 내부 포트로 띄우고 프록시가 원래 포트를 받게 합니
 python3 ko_filter_proxy.py --tokenizer /path/to/pack/tokenizer --messages-mode inject --listen-port 8080 --upstream-port 8081
 ```
 
+### Basalt (미검증)
+
+Basalt의 `.basalt` 팩은 어휘를 직접 읽을 수 없어서, GGUF에서 금지 목록을 미리 파일로 만들어 씁니다.
+
+```
+python ko_filter_proxy.py --model X.gguf --export-ids ids.json
+python ko_filter_proxy.py --ids-file ids.json --messages-mode inject --listen-port 8090 --upstream-port 8080
+```
+
+Qwen3.8-Flash-Next용 목록, 점검 스크립트, 실행기는 `basalt` 폴더에 있습니다([안내](basalt/README-basalt.md)). Basalt에서는 아직 실행해 보지 않았고, 검증 지시서는 [HANDOFF-basalt.md](HANDOFF-basalt.md)입니다.
+
 ### 윈도우 배치 파일에 넣는 예
 
 ```bat
