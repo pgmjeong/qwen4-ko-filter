@@ -59,6 +59,23 @@ Qwen4-35B-A3B 어휘(248,320개) 기준 금지 토큰 수:
 - Qwen 4는 Strata가 공식 지원하지 않아 실험용 구성에서 측정했습니다.
 - 기존 애드온(`qwen38-fn-ko-output`)과의 비교, 재현 명령, 실패한 시도는 [RESULTS-strata.md](RESULTS-strata.md)에 있습니다. 원자료는 `results` 폴더, 측정 스크립트는 `strata_eval.py`입니다.
 
+### LoRA와 비교 (llama.cpp)
+
+[LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA](https://huggingface.co/LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA)는 다른 문자의 확률을 낮추는 LoRA입니다. 한국어 질문 10개, 조건당 1회 실행, 답변과 생각 구간 합계입니다.
+
+| 조건 | 한자 | 다른 문자 | 한글+로마자 | 영어 소문자 단어 | 속도 | 중국어 번역 |
+|---|---|---|---|---|---|---|
+| 필터 없음 | 310자 | 20자 | 0 | 12 | 50.1 tok/s | 정상 |
+| 프록시 | 0자 | 0자 | 5 | 22 | 48.5 tok/s | 영어로 답함 |
+| LoRA | 138자 | 0자 | 2 | 3 | 49.7 tok/s | 정상 |
+| LoRA + 프록시 | 0자 | 0자 | 1 | 3 | 48.7 tok/s | 깨진 출력 |
+
+- LoRA 단독은 문장 속 중국어·키릴·가나 혼입을 없애지만 `인(仁)` 같은 한자 병기와 생각 구간의 한자는 남깁니다.
+- 프록시 단독은 한자가 0이지만 막힌 자리에 영어가 늘어납니다. 둘을 함께 쓰면 한자 0에 영어 혼입도 적었습니다. 대신 `현덕(현덕)` 같은 괄호 반복이 늘었습니다.
+- 조건당 1회 측정이라 작은 차이는 우연일 수 있습니다. 자세한 내용은 [RESULTS-lora.md](RESULTS-lora.md), 원자료는 `results/lora-compare-llamacpp.json`, 측정 스크립트는 `lora_eval.py`입니다.
+
+llama.cpp에서 함께 쓰려면 `llama-server`에 `--lora qwen4-35b-a3b-multilingual-fix.gguf`를 더하면 됩니다. Strata에서는 아직 시험하지 않았고, 시험 지시서는 [HANDOFF-strata-lora.md](HANDOFF-strata-lora.md)입니다.
+
 ## 사용법
 
 ### llama.cpp
