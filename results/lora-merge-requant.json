@@ -1,0 +1,14 @@
+{
+ "tensor": "output.weight",
+ "type": "Q6_K",
+ "rows": 248320,
+ "cols": 2048,
+ "rows_changed": 212362,
+ "scale": 1.0,
+ "rms_weight": 0.017587076048298143,
+ "rms_delta": 0.005238924649153172,
+ "rms_requant_error": 0.0003378784043662792,
+ "max_abs_requant_error": 0.005060931667685509,
+ "requant_error_over_delta": 0.06449384692350832,
+ "unchanged_rows_identical": true
+}
