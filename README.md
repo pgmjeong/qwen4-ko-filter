@@ -71,10 +71,21 @@ Qwen4-35B-A3B 어휘(248,320개) 기준 금지 토큰 수:
 | LoRA + 프록시 | 0자 | 0자 | 1 | 3 | 48.7 tok/s | 깨진 출력 |
 
 - LoRA 단독은 문장 속 중국어·키릴·가나 혼입을 없애지만 `인(仁)` 같은 한자 병기와 생각 구간의 한자는 남깁니다.
-- 프록시 단독은 한자가 0이지만 막힌 자리에 영어가 늘어납니다. 둘을 함께 쓰면 한자 0에 영어 혼입도 적었습니다. 대신 `현덕(현덕)` 같은 괄호 반복이 늘었습니다.
+- 프록시 단독은 한자가 0이지만 막힌 자리에 영어가 늘어납니다. 둘을 함께 쓰면 한자 0에 영어 혼입도 적었습니다. `현덕(현덕)` 같은 괄호 반복은 프록시가 켜진 조건에서 나옵니다(LoRA 유무와 무관, 아래 Strata 3회 측정으로 확인).
 - 조건당 1회 측정이라 작은 차이는 우연일 수 있습니다. 자세한 내용은 [RESULTS-lora.md](RESULTS-lora.md), 원자료는 `results/lora-compare-llamacpp.json`, 측정 스크립트는 `lora_eval.py`입니다.
 
-llama.cpp에서 함께 쓰려면 `llama-server`에 `--lora qwen4-35b-a3b-multilingual-fix.gguf`를 더하면 됩니다. Strata에서는 아직 시험하지 않았고, 시험 지시서는 [HANDOFF-strata-lora.md](HANDOFF-strata-lora.md)입니다.
+llama.cpp에서 함께 쓰려면 `llama-server`에 `--lora qwen4-35b-a3b-multilingual-fix.gguf`를 더하면 됩니다.
+
+Strata 0.2.25에는 LoRA 옵션이 없어서, `strata_lora_merge.py`로 LoRA를 `output.weight`에 미리 합친 GGUF 사본을 만들어 시험했습니다(DGX Spark). 한국어 질문 10개, 조건당 3회 평균입니다.
+
+| 조건 (Strata) | 한자 | 다른 문자 | 한글+로마자 | 영어 소문자 단어 | 괄호 반복 | 속도 |
+|---|---|---|---|---|---|---|
+| 필터 없음 | 367자 | 13.7자 | 4.3 | 30.7 | 0 | 77.3 tok/s |
+| 프록시 | 0자 | 0자 | 3.7 | 16.3 | 9.7 | 76.2 tok/s |
+| LoRA 병합 | 130자 | 0자 | 0.3 | 4.7 | 0.3 | 78.1 tok/s |
+| LoRA 병합 + 프록시 | 0자 | 0자 | 2.0 | 9.3 | 9.0 | 78.3 tok/s |
+
+병합 방법, 적용 확인, 한계는 [RESULTS-strata-lora.md](RESULTS-strata-lora.md)에 있습니다. 시험 지시서는 [HANDOFF-strata-lora.md](HANDOFF-strata-lora.md)입니다.
 
 ## 사용법
 
