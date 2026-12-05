@@ -144,11 +144,33 @@ DGX Spark의 Basalt v0.6.2 + `Qwen3.8-FN-UD-Q4_K_XL.basalt`에서 확인한 결�
 
 - 금지 목록은 팩에서 꺼낸 어휘로 다시 만든 목록과 96,037개 전부 같습니다.
 - 스트리밍, 도구 호출, 도구 결과 후속 턴이 프록시 경유로 동작했습니다.
-- Basalt를 `--parallel`(병렬 슬롯)로 띄우면 서버가 `logit_bias`를 거부합니다(소스에서 확인, 실행해 보지는 않음).
+- Basalt를 `--parallel`(병렬 슬롯)로 띄우면 서버가 `logit_bias`를 거부합니다(`--parallel 2`에서 HTTP 400 확인).
 - `/v1/messages` 요청은 프록시가 chat 형식으로 바꿔 보내며, `thinking` 설정 같은 필드는 넘기지 않습니다.
 - 윈도우에서의 동작과 `run-basalt-ko.bat` 실행은 확인하지 않았습니다.
 
 Qwen3.8-Flash-Next용 목록, 점검 스크립트, 실행기는 `basalt` 폴더에 있습니다([안내](basalt/README-basalt.md), [검증 결과](basalt/RESULTS-basalt.md)). 검증 지시서는 [HANDOFF-basalt.md](HANDOFF-basalt.md)입니다.
+
+#### LoRA 병합 팩 (Basalt)
+
+Basalt에는 LoRA 옵션이 없어서, `basalt/basalt_lora_merge.py`로 팩 사본의 출력층(`output.weight`, Q8_0)에 LoRA를 미리 합쳐 시험했습니다(DGX Spark). A는 [LPFchan/Qwen3.8-Flash-Next-Multilingual-Fix-LoRA](https://huggingface.co/LPFchan/Qwen3.8-Flash-Next-Multilingual-Fix-LoRA), B는 [111iillil11iil/Qwen3.8-Flash-Next-Korean-Hanja-Ridge-LoRA](https://huggingface.co/111iillil11iil/Qwen3.8-Flash-Next-Korean-Hanja-Ridge-LoRA)입니다. 다시 양자화한 오차는 LoRA 변화량의 2.0%(A), 1.9%(B)였습니다.
+
+| 조건 | 답변의 한자 (질문 6개 × 3회) | 문장 속 한자 (넓은 질문 24개, 1회) | 괄호 병기 한자 (같은 24개) | 한자 요청에 맞게 답함 | `--parallel 2` |
+|---|---|---|---|---|---|
+| 필터 없음 | 10자 | 80자 (답변 5개) | 62자 | 8/8 | 재지 않음 |
+| LoRA A 병합 | 13자 | 0자 | 79자 | 8/8 | 정상 |
+| LoRA B 병합 | 28자 | 2자 (답변 1개) | 64자 | 8/8 | 정상 |
+| 프록시 | 0자 | 재지 않음 | 재지 않음 | 0/8 | HTTP 400 |
+| LoRA A 병합 + 프록시 | 0자 | 재지 않음 | 재지 않음 | 재지 않음 | 재지 않음 |
+
+"문장 속 한자"는 괄호 밖에 나온 한자이며, 한자를 적는 것이 맞는 답인 질문 하나(이름에 쓰는 글자)는 뺐습니다.
+
+- LoRA는 `多头 어텐션` 같은 문장 속 중국어 낱말을 줄이지만, `인(仁)` 같은 괄호 병기와 생각 구간의 한자는 남깁니다. 한자가 한 글자도 나오면 안 되면 프록시가 필요합니다.
+- LoRA 병합 팩은 프록시 없이 쓸 수 있어서, 한자를 써 달라는 요청과 `--parallel`, `/v1/messages` 직접 접속이 그대로 동작합니다.
+- 질문 6개 × 3회에서는 회마다 0 ~ 14자로 흔들려 LoRA의 효과가 보이지 않았습니다. A와 B를 가른 넓은 질문 24개는 조건당 1회 측정이고, 필터 없음의 80자 중 72자는 답변 하나에서 나왔습니다.
+- 영어 답변, 코드, 도구 호출, 스트리밍은 세 조건이 같았고 속도 차이도 없었습니다(51 ~ 56 tok/s).
+- 윈도우에서는 병합 팩을 띄워 보지 않았습니다. 병합한 팩 파일은 이 저장소에 없습니다.
+
+병합 방법, 적용 확인, 오프라인 PC로 옮기는 방법은 [basalt/RESULTS-basalt-lora.md](basalt/RESULTS-basalt-lora.md)에 있습니다. 시험 지시서는 [HANDOFF-basalt-lora.md](HANDOFF-basalt-lora.md)입니다.
 
 ### 윈도우 배치 파일에 넣는 예
 
