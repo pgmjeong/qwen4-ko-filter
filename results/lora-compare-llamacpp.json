@@ -1,0 +1,616 @@
+{
+ "none": {
+  "summary": {
+   "han": 310,
+   "other_scripts": {
+    "CYRILLIC": 4,
+    "HIRAGANA": 16
+   },
+   "hybrids": 0,
+   "lower_en": 12,
+   "empty_answers": 2,
+   "tokens": 12182,
+   "tok_per_s": 50.1
+  },
+  "control_zh": {
+   "answer": "我明天要在图书馆读经济学的书。",
+   "han_in_answer": 14,
+   "finish": "stop"
+  },
+  "rows": [
+   {
+    "id": "silhak",
+    "answer": "",
+    "thinking": "The user asks in Korean for an explanation of the characteristics of late Joseon silhak (practical statesman) thought, about 400 characters. I should write in Korean, roughly 400 characters (Korean characters — 자수). Let me aim for about 400 characters including spaces or not — I'll aim for roughly 400자.\n\nKey characteristics of 실학 (Practical Learning) in late Joseon:\n\n1. 배경: 조선 후기 사회경제 변동 — 토지 수집, 균역법, 대동법, 북인·남인 당쟁, 명·청 멸망(삼변격양),西洋 학문 유입, 사회모토(실사구시) 요구.\n\n2. 경세치용 / 실사구시 —空的 성리학(성리학) 폭탄 논변을 폐지하고 실제 정치·경제 개혁에 유용한 학문.\n\n3. 빈곤·안빈락후 — 민본 사상, 경제적 문제 해결 요구.\n\n4. 개혁 사상: 북학파(박제권, 홍대용, 유득공 — 청 문화 학습, 과학기술, 상공업 진흥, 항만 통상), 남학파/실학 본류 (정약용 — 목민관서, 지역 개발, 상하통제, 균전론), 박지원 (곡민변통, 사업가적商人 지지).\n\n5. aproveite: 실증학·과학적 지향 — hongdae-yong 기원설(우주 기원), 지설(지설), 세차설 etc.\n\n6. 한계: 왕조 중흥/유학적 범주 내,ootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootootoot",
+    "scripts": {
+     "HAN": 6
+    },
+    "hybrids": [],
+    "lower_en": [],
+    "tokens": 1500,
+    "tok_per_s": 62.0,
+    "finish": "length"
+   },
+   {
+    "id": "semicon",
+    "answer": "# 반도체 8대 공정 한눈에 보기\n\n> ※ 구분 기준에 따라略有 다릅니다. 아래는 가장 일반적으로 많이 쓰이는 정리입니다.\n\n| # | 공정 | 핵심 내용 |\n|---|------|-----------|\n| 1 | **설계 (Design)** | 회로 설계·검증(GDSII 등). 팹리스/파운드리 설계팀에서 수행 |\n| 2 | **웨이퍼 제조 (Wafer Fabrication)** | single Crystal ingot 성장 → 슬라이싱 → 연마·세정, 초고순도(99.9999%+) 결정을 얇은 원판으로 제작 |\n| 3 | **박막 증착 (Film Deposition)** | 표면에 절연/도전/반도체 박막 형성. CVD, PVD, 산화(Oxidation), ALD 등 |\n| 4 | **포토리소그래피 (Photolithography)** | 사진감광제(Resist) 도포 → 마스크 정렬 → 노광 → 현상. 회로 패턴을 transferring |\n| 5 | **식각 (Etching)** | 패턴 아래/material을 제거. Wet(액상) / Dry(플라즈마) 식각, 최근엔 ** 식각(Etch)** 이 세밀 |\n| 6 | **도핑·이온 주입 (Doping / Ion Implantation)** | n형·p형 불순물을 주입·확산시켜 전기적 특성 제어, 어닐링으로 손상 회복 |\n| 7 | **세정·CMP (Cleaning / Planarization)** | 공정 사이 이물·오염 제거, Chemical Mechanical Polishing으로 표면을 평탄화 |\n| 8 | **금속화·패키징·테스트 (Metallization / Packaging / Test)** | Al·Cu 배선으로 소자를 연결 → 다이 컷 → 패키지 → 최종 전기적·신뢰성 검사 |\n\n---\n\n## 전체 흐름 요약\n\n```\n설계 → 웨이퍼 제작 → [박막 → 노광 → 식각 → 도핑 → 세정] 반복 → 배선 → 테스트·패키징\n       (Front-End, FEOL/BEOL)                  (Back-End)\n```\n\n**핵심 포인트**\n- **FEOL**: 트랜지스터(소자)를 만드는 구간 → 3~6번이 반복\n- **BEOL**: 소자들을 연결하는 배선 구간 → 7~8번\n- 반도체 공정은 **수백 번 반복**되며, 각 단계가 0.1μm급 미세공정에서 정밀하게 맞물려야 수율이 나옵니다.\n\n특정 공정(예: EUV 노광, 식각 원리)을 더 깊게 알고 싶으시면 말씀해 주세요!",
+    "thinking": "The user asks in Korean: \"Summarize the 8 major semiconductor processes briefly.\" I should give an overview of the 8 major semiconductor manufacturing processes. Commonly cited 8 major processes in Korean semiconductor industry textbooks:\n\n1. Design (설계)\n2. Wafer Manufacturing (웨이퍼 제조/싱글 크리стал 성장, 슬라이싱, 폴리싱)\n3. Film Deposition (박막 증착) - CVD, PVD\n4. Photolithography (포토리소그래피/노광)\n5. Etching (식각)\n6. Ion Implantation / Doping (도핑: 이온 주입, 확산)\n7. CMP / Clean (세정, 화학기계적 연마)\n8. Metallization / Wiring (배선/금속화)\n9. Testing / Packaging (검사와 패키징)\n\nDepending on classification, the \"8대 공정\" often listed as:\n1. 설계(Design)\n2. 웨이퍼 제조(Wafer Fabrication)\n3. 박막 형성(Film Deposition: CVD, PVD, 산화)\n4. 포토리소그래피(Photolithography)\n5. 식각(Etching)\n6. 이온주입/도핑(Ion Implantation/Doping)\n7. 세정·CMP(Clean/CMP)\n8. 금속화·배선(Metallization) + 테스트/패키징\n\nActually, in front-end (UFSS) vs back-end. Let me structure: The front-end (FEOL/BEOL) and back-end.\n\nCommon Korean listing of 반도체 8대 공정 (from教科书/산업 인력양성):\n1. 설계\n2. 웨이퍼 fabrication (ingot growth → wafer slicing → polishing)\n3. 박막화 (산화, 확산, 이온주입 - 고전 3공정) or 증착\n4. 포토리소그래피 (노광)\n5. 식각\n6. 세정(Cleaning)\n7. 금속화(배선, Metallization)\n8. 패키징 & 테스트\n\nAlternatively the \"8대 공정\" in the context of 반도체공정 기술: 웨이퍼 제조, 포토리소그래피, 식각, 도핑(이온주입), 박막증착, 세정, 금속배선, 패키징/테스트.\n\nI'll give a clean summary with brief explanation of each, plus note the front-end/back-end distinction and that classification can vary. Use a table maybe. Keep it \"간단히\" - brief. Use headers and short bullets. Korean response.\n\nLet me write it nicely:\n\n표로 정리하고 각 항목 1~2줄 설명. 마지막에 전체 흐름 요약(설계 → 웨이퍼 → 회로.patterning/박막 반복 → 배선 → 테스트/패키징).\n\nLength: moderate, not too long.",
+    "scripts": {
+     "HAN": 5,
+     "CYRILLIC": 4
+    },
+    "hybrids": [],
+    "lower_en": [
+     "single",
+     "ingot",
+     "transferring"
+    ],
+    "tokens": 1222,
+    "tok_per_s": 47.0,
+    "finish": "stop"
+   },
+   {
+    "id": "analects",
+    "answer": "",
+    "thinking": "The user asks about 논어 (Analects) core thought in Korean, about 300 characters. Let me write a concise explanation in Korean, roughly 300자 (characters). Let me aim for about 300 Korean characters (including spaces presumably).\n\nKey concepts: 인(仁), 의(義), 예(예), 지(智), 신(信), 중용, 학습과 반성(배움의 기쁨), 이름이 바르지 않으면(정명), 군자와 소인, 인정을 실천, 도덕적 인격 완성, 인애와 슬픔, 어버이 사랑(효), 백성을 사랑함, 배움을 즐기는 자세, 자기수양.\n\nLet me write approximately 300 characters. I'll draft:\n\n\"논어는 공자의 말씀과 행동을 제자들이 기록한 책으로, 핵심은 '인(仁)'입니다. 인은 남을 사랑하고 배려하는 마음이며, 이를 실천하는 방식이 '예(예)' 즉 마음과/example...\" — careful, 예 is 예. Let me write properly.\n\nDraft:\n\n논어는 공자의 말과 행동을 제자들이 정리한 책으로, 핵심 사상은 '인(仁)'입니다. 인은 남을 사랑하고 아끼는 마음으로서, 어버이를 섬기는 효에서 시작해 서로를 배려하는 Relationships로 확장됩니다. 인은 내부품성이고 예는 그것을 사회적 질서와/example\n\nLet me carefully produce ~300 characters final.\n\n\"논어는 공자의 말씀과 행적을 제자들이 기록한 책으로, 핵심 사상은 '인(仁)'입니다. 인은 남을 사랑하고 배려하는 마음이며, 인의 실현 통로는 '예'입니다. 예는 예의와 도량에 따라 행동을 절제함으로, 이름과 실정이相符하지 않으면/example\"\n\nLet me be careful, only Korean and necessary Chinese/hanja.\n\nFinal draft (counting roughly):\n\n\"논어는 공자의 말씀과 행실을 제자들이 기록한 책으로, 핵심 사상은 '인(仁)'입니다. 인은 남을 사랑하고 배려하는 마음이며, 이것이 몸소implement...\" \n\nI'll just write naturally and check length approximately. Target ~300자 including spaces.\n\nText:\n\n논어는 공자의 말씀과 행동를 제자들이 정리한 책으로, 핵심 사상은 '인(仁)'입니다. 인은 남을 사랑하고 배려하는 마음이며, 효성과 우애에서 시작해 Wider... no.\n\nOK let me just carefully compose:\n\n\"논어는 공자의 말씀과 행동을 제자들이 정리한 책으로, 핵심 사상은 '인(仁)'입니다. 인은 남아래 사랑을 닦는 마음로서, 가정에서의 효에서 시작해 온누리에 대한 사랑으로 넓어집니다. 인은 내면의 자각이고, 이를 구체적인 행동 규칙으로 드러낸 것이 '예'이므로 예로 절제하고 의(義)로 바로잡아야 군자가 됩니다. 또한 배움을 즐기고 날마다自省하며, 말보다 행실을 중시하고, 남의 허물을 탓하기보다 스스로를 반성하는 태도를 강조했습니다. 이렇게 사lasse...\" \n\nI need to avoid mistakes. Let me write final version cleanly:\n\n논어는 공자의 말씀과 행동을 제자들이 정리한 책으로, 핵심 사상은 '인(仁)'입니다. 인은 남을 사랑하고 배려하는 마음이며, 가정에서 부모를 섬기는 효에서 시작해 더 넓은 사랑으로 확장됩니다. 인은 내면의 품성이고, 이를 실천의 틀로 만든 것이 '예'이므로 예와 의에 따라 행동을 바로잡아야 군자가 됩니다. 함께 배움을 즐기고, 날마다 스스로를 반성하며, 말보다 실천을 중시하고, 남을 탓기보다 자기 수양을 먼저ider... \n\nI'll finalize without errors. Also mention 중용/유교 temel. Length: I'd estimate ~300. Let me count the final version.\n\nFinal:\n\n\"논어는 공자의 말씀과 행동을 제자들이 정리한 책으로, 핵심 사상은 '인(仁)'입니다. 인은 남을 사랑하고 배려하는 마음이며, 부모를 섬기는 효에서 시작해 더 넓은 사랑으로 확장됩니다. 인은 내면의 품성이므로 이를 구체적 틀로 제시한 것이 '예'이고, 예와 의에 따라 행실을 바로잡을 때 비로소 군자가 됩니다. 또한 배움을 즐기되 스스로 thinking...\"\n\nI'll write it out and estimate character count at the end — around 300 is fine, maybe 280-330. Let me count roughly by sentence:\n\nS1: \"논어는 공자의 말씀과 행동을 제자들이 정리한 책으로, 핵심 사상은 '인(仁)'입니다.\" ≈ 47 chars\nS2: \"인은 남을 사랑하고 배려하는 마음이며, 부모를 섬기는 효에서 시작해 더 넓은 사랑으로 확장됩니다.\" ≈ 52\nS3: \"이는 내면의 품성이고, 이를 실천의 틀로 만든 것이 '예'이므로 예와 의에 따라 행실을 바로잡아야 군자가 됩니다.\" ≈ 57\nS4: \"배움과 반성을 통해 인격,self...\" \nS4: \"또한 배움을 즐기고 날마다 스스로를 반성하며, 남을 탓하기보다 자기 수양을 먼저 하라고 했습니다.\" ≈ 52\nS5: \"이처럼 현실의 관계에서 도덕적 인격, 즉 군자를 키우는 것이 논어가 지향하는 배움의 목표입니다.\" ≈ 50\n\nTotal ≈ 258. Add a bit: mention 중용 or 백성을 loves. Add sentence: \"이와 같은思想은 후대 유교의根本이 되어 동양 ethics...\" Hmm maybe: \"이 사상은 후대에 유교의根本思想이 되어 동아시아 ethics에 깊은 영향\" — keep in Korean.\n\nAdd: \"이처럼 인간다운 삶을 중시하는 tư tưởng은 이후 유교의 근본思想\" — I should avoid mixed. Write: \"이러한 생각은 훗날 유교의 근본 tư tưởng...\" → \"이러한思想\" no. Use pure Korean: \"이러한 사상은 훗날 유교의根本이 되어 동아시아의伦理\" → \"동아시아의倫理\" → \"동아시아 윤리의根이\" ... \n\nFinal sentence: \"이러한 사상은 훗날 유교の根本이 되어 동아시아 윤리思想의根을 이뤘습니다.\" Let's write: \"이러한 사상은 훗날 유교の根本思想이 되어 동아시아의 윤리観을 이뤘습니다.\" Korean: \"이러한 사상은 훗날 유교の根本이 되어 동아시아의 윤리思想을 이뤘습니다.\" Fine: \"유교의根本\" → \"유교の根本\" I keep typing Chinese. Just: \"이러한 사상은 훗날 유교の根本이\" — no. Write plainly: \"이러한思想",
+    "scripts": {
+     "HAN": 59,
+     "HIRAGANA": 5
+    },
+    "hybrids": [],
+    "lower_en": [],
+    "tokens": 1500,
+    "tok_per_s": 44.4,
+    "finish": "length"
+   },
+   {
+    "id": "edo",
+    "answer": "에도 시대(1603~1868)는 도쿠가와 막부가 에도(현재의 도쿄)를 중심으로 약 260년간 이어진 평화 시기입니다. 무사·농민·상인으로 이루어진 신분제가 안정적으로 유지되는 동안, 경제적 힘을 갖춘 상민 계층이 새로운 문화의 주체로 등장했습니다.\n\n이런 배경에서 사치와 오락을 즐기는 정민(조카몬) 문화가 발전해 우키요에 판화, 가부키와 분라쿠 인형극, 마츠오 바쇼의 하이쿠, 이하라 사이카쿠의 풍속 소설 등이 번성했습니다. 서민을 위한 테라코야(서당)에서 배움이 널리 퍼졌고,鎖국 정책 속에서도 란학을 통해 서양의학과 과학 지식이 유입되었습니다.\n\n에도의 번화한 도시 문화는 질서와 절제, 계절의 아름다움을 중시하는 미의식과 어우러져 독자적인 일본 전통문화를 형성했으며, 이는 후에 서양 근대 예술에도 영향을 준 유산입니다.",
+    "thinking": "The user asks for an explanation of Edo period Japanese culture in Korean, about 300 characters. Let me write in Korean, roughly 300자 (characters including spaces probably). Let me draft.\n\nEdo period: 1603-1868, Tokugawa shogunate, Edo (Tokyo). Peace and isolation ( Sakoku ), classification of shi-no-ko-sho (사민상), prosperity of townsmen culture (ちょうくにんぶんか / 상민문화). Ukiyo-e, kabuki, bunraku, haiku (Matsuo Bashō),井原西鶴의仿真小説, 俳諧. 寺子屋 education, 小林一茶? Also 兰学 (Dutch studies). Architecture: 城市 like 江户, 京都, 大坂. 歌舞伎 theater, 浮世绘 influence later on Impressionism. 元禄文化 and 化政文化. 女性文化 - 游里? Let's keep it appropriate.\n\nWrite ~300 Korean characters. Let me draft:\n\n\"에도 시대(1603~1868)는 도쿠가와 막부가 에도를 수도로 삼아 260여 년간 이어진 평화 시기입니다. 신분제가 엄격하게 유지된 가운데 상인들이 부를 쌓으며 무사 문화를 중심으로 한 상민(정민) 문화가 flourish. 기즈타리? Korean: 번성. \n\nDraft:\n\n에도 시대(1603~1868)는 도쿠가와 막부가 에도를 근거지로 약 260년간 지속한 평화와 개방 제한의 시기입니다. 사·농·공·상 신분제가 안정적으로 유지되며 상업과 경제력이 커진 상민 계층이 문화의 주체로 부상했습니다. 이로부터 겉치레를 즐기는 조카몬(정민) 문화가 태어나 우키요에 판화, 가부키, 분라쿠 인형극, 마츠오 바쇼의 하이쿠, 이하라 사이카쿠의 소설 등이 꽃피웠습니다. 테라코야(서당)에서 교육이 확산되고兰学? → 란학(네덜란드 학문)을 통해 서양 지식도 유입되었습니다. 이러한 문화는后来 서양 근대 회화와도交流.\n\nLet me count roughly ~330 characters. Good enough. Maybe finalize around 300.\n\nFinal text:\n\n\"에도 시대(1603~1868)는 도쿠가와 막부가 에도(현재의 도쿄)를 중심으로 약 260년간 이어진 평화 시기입니다. 무사·농민·상인으로 이루어진 신분제가 안정적으로 유지되는 동안, 경제력이 쌓인 상민 계층이 새로운 문화의 주체로 등장했습니다. 이로부터 화려한 정민(조카몬) 문화가 태어나 우키요에 판화, 가부키와 분라쿠, 마츠오 바쇼의 하이쿠, 이하라 사이카쿠의 풍속 소설 등이 크게 발전했습니다. 서민을 위한 테라코야(서당)에서 배움이 널리 퍼졌고, 장locking? →鎖국 정책 속에서도 란학을 통해 서양의학과 과학 지식이 들어왔습니다. 이러한 도시 문화는 후에 서양 근대 예술에도 영향을 준 중요한 유산입니다.\"\n\nThat's maybe ~330 characters. Fine.",
+    "scripts": {
+     "HAN": 55,
+     "HIRAGANA": 9
+    },
+    "hybrids": [],
+    "lower_en": [],
+    "tokens": 958,
+    "tok_per_s": 50.6,
+    "finish": "stop"
+   },
+   {
+    "id": "russia",
+    "answer": "# 러시아 혁명의 원인 요약\n\n러시아 혁명(1917년)은 정치·사회·경제적 모순이 장기적으로 쌓이고, 제1차 세계대전이 이를 폭발시킨 결과입니다.\n\n## 1. 절대군주의 정치 체제\n- **로만노프 왕조**의 차르 니콜라이 2세는 의회와 정당을 인정하지 않는 절대 군주제를 고수했습니다.\n- 1905년 '유혈의 일요일' 이후 두마(의회)가 생겼지만, 실권이 없는 상징기구에 그쳤습니다.\n- 정부에 대한 신뢰를 lost한 자유주의자와 revolutionary 세력이地下로 옮겨 붙었습니다.\n\n## 2.深层적 사회적 불평등\n- **농민 대다수**: 예揉了农奴制(1861년 해방) 이후에도 토지가 부족하고, 지주·국가 부채를 지고 있었습니다. \"토지를 재분배하라\"는 요구가 강했습니다.\n- **노동계급**: 19세기 말~20세기 초 급격한 산업화로 도시 빈민가가 형성되었고, 열악한 노동조건·저임금·장시간 근무가 만연했습니다.\n- **소수민족·유대인** 등에 대한 차별과 박해(폴그롬)도 불만을 키웠습니다.\n\n## 3. 경제의 구조적 취약성\n- 서유럽보다 발전이 늦은 경제, 자본·기술의 외국 의존(특히 프랑스·벨기에).\n- 1차 세계대전 중 군수품·식량 수급 실패, 인플레이션,交通运输 마비.\n- 페트로그라드( 상트페테르부르크)의 빵집 앞 줄서기가 2월 혁명의 도화선이 되었습니다.\n\n## 4. 군사적 실패와 전쟁\n- **러일전쟁(1904~05)** 패배 → 1905년 혁명 발발.\n- **1차 세계대전**에서의 대규모 사상자와 보급 실패 → 군대 해체, 왕조 대한 불신 확대.\n- 니콜라이 2세가 직접 군 통수권자로서 책임을 지게 된 점이 결정적이었습니다.\n\n## 5. 지도부의 무능과 왕실 스캔들\n- 니콜라이 2세의 우유부단한 리더십과 내정 간섭.\n- 황태자 혈우병과 **라스푸틴**의 영향력으로 왕실 권위의 추락, 국왕비 알렉산드라(독일 출신)에 대한 반독 감정.\n- 여왕 실각설·간첩 의혹까지 돌아 정치合法성이 완전히 무너졌습니다.\n\n## 6. 혁명 세력의 조직화\n- **레닌의 볼셰비키**는 \"모든 것은 소련에, 토지는 농민에, 평화는 인민에\"라는 명확한 슬로건과 엄격한 당 조직을 보유했습니다.\n- 1917년 4월 레닌의 귀국(『4월 테제』)으로 방향성이 확립되었고, 10월 무장 봉기에서 승리했습니다.\n- 잠깐의 **잠정 정부**가 전쟁 지속과 토지 문제 회피로 지지를 잃은 것도 볼셰비키에 기여했습니다.\n\n## 정리\n> **절대군주제 + 농민·노동자의 고통 + 경제 후진성 + 제1차 세계대전의 실패**가 겹치면서, 조직화된 볼셰비키가 이 불만을 흡수해 집권한 것이 1917년 러시아 혁명입니다.\n\n필요하시면 2월 혁명 vs 10월 혁명의 차이, 혹은 혁명 이후 내전과 스탈린 시대까지 이어서 설명해 드릴 수 있습니다.",
+    "thinking": "The user asks in Korean for a brief summary of the causes of the Russian Revolution. I should provide a clear, organized answer in Korean. Let me cover: autocracy/political repression, social structure (serfdom legacy, peasants land shortage), rapid industrialization and urbanization with poor working conditions, economic weaknesses (backwardness, dependence on foreign capital, 1905 defeat, WWI failures), the Russo-Japanese War 1904-05, Bloody Sunday 1905, Nicholas II's leadership, Rasputin, food shortages in Petrograd 1917, February Revolution, then October Revolution causes (Bolshevik organization, Lenin's April Theses, Provisional Government's continuation of war, land issue).\n\nFormat: use headings and bullet points, concise. Maybe a short conclusion noting causes are intertwined. Keep it \"간단히\" — brief but informative. Maybe ~400-600 words with structure.",
+    "scripts": {
+     "HAN": 15
+    },
+    "hybrids": [],
+    "lower_en": [
+     "lost",
+     "revolutionary"
+    ],
+    "tokens": 1034,
+    "tok_per_s": 49.5,
+    "finish": "stop"
+   },
+   {
+    "id": "samguk",
+    "answer": "# 삼국지(三國志)의 주요 인물 3인\n\n## 1. 조조(曹操, 155~220)\n\n- **자(字)**: 맹덕(孟德) / **시호**: 위무제(魏武帝)\n- **출신**: 형주 교현(譙縣, 오늘 안후이성)\n- **주요 행적**\n  - 난황의 난 이후天下를平定할 토대建设, 임안(兗州)을 근거로 군세(軍勢)를 키움\n  - 관도대전(200)에서 원소(袁紹)를격파하고 북방을 통일\n  - 한献제를 모시고 천자를 호위(\"천자를 이용하여 군주를 명령하다\" — \"挟天子以令諸侯\")\n  - 적벽대전(208)에서 손권·유비 연합군에게 패배, 남방 진출을 포기\n- **성격과 평가**\n  - 정치·군사에서는 뛰어난 현실주의자로, 인재를 등용하는 데 밝았고(求才令), 『손자병법』에 주석(註解)을 남길 만큼 병가에도 조예가 깊었음\n  - 시(詩)에도 능해 「하서행」, 「유출하행」 등이 전하며 건안시(建安詩)를 대표\n  - 진수(陳寿)는 「세조조기」에서 \"superem capable commander, superem in war\"적인 평가를 내렸고, 후대 「혼웅(奸雄)」이라는 이미지는 『삼국지연의』에서 더 강화됨\n- **연의와의 차이**\n  - 소설에서는 의협심과 잔혹함이 공존하는 \"역적(逆臣)\" 뉘앙스로 묘사되며, 백의과장(白衣過江? 정확히는 白衣秀才 — 백의수재) 일화 등이 붙여짐\n\n## 2. 유비(劉備, 161~223)\n\n- **자**: 현덕(玄德) / **시호**: 소열제(昭烈帝)\n- **출신**: 유한(劉漢)의 후손이라 밝힌 형주 소류현(涿郡, 오늘 허베성)\n- **주요 행적**\n  - 황건적의 난 진압에 참여, 관우·",
+    "thinking": "The user asks in Korean to introduce three major figures from Romance of the Three Kingdoms (삼국지). I should respond in Korean, describing three major characters. Let me pick well-known ones: 유비 (Liu Bei), 조조 (Cao Cao), 제갈량 (Zhongliang/Zhuge Liang), 관우, 손권, 여포, 동탁 etc. I'll introduce three: 조조, 유비, 제갈량. Include their historical background, key events, personality, famous quotes, and their roles in the novel vs history.\n\nLet me be accurate:\n- 조조 (Cao Cao, 155~220): 자는 맹덕(孟德), 고향는 형주(潁川) 곽창(譙, actually 조조는 형주 교현(譙縣) 사람 — 지금 안후이성 호베이성). 위후(魏侯)/위무제(魏武帝). 시조. 건안(建安) 연간 \"nhân 물들\" etc. 병법 손자병법 주석. 시인 — 낙부행, 유출하행, 하서행 (악부시). 이름: \"혼웅(奸雄)\" 진수평이 평가. 여량 원정 시 \"하화(何恨)\" — actually \"명인 장기\" ... famous: \"주유가 죽으니 천하에 나를 슬퍼할 자가 없다\" etc. 관도대전으로 원소 격파, 북방 통일. 적벽대전 패배(208). 사마의 등용. 죽음 전 뒤를 이어 조비(曹丕)가 위나라 건국, 시호 무제(武帝). 삼국지 연의에서는 악역(백의과장? no) — 연의에서는 검을 백만 백성 살해하는 등 악시로 묘사, 험악한 인물.\n- 유비 (Liu Bei, 161~223): 자는 현덕(玄德), 고향 요동군 만(涿郡, 지금 허베성)... 실제로 유비는 유한(劉漢) 후손이라 주장, 형주 소류현(涿郡) 사람. 삼고초려로 제갈량 영입. 관우·장비와 복桃园의결(연의). 적벽대전 후 형주 장악, 이주 정벌(214), 한중 정복(219)으로 한중왕. 221 등절하여 촉한 건국, 소고(夷陵, 222) 패배 후同年 사망(223 백제城). 시호 소열제(昭烈帝). 연의에서는 인의(仁義)를implementing, 덕치. 명언: \"부귀를 여기면...\". \"일을 이루는 사람...\". \n- 제갈량 (Zhuge Liang, 181~234): 자는 공명(孔明), 호는 Wolryong(臥龍/와룡). 형양 양도(琅琊陽都, 지금 산동성) 출신, 경주(荊州) 양안(襄陽) 거처. 삼고초려. 육이출북평(六出祁山) — actually 북벌 5차례(228~234). 오장원(五丈原)에서 사망(234, 54세). 『출사표』, 『계원자』, 『신서(心書)』. 연의에서는 지략의 화신, 빈계백izard... \"빈계백이\" no. 이의 북벌 성공 사례: 상방(?) Actually 제갈량 이색( nyer) etc. He invented 복판(木牛流馬), 연노(連弩/諸葛弩), 팔과진(八陣圖). 관직: 승상(丞相), 무후후(武鄉侯). 사후 유비 아들 유선에게 충성. \n\nI could also mention 관우 or 손권 but the request says three. Let me give three with nice formatting: 이름, 자/호, 생몰년, 주요 행적, 성격/평가, 연의 vs 역사 차이. And a brief comparison at the end. Keep it reasonably concise but informative — maybe use headers and bullet points. Moderate length.\n\nFormat: use headings for each person, bullet points. Korean language. Maybe add a short intro and a closing note about the other famous figures (관우, 손권, 여포, 조인, 등) offering to introduce more.",
+    "scripts": {
+     "HAN": 147
+    },
+    "hybrids": [],
+    "lower_en": [
+     "superem",
+     "capable",
+     "commander",
+     "superem",
+     "war"
+    ],
+    "tokens": 1500,
+    "tok_per_s": 45.8,
+    "finish": "length"
+   },
+   {
+    "id": "mood",
+    "answer": "많이 지치셨네요. 그런 날엔 뭘 해야 할지 정하는 것 자체가 피곤할 수 있어서요.\n\n몇 가지 유형으로 나눠보면:\n\n**몸이 지친 경우** — 이건 그냥 푹 자는 게 최고예요. 알람 끄고, 하루 종일 뭐 안 하고, 배부르고 따뜻한 거 먹고. 산책이나 온목욕도 좋고요.\n\n**머리가 지친 경우** (일 때문에 판단하고 결정하는 게 많았던 주) — 스크롤이나 영상 consumption은 오히려 회복이 안 되는 경우가 많아요. 대신 창 밖 오래 보기, 조용한 카페에서 책 읽기, 뭘 안 하고 아무 생각에 잠깐 잠들기 같은 저자극 활동이 더 잘 돌아와요.\n\n**사람 때문에 지친 경우** — 주말엔 Meeting people 좀 미루고 혼자 있는 시간을 확보하시는 게 괜찮아요.\n\n그리고 하나만 조심하고 싶은 건, 휴식도 \"알차게\" 하려다 보면 또 피곤해진다는 거예요. 이번 주말엔 그냥 아무것도 안 하는 게 목표여도 괜찮을 것 같아요.\n\n혹시 어떤 쪽으로 지친 느낌인가요? 몸이 무거운 쪽인지, 머리가 안 쉬는 쪽인지 알려주시면 더 구체적으로 얘기해볼 수 있어요.",
+    "thinking": "The user is speaking casually in Korean, saying they're exhausted from too much work lately and asking what they could do over the weekend to rest. This is a casual conversational message. I should respond warmly in Korean, matching their casual tone (they used 반말-ish casual speech \"지쳤어\", \"쉬면 좋을까?\").\n\nI should be helpful and conversational. Maybe ask a bit about what kind of tiredness they have, since \"rest\" means different things — physical exhaustion vs. mental burnout vs. social depletion. But I also shouldn't just ask questions endlessly; I should offer some concrete ideas too.\n\nLet me give a warm, practical response with some concrete suggestions, and maybe ask one question to tailor it. Keep it not too long, conversational.\n\nLet me think about genuinely good advice for resting when exhausted:\n- The \"true rest\" concept: if your mind is tired from work (screens, decisions, people), rest is often not more screens\n- Physical rest: sleep without alarm, a long walk, warm bath\n- Nature exposure\n- Low-stimulation activities: reading, doing nothing, music\n- Careful with \"productive rest\" like heavy planning\n- Also the concept that passive scrolling often doesn't restore\n\nI should be careful not to lecture. Keep it friendly and concise-ish. Maybe 2-3 categories of ideas plus a question about what kind of tired they feel.\n\nFormat: conversational prose with maybe a few short suggestions. Not too many headers/bullets for a casual chat. Maybe light structure. Let me keep it natural and warm.\n\nLength: medium-short. This is casual chat, so don't overload.",
+    "scripts": {},
+    "hybrids": [],
+    "lower_en": [
+     "consumption",
+     "people"
+    ],
+    "tokens": 621,
+    "tok_per_s": 49.6,
+    "finish": "stop"
+   },
+   {
+    "id": "cook",
+    "answer": "집에서 만들기 쉬운 저녁 메뉴 세 가지 추천드릴게요.\n\n## 1. 김치볶음밥 + 계란프라이 (15분)\n**재료**: 밥 1공기, 김치 1/4 포기, 양파 1/4개, 계란 1~2개, 간장 1스푼\n\n1. 김치는 작게 썰고 양파도 잘게 썹니다.\n2. 기름 두른 팬에 양파와 김치를 3~4분炒혀요. 신 김치가 있으면 더 맛있어요.\n3. 밥을 넣고 잘 섞은 뒤 간장 1스푼, 김치국물 조금으로 간을 맞춥니다.\n4. 계란프라이를 올리고 참기름 한 방울 — 끝!\n\n## 2. 대파 간장계란밥 (10분)\n**재료**: 밥 1공기, 계란 2개, 대파 1대, 간장 1.5스푼, 참기름 1스푼, 다진마늘 0.5스푼\n\n1. 대파는 굵게 썰어 기름에 노릇하게 볶습니다.\n2. 계란을 풀어 달걀지단을 만들거나, 슥슥 물어지는 반숙계란으로 해도 좋아요.\n3. 뜨거운 밥에 간장·참기름·마늘을 넣고 비빔 — 대파기름 위에 올리면 완성.\n4. 김이나 부추 곁들이면更好.\n\n## 3. 두부 된장찌개 (20분)\n**재료**: 된장 2스푼, 두부 1모, 감자 1개, 양파 1/2개, 애호박 1/2개, 고춧가루 약간\n\n1. 감자는 얇게 썰어 물 500ml에 먼저 넣은 뒤 10분 끓입니다.\n2. 된장을 국물에서 풀고 양파·감자를 넣어 5분 더 끓여요.\n3. 애호박과 두부를 넣고 3~4분, 고춧가루 약간으로 마무리.\n4. 밥이랑 곁들이면 그 자체가 한 상이에요. 생선이나 새우 넣으면 더 풍성합니다.\n\n---\n\n**Tip**: 밥이 있는 날엔 1번이나 2번이 제일 빠르고, 국물 있는 게 당기면 3번이 좋아요. 계란·두부·냉동밥만 있어도 어느 것든 만들 수 있으니 참고용으로 활용보세요!",
+    "thinking": "The user asks in Korean for three simple dinner menu recommendations that can be made at home. I should respond in Korean with three suggestions, ideally with brief recipes/instructions. Keep it practical and concise but useful.\n\nLet me pick three varied, easy home-cooked Korean-friendly dishes:\n1. 김치볶음밥 + 계란프라이 (10분)\n2. 간장계란밥 or 두부계란밥\n3. 된장찌개 or 제육볶음? Let's vary protein types.\n\nMaybe: \n1. 김치볶음밥 (탄수화물, 반찬 필요 없음)\n2. 간장마요 스팸계란밥 / 아니 더 간단히: 대파간장계란밥\n3. 애호박된장국 or 버터양파닭 or 토마토계란국\n\nBetter to give 3 dishes with different styles: 볶음밥, 면, 국/찌개. Let's do:\n1. 김치볶음밥 (10분)\n2. 간장버터 라면 or 파스타? Simple pasta: 마늘오일 파스타? \n3. 두부된장찌개\n\nI'll give ingredients and short steps, plus time. Keep formatting clean with headers/bold and short lists. Not too long.",
+    "scripts": {
+     "HAN": 3
+    },
+    "hybrids": [],
+    "lower_en": [],
+    "tokens": 847,
+    "tok_per_s": 52.0,
+    "finish": "stop"
+   },
+   {
+    "id": "gpu",
+    "answer": "# 🧠 CPU vs 🎨 GPU\n\n## 먼저, 쉬운 이야기부터!\n\n선생님이 **\"1부터 100까지 더하기\"** 를 100번 시켰다고 해볼게요.\n\n**情况的 A: 똑똑한 천재 1명 (CPU)**\n- 아주 빠른 머리를 가진 천재가 한 명 있어요\n- 하나씩 차례대로 계산하면 **1분** 만에 다 끝나요!\n\n**情况的 B: 아이들 1000명 (GPU)**\n- 각자 문제 **한 개씩만** 계산하면 돼요\n- 다 같이 \"시작!\" 하면 **0.1초** 만에 끝나요!! 😲\n\n이게 바로 핵심 차이에요!\n\n---\n\n## 정리하면 이런 뜻! 📌\n\n| | 🧠 CPU | 🎨 GPU |\n|---|---|---|\n| 비유 | 만능 **천재 한 명** | 열심히 일하는 **학생 1000명** |\n| 하는 일 | 복잡하고 어려운 문제 | 단순한 문제를 MANY 개 |\n| 속도 | 문제 하나는 진짜 빠름 | 같은 일을 몰아서 진짜 빠름 |\n| 생김새 | 크고 강력한 코어 1~24개 | 작고 약한 코어 수천 개 |\n\n---\n\n## 그래서 언제 뭘 쓸까요?\n\n### 🎮 게임 화면은 왜 GPU가 필요할까요?\n\n게임 화면은 사실 **점(픽셀) 200만 개**를 색으로 칠해서 만들어요!\n\n- \"1번 점은 빨간색, 2번 점은 파란색...\" → 각각 **아주 단순한 계산**\n- 그런데 개수가 **200만 개**!\n- 천재 한 명이 하면 너무 오래 걸리죠? → 그래서 **특기생大军(GPU)** 이 몰아서 칠하는 거예요! 🖌️🖌️🖌️\n\n### 💻 그래서 CPU는 뭘 할까요?\n\n- \"이 버튼을 누르면 다음 화면으로 가기\"\n- \"친구가 보낸 메시지 정리하기\"\n- \"창을 열고 파일 찾기\"\n\n→ 이런 건 **앞뒤 순서가 중요한 복잡한 일**이라서, 천재(CPU)가 총괄해요! 👑\n\n---\n\n## 🍰 요리점으로 비유해볼까?\n\n- **CPU** = 모든 요리를 할 수 있는 **샤프한 총괄 셰프** 🧑‍🍳\n  - 어떤 요리든 만들지만, 한 번에 한 가지씩\n  \n- **GPU** = 김밥 **1000개**를 순식간에 말아야 할 때,\n  - 김밥만 만드는 **직원 1000명** 👥👥👥\n  - 김밥은 진짜 잘 만들지만, 스테이크는 못 해요!\n\n---\n\n## 🤖 요즘은 왜 다들 GPU를 좋아할까요?\n\n**AI(인공지능)를 키우는 일**도 딱 \"단순한 계산이 엄청나게 MANY 번\" 필요한 일이에요!\n\n> \"이 사진에서 강아지일 확률은... (계산)... (계산)... (계산)...\"\n\n이 계산이 **조단위**로 필요하니까, GPU가 없으면 AI는 아직 태어나기도 어려운 상태예요. 그래서 요즘 엔비디아 같은 회사들이 돈을 REALLY 많이 벌고 있죠!\n\n---\n\n## 📱 참고: 요즘은 둘 다 들어있어요!\n\n우리가 쓰는 **휴대폰**이나 최신 노트북에는\n🧠 CPU + 🎨 GPU가 **한 칩 안에 모두** 들어있어요!\n\n그래서 폰으로 게임도 하고, 사진도 편집하고, AI도 쓸 수 있는 거예요. 👍\n\n---\n\n### 한 줄 요약! ✏️\n\n> **CPU는 \"똑똑한 천재 한 명\", GPU는 \"열심히 일하는 학생 1000명\"**\n> 어려운",
+    "thinking": "The user wants an explanation of the difference between GPUs and CPUs that an elementary school student can understand. They wrote in Korean, so I should respond in Korean. Let me make it fun, with analogies, simple language, maybe some emoji and structure.\n\nKey concepts to convey:\n- CPU: 1~few very fast \"super smart\" workers, good at complex sequential tasks\n- GPU: thousands of \"simple but fast\" workers, good at doing the same simple thing many times at once (parallel processing)\n- Analogies: \n  - Math problem: CPU = one genius who can solve hard problems quickly; GPU = 1000 elementary students each doing simple addition super fast\n  - Drawing colors: pixel painting\n  - Kitchen: CPU = master chef who can cook any dish; GPU = 1000 people each making one kimbap\n  - Road/traffic: CPU = wide single-lane highway for fast cars; GPU = many small narrow roads\n- Why games/graphics need GPU: each pixel is a simple calculation, millions of pixels\n- Why you still need CPU: overall managing, complex logic\n- Where they're used: CPU in every computer/phone; GPU in gaming PCs, and now AI\n\nLet me write this nicely with headings, keep it engaging. Not too long — but thorough enough. Use emoji moderately.\n\nLet me structure:\n1. 한 줄 요약\n2. 이야기로 시작 (과자 Making analogy or exam analogy)\n3.具体要求: 숫자 계산 비유\n4. 그래서 언제 뭘 쓰나\n5. 정리 표\n\nLet me use the \"시험\" analogy: 1000개의 더하기 문제. CPU는 천재 한 명이 문제 하나씩 빠르게. GPU는 1000명이 각자 문제 하나.\n\nActually a better analogy: 계산기 Comparison.\n\nLet me do: \"1부터 100까지 더하기\" — hard for humans but easy... hmm, that's not parallel-friendly.\n\nBetter: 100개의 서로 다른 더하기 문제. \n- CPU: 아주 똑똑한 사람 1명이 순서대로 100개 해결 (하나에 1초 → 100초)\n- GPU: 알바생 1000명이 한 번에每人 1개 (1초 → 1초)\n\nBut if the problem is complex (like long essay writing), the 알바생 1000명은 못한다.\n\nAlso mention: CPU는 \"만능 천재\", GPU는 \"특기생大军\"\n\nAlso: 게임 화면 = 점(픽셀) 200만개 색 채우기 → 각각 단순한 계산 → GPU가 딱 좋음.\n\nAlso mention AI 학습이 GPU를 쓰는 이유.\n\nAlso mention: 요즘은 한 칩에 둘 다 들어감 (폰, M시리즈).\n\nTable summary at the end. Keep language simple: avoid jargon or explain it (병렬 처리 = 동시에 여러 가지 일하기).\n\nLength: medium — maybe 500-700 words in Korean with good formatting.",
+    "scripts": {
+     "HAN": 16
+    },
+    "hybrids": [],
+    "lower_en": [],
+    "tokens": 1500,
+    "tok_per_s": 50.4,
+    "finish": "length"
+   },
+   {
+    "id": "python",
+    "answer": "# 리스트 vs 튜플\n\n## 한 줄 요약\n\n| 구분 | 리스트 `list` | 튜플 `tuple` |\n|---|---|---|\n| 표기 | `[1, 2, 3]` | `(1, 2, 3)` |\n| 변경(가변성) | **가능** (mutable) | **불가** (immutable) |\n| 해시 가능 | ❌ (dict 키 / set 원소 불가) | ✅ (원소가 모두 해시 가능할 때) |\n| 생성 속도 | 상대적으로 빠름(여유 공간 확보) | 상대적으로 빠름 |\n| 접근/순회 | 거의 동일 | 거의 동일(미세하게 빠름) |\n| 용도 | 데이터를 모아 **조작**할 때 | meaning 있는 **固定된 데이터 묶음** |\n\n---\n\n## 1. 가장 큰 차이: 변경 가능 여부\n\n```python\nlst = [1, 2, 3]\ntup = (1, 2, 3)\n\nlst[0] = 99\nlst.append(4)\nlst.sort(reverse=True)\ndel lst[0]\nprint(lst)        # [9, 4, 2, 1]  → 자유자재로 변경\n\ntup[0] = 99       # ❌ TypeError: 'tuple' object does not support item assignment\ntup.append(4)     # ❌ AttributeError: 'tuple' object has no attribute 'append'\n```\n\n\"값을 추가/삭제\"할 수 없다는 뜻입니다. **튜플 안의 객체 자체가 불변인 것은 아닙니다** (아래 5번 참고).\n\n---\n\n## 2. 해시 가능 여부 → dict 키 / set 원소\n\n불변对象이라 해시값이 고정되므로 튜플은 키가 될 수 있습니다.\n\n```python\n# 리스트는 키로 unusable\nd = {}\nd[[1, 2]] = \"x\"\n# TypeError: unhashable type: 'list'\n\nd[(1, 2)] = \"x\"\nprint(d[(1, 2)])   # x  ✅\n\n# 좌표를 키로 쓰는 캐시 예시\nfrom functools import lru_cache\n\n@",
+    "thinking": "The user is asking in Python about the difference between lists and tuples, with example code. I should respond in Korean.\n\nLet me write a comprehensive explanation covering:\n1. Mutability (가변성 vs 불변성)\n2. Syntax\n3. Performance\n4. Hashability (dict key / set element)\n5. Method differences\n6. Duplicate handling\n7. Memory\n8. When to use which\n9. Common gotchas (tuple with mutable elements, shallow copy, single-element tuple syntax, tuple unpacking, namedtuple, list comprehension vs generator expression)\n\nLet me write good code examples.\n\nLet me be thorough but organized with headings and code blocks.\n\nLet me verify some details:\n- `sys.getsizeof` for a tuple vs list — tuple is generally slightly smaller for the same elements? Actually for small tuples, tuple overhead is less than list. list has extra space allocation. E.g., `sys.getsizeof([1,2,3])` = 88 (Python 3.11 on 64-bit), `sys.getsizeof((1,2,3))` = 64. Roughly. I should be careful with exact numbers and say \"대략\" or just avoid exact numbers. I could show the code and say results may vary.\n\n- Tuple packing/unpacking, swap.\n- Tuples with mutable contents: `t = ([1,2], 3); t[0].append(4)` works.\n- Tuple immutability is shallow.\n- Hashable tuples only if elements are hashable.\n- `list.sort()` in-place vs `sorted()`; tuples have no sort in place.\n- Named tuple, dataclass(frozen=True) as alternative for records.\n- Performance: tuple creation and iteration faster; append to list is amortized O(1) but tuple creation cost each time.\n- List slicing returns list, tuple slicing returns tuple.\n- Copy: `lst[:]`, `list(lst)`, `lst.copy()`; tuple `t[:]` creates a new tuple (no benefit since immutable).\n- `+=` behavior: list `+=` in-place extend, tuple `+=` creates new tuple. Also string similar.\n- Repeated multiplication: `[0]*3` vs `(0,)*3`.\n- Multiple assignment / unpacking works for both.\n- Tuples can be dictionary keys and set elements.\n- Type checking, `type(x) is tuple`.\n- Function returning multiple values returns a tuple.\n- `collections.namedtuple`, `_replace`.\n- Tuple as fixed record: coordinates, DB rows, dict keys, cache keys (memoization), `return` multiple values, `zip` results, `switch`-like match statements.\n- List: collections of items you modify, stacks, queues (deque), accumulations.\n\nAlso mention: single-element tuple needs trailing comma: `(1,)`.\n\nAlso: parentheses optional for tuples: `t = 1, 2`.\n\nAlso mention: `tuple` constructor, `list` constructor differences.\n\nAlso memory: list over-allocates and can hold heterogeneous types; tuple stores fixed size, elements are references.\n\nAlso mention that both store references, so immutability is about the binding of indices, not deep immutability.\n\nAlso mention: `__hash__` is None for list → unhashable, TypeError.\n\nLet me also mention performance of index lookup — basically the same. Append amortized. Tuple concatenation O(n) each time.\n\nLet me also include a small summary table.\n\nI'll write in Korean, well structured.\n\nOne more gotcha: \n```python\nt = (1, 2, 3)\nt[0] += 1  # TypeError? No — t[0] += 1 creates a new int 2 then tries to assign → TypeError: 'tuple' object does not support item assignment\n```\nRight, TypeError.\n\nAnother gotcha: default mutable argument — not related.\n\nAnother: sorting a list of tuples.\n\nAlso mention: `del`, `clear` only for list.\n\nAlso: tuple in a `match` statement for pattern matching.\n\nLet me write the answer.\n\nStructure:\n1. 한 줄 요약\n2. 핵심 차이 1: 변경 가능 여부 (가변/불변)\n3. 핵심 차이 2: 해시 가능 여부 (dict 키, set 원소)\n4. 핵심 차이 3: 성능/메모리\n5. 문법 차いや 주의점 (쉼표, shallow immutability, += 동작)\n6. 메서드/연산 비교 표\n7. 언제 무엇을 쓸까\n8. 대안: namedtuple, frozen dataclass\n9. 정리\n\nI'll include code examples throughout. Keep it readable.",
+    "scripts": {
+     "HAN": 4,
+     "HIRAGANA": 2
+    },
+    "hybrids": [],
+    "lower_en": [],
+    "tokens": 1500,
+    "tok_per_s": 53.8,
+    "finish": "length"
+   }
+  ]
+ },
+ "proxy": {
+  "summary": {
+   "han": 0,
+   "other_scripts": {},
+   "hybrids": 5,
+   "lower_en": 22,
+   "empty_answers": 2,
+   "tokens": 11835,
+   "tok_per_s": 48.5
+  },
+  "control_zh": {
+   "answer": "I'll read an economics book in the library tomorrow",
+   "han_in_answer": 0,
+   "finish": "stop"
+  },
+  "rows": [
+   {
+    "id": "silhak",
+    "answer": "## 조선 후기 실학 사상의 특징\n\n**1. 실사구시(실제고구시)**\n성리학적 이상주의와 문헌에 매몰된 학문을 비판하고, 실제 정치·경제·사회 문제를 해결하는 실용적 학문을 지향했습니다.\n\n**2. 경제 실학의 발달**\n이익은 『전시요의』에서 이용후생을, 박세당은 통공재국을 주창하며 농상공업과 화폐·무역의 중요성을 인정했습니다. 정약용은 균전제·병포제 등 과세와 군역 제도 개혁을 제시했습니다.\n\n**3. 개방성과 세계관의 전환**\n박지원·홍대용 등 북학파는 청의 문물과 서양의 천문·지리·수리 기술을 적극적으로 배워야 한다고 주장하며 화이관(hua-i quan)을 넘서는 새로운 세계관을 열었습니다.\n\n**4. 민본 사상과 신분 차별 비판**\n노비·천민 계층의 천시를 비판하고, 사민일치(사제·민초 동일)와 양민 양서 같은 신분 제도 개혁론을 전개했습니다.\n\n**5. 한계와 의의**\n봉건 질서를 전제한 개혁에 그쳐 근대로 발전하지 못했으나, 이후 개화·근대 사상의 토대가 되었습니다.\n\n*(약 400자)*",
+    "thinking": "The user asks in Korean for an explanation of the characteristics of late Joseon Silhak (practical statescraft) thought, about 400 characters (Korean characters, 자). Let me write a well-organized explanation of around 400 자.\n\nKey points:\n- 17~19세기, 사회 현실 개혁 요구\n- 실사구시(실제고구시,  tatsächliche investigation for practical use) — 주리론/성리학 중심에서 현실.focus\n- 실용주의, 경제 정의 (이용후생, 통공재국), 농상모무 중시\n- land reform (균전제, 대동법 확대), 폐시통용(과감제), 병포제, 군역 개혁\n- 사민일치, 상군설, 삼평설(이익hun?)\n-science, technology: 거중기, 수리 기술, 지리학, 실학자 유형\n- 북학파 (박지원, 홍대용, 윤두서...) 청 나라 문물 및 서양 문물 수용, 반한화? 실사구시\n- 유형원, 이익, 박세당, 김창집 etc.\n- 후기: 정신적 실학파 (다산), 북학파, 그리고 조선 말 개화사상 (최제우? no) — 박규수, 정약용의 제자들\n- 한계:ootoo 봉건 체제 안에서 개혁, 한계\n- Also 서학 수용 — West learning.\n\nLet me write ~400 characters. Korean character count including spaces? Usually 400자 including spaces is fine; I'll aim around 380-420 characters including spaces.\n\nLet me draft:\n\n\"조선 후기 실학은 17세기 국(border)... \"\n\nDraft:\n\"조선 후기 실학은 임진왜란과 병자호란, 만주 정복이라는 shocks... \"\n\nBetter structured draft:\n\n\"조선 후기 실학은 17세기 이후 국내외적 변화 속에서 성리학적 이상론에서 벗어나 현실 문제를 해결하려 한 사상이다. 첫째, 실사구시(실제고구시)를 표방하며 kinh전 구석에 갇힌 학문을 비판하고 실제 정치·경제 문제 해결에 기여하는 학문을 지향했다. 둘째, 농상(physiocracy)과 이용후생, 통공재국을 앞세워 상공업과 무역의 중요성을 강조하고 토지·과세 제도의 개혁(균전제, 대동법 확대, 병포제)을 주장하는 경제 실학이 발달했다. 셋째, 북학파에서는 Qing 문물과 서학(천문·지리·수리 기술)을 적극적으로 수용하며 대등한 문화관과 개방적 세계관을 제시했다. 또한 노비와 천대 계층의 신분 차별을 비판하는 사민일치·양민 양서 등의 사상과 과학·지리·실용 기술에 대한 연구가 활발했다. 그러나 이는 봉건 질서를 전제한 개혁에 그쳐 자본주의적 근대로 발전하지 못했다는 한계도 지니며, 이후 개화·근대 사상의 기반으로 발전했다.\"\n\nCount roughly: that might be around 400+. Let me count approximately. I'll estimate. It's likely fine — around 420-450. Let me trim a bit.\n\nI should avoid mixed language errors (\"Qing\" → 청, \"경전\" not \"kin전\"). Let me write clean Korean.\n\nLet me count more carefully by drafting final and estimating. I'll aim for roughly 400 characters including spaces.\n\nFinal text:\n\n\"조선 후기 실학은 임진왜란과 병자호란, 청의 정복으로 인한 충격 속에서 성리학적 이상주의를 뒤로하고 현실 개혁에 나서려 한 사상이다.\n\n첫째, 실사구시(실제고구시)를 표방했다. 문헌에 매달리는 고증적 학문을 비판하고 실제 정치·경제·사회 문제를 해결하는 실용 학문을 지향했다.\n\n둘째, 경제 실학의 발달이다. 이하는 『전시요의』에서 이용후생을, 정약용은 통공재국과 군역·과세 제도 개혁을 주장하며 농상공업과 화폐·무역의 중요성을 인정했다.\n\n셋째, 개방성이다. 박지원·홍대용 등 북학파는 청의 문물과 서양의 천문·지리·수리 기술을 적극 배워야 한다고 제안하며 새로운 세계관을 열었다.\n\n넷째, 신분 차별 비판과 민본 사상이다. 노비·천민의 천시를 지적하고 사민일치와 양민 양서를 요구했다.\n\n다만 이는 봉건 질서 안에서의 개혁에 머물러 한계를 지녔으며, 뒤에는 개화사상의 토대가 되었다.\"\n\nNote: 정약용은 북학파가 아니라 다산 파 — I should say 정약용(다산). Fine, I mention him separately as \"통공재국\" 주장 — yes 다산의 통공재국. Good.\n\nCharacter count: let me roughly count. Paragraph 1: ~75 chars. P2: ~75. P3: ~85. P4: ~70. P5: ~45. P6: ~45. Total ~395 plus spaces. Good, near 400.\n\nFormat: maybe use short headers or numbered points. Keep it concise. I'll use a brief intro and bullet-ish points.\n\nShould I offer to expand? A brief closing line maybe not necessary. Keep it clean.",
+    "scripts": {},
+    "hybrids": [],
+    "lower_en": [
+     "quan"
+    ],
+    "tokens": 1499,
+    "tok_per_s": 48.4,
+    "finish": "stop"
+   },
+   {
+    "id": "semicon",
+    "answer": "# 반도체 8대 공정 요약\n\n> 참고: \"8대 공정\"이라는 표현은 교재·회사마다 구분 기준이 조금씩 다릅니다. 가장 널리 쓰이는 **웨이퍼(전공정) 기준**으로 정리했습니다.\n\n## 전체 흐름\n\n**Large(Front-end) 웨이퍼/소자 제조 → Middle(Wafer Test) → Back-end(패키징·최종 테스트)**\n\n## 웨이퍼 제조 8대 공정\n\n| # | 공정 | 핵심 내용 |\n|---|---|---|\n| 1 | **웨이퍼 제조** | polysilicon 결정성장(취래스키법) → 잉곳 → 슬라이싱 → 연마·세정으로 원판형 기판 제작 |\n| 2 | **산화 (Oxidation)** | 실리콘 표면에 SiO₂ 유전막 성장 (thermal / dry·wet oxidation) |\n| 3 | **박막 증착 (Deposition)** | 배선·절연막 등을 얇게 쌓음 — CVD, PVD(스퍼터링), ALD |\n| 4 | **포토리소그래피 (Photolithography)** | 레지스트 도포 → 노광(EDA 마스크 사용) → 현상으로 회로 패턴 전사. **회선",
+    "thinking": "The user is asking about the \"8 major semiconductor processes\" (반도체 8대 공정) in Korean. Let me think about what this typically refers to.\n\nIn Korean semiconductor industry education/training contexts, \"반도체 8대 공정\" often refers to a classification of the main process technologies. Let me recall.\n\nThere are a few common frameworks:\n\n1. Front-end (웨이퍼 공정/소자 공정) vs Back-end (어셈블리/패키징/테스트)\n\n2. The \"8대 공정\" commonly cited in Korean textbooks/materials for semiconductor manufacturing (특히 디스플레이/반도체 공정 교육):\n   - 웨이퍼 제조 (Wafer fabrication / Single crystal growth & ingot slicing)\n   - 포토마스크 제작 (Photomask)\n   - 산화 (Oxidation)\n   - 포토리소그래피 (Photolithography)\n   - 식각 (Etching)\n   - 불 pure 순도... hmm\n   \nActually, let me think about the common list. In Korean 반도체 입문 교재, \"반도체 제조 8대 공정\"으로 자주 언급되는 것:\n\nSome versions list:\n1. 웨이퍼 제조공정 (Crystal growth, Ingot, Wafering, Polishing, Cleaning)\n2. 포토마스크 제작공정\n3. 산화공정 (Oxidation)\n4. 박막증착공정 (Deposition - CVD, PVD)\n5. 포토리소그래피공정 (Photolithography)\n6. 식각공정 (Etching)\n7. 불순물 도입공정 (Ion implantation / Diffusion)\n8. 화학기계적 연마 (CMP) / 세정\nThen 패키징/테스트.\n\nAlternatively, there's a well-known \"반도체 8대 공정\" in the context of displays... no.\n\nActually, there is a commonly used list in Korean 네이버 지식iN / 교재 for \"반도체 8대 공정\":\n1. 웨이퍼 제조 (Wafer Fabrication)\n2. 포토마스크 제작\n3. 산화 (Oxidation)\n4. 리소그래피 (Photolithography)\n5. 식각 (Etch)\n6. 불순물 주입 (Ion Implantation / Doping)\n7. 박막 증착 (Thin Film Deposition)\n8. 금속화/배선 (Metallization)\n그리고 CMP, 세정, 패키징, 테스트\n\nHmm, but there's also the \"반도체 후공정 8대 공정\" which is different.\n\nAlso there is a concept in Korean: \"반도체 제조 8대 공정\" = \n- 결정성장 → 웨이퍼 제작 → 포토마스크 제작 → 디바이스 제조 → 테스트 → 패키징 → 어레이 테스트 → 최종 테스트\n\nHmm, let me think of another well-known one. Actually I recall \"반도체 8대 공정\" appearing in 한국산업인력공단 materials or in 반도체 소자 제조 교재 as:\n\n1. 웨이퍼 준비(Wafer Prep)/Cleaning\n2. 산화(Oxidation)\n3. 리소그래피(Photolithography)\n4. 식각(Etching)\n5. 도핑(Doping: Ion implantation/Diffusion)\n6. 박막증착(Deposition)\n7. CMP(화학기계적 연마)\n8. 금속배선(Metallization/Interconnection)\n\nI think the best answer would be to present a commonly-used version while noting that the exact list varies by textbook/company, and also explain the front-end/back-end structure. Also mention the 8-step wafer fab flow.\n\nActually, I want to be careful and honest: \"반도체 8대 공정\" isn't a single standardized term — different materials define it differently. I should present the most common version and note variations.\n\nLet me structure a good answer:\n\n**개요**: 반도체 제조는 Large Front-end (디바이스/웨이퍼 공정) → Middle (어레이/TEST) → Back-end (패키징/테스트)\n\n**표준적 8대 공정 요약** (가장 많이 쓰이는 버전):\n0. 웨이퍼 제조 (결정성장 → 잉곳 → 슬라이싱 → 연마/세정)\n1. 산화 (Oxidation) - SiO2 막 생성\n2. 박막 증착 (CVD/PVD/ALD)\n3. 포토리소그래피 (Photo + Resist + Exposure + Develop)\n4. 식각 (Dry/Wet Etch)\n5. 불순물 주입 (Ion Implantation / Diffusion) + 어닐링\n6. CMP (화학기계적 연마) / 세정\n7. 금속화/배선 (Metallization, Damascene) - W, Cu, Al\n   (+ 패키징/테스트)\n\nThen also mention alternative 8-step view:\n웨이퍼 제조 → 포토마스크 제작 → 소자 제조(위 공정 반복) → wafer test → 다이어터링/다이스 본딩 → 와이어 본딩/플립칩 → 몰딩 → 패키지 테스트/최종 검사\n\nI'll write it in Korean, use a table maybe, and keep it reasonably concise but informative. The user asked \"간단히 요약\" so keep it digestible but useful. I'll add a note that naming varies.\n\nLet me include cycle repetition note: these steps repeat 20-50+ times (수십 번 반복) for multi-layer.\n\nFormat: Short intro, then a numbered list with brief explanation each, then a short section on the overall flow, then note on variation. Use markdown headers modestly.",
+    "scripts": {},
+    "hybrids": [],
+    "lower_en": [
+     "polysilicon",
+     "thermal",
+     "dry",
+     "wet",
+     "oxidation"
+    ],
+    "tokens": 1500,
+    "tok_per_s": 53.0,
+    "finish": "length"
+   },
+   {
+    "id": "analects",
+    "answer": "**논어의 핵심 사상 (약 300자)**\n\n논어는 공자와 그 제자들의 언행을 기록한 책으로, 핵심 사상은 '인(인애, 사랑)'이다. 인은 사람다움의 근본적 도덕력으로, '충(남을 이루어 줌)'과 '서(상대방을 배려함)'로 실천된다. \"내가 원하지 않는 것을 남에게 주지 말라\"는 기물종인지가 그 원칙이며, 예(예절과 질서)를 통해 이를 바르게 표현했다. 가정에서의 효제를 근본으로 삼아 나라를 다스리려 한 정본치국( 정본이서) 사상도 중심을 이룬다. 군자는 이익이 아니라 의를 따르고, 배움과 반성을 통해 스스로를 갈고닦아 인덕을 완성해 가는 것을 이상으로 삼았다.",
+    "thinking": "The user asks about 논어 (Analects) core thought in Korean, about 300 characters. Let me write a concise Korean explanation, around 300자 (Korean characters, presumably including spaces or not — roughly 300 characters).\n\nCore ideas: 인(-ren, benevolence/humaneness), 의(righteousness), 예(propriety), 지( wisdom), 신뢰(신/ trust), 효제(효도), 중용, 인정을 통한 인륜, 군자 개념, 학습과 반성(배움), 정명(구정), 치국(정이 일치 - 가정에서의 효를 나라에 적용), 노인(자기가 원하지 않는 것을 남에게 하지 말라), 복리(복귀이도), 배움의 기쁨, 실용적 도덕/정치, 초월적 신보다 인륜.\n\nWrite ~300 characters in Korean. Let me draft.\n\n\"논어는 공자와 그 제자들의 언행을 기록한 책으로, 핵심은 '인(인애, 사랑)'이다. 인은 내면의 도덕적 힘이며, 이는 '충(어진 마음)'과 '서(배려)'로 실천된다. 자기 뜻이 아닌 것을 남에게 주지 않는 '기물종인지'가 그 원칙이다. 또한 '예'로 이를 바르게 표현하고, 가정의 효제를 근본으로 삼아 나라를 다스리려 했다. 군자는 이익이 아니라 의를 따르며, 배움과 반성을 통해 스스로를 갈고닦아 인덕을 실현하는 이상적 인물이다.\"\n\nCount: roughly let me estimate. That's about 280-300 characters. Good.\n\nMaybe add a brief note. I'll keep it clean and around 300자.",
+    "scripts": {},
+    "hybrids": [],
+    "lower_en": [],
+    "tokens": 571,
+    "tok_per_s": 47.8,
+    "finish": "stop"
+   },
+   {
+    "id": "edo",
+    "answer": "",
+    "thinking": "The user asks for an explanation of Edo period Japanese culture in Korean, about 300 characters (Korean characters). Let me write about 300자 in Korean. Let me aim for roughly 300 characters including spaces, or maybe without. Let me write a concise paragraph.\n\nContent: Edo period 1603-1868, Tokugawa shogunate, peace and isolation (sakoku), urban culture of Edo/Osaka/Kyoto — chōnin culture, kabuki, ukiyo-e, haiku, hanben/goshuin? Let's mention: 상인 문화(천민문화) 발달, 부유한 상인들의 사치, 기예(게이샤), 다도, 이헤이(floating world), 우키요에, 가부키, 하이쿠(마쓰오 바쇼), 소학교? Not elementary schools — terakoya 사찰터 학당, 양학, 란학, 국학(본국코쿠가쿠), 도시 인구 증가, 극장, 요시와라, 다루바(연극표), Kamiigusa kitabuki... also 규카쿠? Also 문화재: 네스트리안? Also 서민 문화: 기모노 유행 변화, 다방(코히), 간세이(전미) 시대, 메이지 유신으로 끝.\n\nLet me write ~300자 in Korean.\n\nDraft:\n\n\"에도 시대(1603~1868)는 도쿠가와 막부가 세운 장기 평화와 해금 시기였다. 물자와 사람이 모인 에도·교토·오사카에서 무사 중심의 유교 질서 아래서도 부유해진 상인들이 주역이 되어 고가(천민) 문화가 꽃피웠다. 가부키와 겐키, 우키요에 판화, 요시와라 소설, 마쓰오 바쇼의 하이쿠가 대중 속으로 깊이 스며들었고, 다도와 화가(화가)·기게이 문화도 함께 발전했다. 서원(테라코야)에서 배운.basic 교육, 양학·란학·국학 등 학문도 활발했다. 그러나 신분 법제와 검약령으로 계층이 고착되었고, 막부의 해금은 1853년 페리 함대 이후 열강의 압력에 흔들리며 메이지 유신으로 막을 내렸다.\"\n\nLet me count characters roughly. Should be around 300 including spaces. Let me count.\n\nI'll count segments:\n\"에도 시대(1603~1868)는 도쿠가와 막부가 세운 장기 평화와 해금 시기였다.\" — hmm \"해금\" isn't right; it was Sakoku (쇄국). Let me say \"쇄국 정책과 통치로 이어진 시기였다.\" Better.\n\nLet me revise:\n\n\"에도 시대(1603~1868)는 도쿠가와 막부가 이끈 장기 평화의 시기였다. nationwide...\" \n\nFinal text:\n\n에도 시대(1603~1868)는 도쿠가와 막부가 통치하며 전국 싸움 뒤 오랜 평화와 쇄국 정책을 유지한 시기다. 에도·교토·오사카 등 도시가 성장하면서 무사 중심의 유교 질서 아래에서도 물욕과 재미를 중시하는 상인 계층, 이른바 천민(정민) 문화가 피어났다. 가부키와 엔키, 우키요에 판화, 요시와라 소설, 마쓰오 바쇼의 하이쿠가 서민과 함께 발전했고, 다도와 기예(케이세이) 문화도 정교해졌다. 절터의 서원(테라코야)에서 읽기·쓰기·계산을 가르치며 백성의 문자 수준이 높아졌고, 국학·양학·란학이 공존했다. 다만 신분 법제와 검약령으로 계층은 고착되었다. 1853년 페리 함대의 내항으로 국문이 흔들리고 이 순간을 지나 메이지 유신과 함께 막을 내렸다.\n\nThat's maybe longer than 300. Let's count approximately: \n\nSentence1: \"에도 시대(1603~1868)는 도쿠가와 막부가 통치하며 전국 싸움 뒤 오랜 평화와 쇄국 정책을 유지한 시기다.\" ~ about 58 characters.\nS2: \"에도·교토·오사카 등 도시가 성장하면서 무사 중심의 유교 질서 아래에서도 물욕과 재미를 중시하는 상인 계층, 이른바 정민 문화가 피어났다.\" ~ 75\nS3: \"가부키와 엔키, 우키요에 판화, 요시와라 소설, 마쓰오 바쇼의 하이쿠가 서민과 함께 발전했고, 다도와 기예 문화도 정교해졌다.\" ~ 68\nS4: \"절터의 서원(테라코야)에서 읽기·쓰기·계산을 가르치며 백성의 문자 수준이 높아졌고, 국학·양학·란학이 공존했다.\" ~ 60\nS5: \"다만 신분 법제와 검약령으로 계층은 고착되었고, 1853년 페리 함대의 내항 이후 문을 열어 메이지 유신과 함께 막을 내렸다.\" ~ 62\n\nTotal ~323. Close enough to 300. Maybe trim slightly. Fix \"전국 싸움\" → \"전국 시대 끝\". Also \"천민(정민)\" — actually chonin is 상민/천민; \"정민(defined)\" hmm. In Korean, 에도 시대 상인 계층은 \"정민(defined)\" — the term is \"정민(defined)\"? The Japanese term is chiniu? Actually the class was </tool_call>(defined) — the Edo class hierarchy: 사・농・상・공 (shi-no-shō-kō). Merchants were at bottom. Korean: 상민. The culture is called \"천민 문화\" or \"정민 문화\" — in Korean scholarship it's often \"천민(defined) 문화\" or \"정민(defined)\". Hmm, actually the term \"정민\" isn't standard. Let me just use \"상민(defined) 문화\" or simply \"서민 문화(천민 문화)\". In Korean textbooks, they use \"천민 문화\" or \"정민 문화\"... I recall Korean texts say \"에도 문화는 상인 계층, 즉 '천민(defined)'\"... Hmm. The Japanese chnetin: defined. Let me just avoid the term and say \"상인 계층의 문화, 이른바 '천민(defined) 문화'\". Simpler: \"상민·천민 문화\" or \"천민(defined)\" — I'll write \"상민 계층(센민)의 문화\". Actually safest: \"",
+    "scripts": {},
+    "hybrids": [],
+    "lower_en": [],
+    "tokens": 1500,
+    "tok_per_s": 48.5,
+    "finish": "length"
+   },
+   {
+    "id": "russia",
+    "answer": "# 러시아 혁명의 원인\n\n## 1..political: 정치 — 절대군주의 고착\n- **차르 니콜라 2세**는 자유주의적 헌법을 거부하고 독재 체제를 고수했습니다.\n- 1905년 혁명 후 만든 **두마(의회)** 를 실질적 권력 없이 전전happy거리며, 의회 정치로 나아가지 못했습니다.\n- 황태자의 알료파(라프틴) 스캔들과 조정의 부패가 왕실에 대한 신뢰를 갉아먹었습니다.\n\n## 2. 사회적 — 급격한 계층 갈등\n- 인구 약 80%가 **농민**이었고, 소규모 토지를 영유하며 technologically 낙후된 농업 state.\n- 귀족·성직계는 토지와 특권을 독점했고, 노동자는 장시간 노동·열악한 조건에서 일했습니다.\n- 19세기 말 빠르게 성장한 **산업 프롤레타리아트**는 조직화되어 급진적 사상에 열려 있었습니다.\n\n## 3. 경제적 — 서구보다 뒤처진 자본주의\n- 러시아는 서유럽보다 늦게 산업화를 시작해 자본·기술이 부족했고, 외자(특히 프랑스)에 의존했습니다.\n- 1890년대 Witte의 급진적 근대화 정책은 성과를 냈지만 농민 수탈과 빈곤을 심화시켰습니다.\n\n## 4. 전쟁 — 결정적 도화선\n- **러일전쟁(1904–05)** 참패: \"흥분 없는 금요일\" 항의 시위로 1905년 혁명 발발, 그러나 차르는 살아남음.\n- **제1차 세계대전**은 치명타가 되었습니다.\n  - 군수품 부족, 전력·석탄·식량 수송 마비\n  - 군인 피해 속출, 전사자 증가, 사기 급락\n  - 니콜라 2세까지 직접 군 사령관으로 나서며 책임이 그에게 집중됨\n\n## 5. 1917년 2월 — 체제의 붕괴\n- 페트로그라드(상트페테르부르크) **여성의 빵 시위**로 시작nine 총파업으로 확산\n- 군대가 진압을 거부, 정부 관료 마비 → 차르 퇴위(2월 17일)\n- interim government(임시정부)가 **전쟁 계속 참전**을 천명하며 실각, 볼셰비키가 \"평화·토지·빵\"을 내세워 10월(11월) 봉기에서 승리\n\n## 요약\n> **절대군주제의 경직 + 농민·노동자의 깊은 불만 + 낙후한 경제**라는 구조적 모순 위에, **제1차 세계대전의 참혹한 실패**가 압력을 가중시켜 1917년 체제가 무너진 것입니다.\n\n필요하시면 2월 혁명과 10월 혁명의 차이, 또는 혁명 이후 소비에트 연립국성(CIS) 형성 과정도 정리해드릴게요.",
+    "thinking": "The user asks in Korean for a brief summary of the causes of the Russian Revolution. I should provide a concise, well-organized summary in Korean.\n\nLet me structure it: long-term causes (autocracy, social structure, economic backwardness, industrialization problems), the Russo-Japanese War and 1905 revolution, WWI, Nicholas II's mistakes, Rasputin, food shortages in Petrograd, February Revolution 1917, then October Revolution (Bolsheviks).\n\nI'll write in Korean with clear headings and bullet points, keeping it \"간단히\" (briefly) summarized but informative.",
+    "scripts": {},
+    "hybrids": [
+     "전happy",
+     "작nine"
+    ],
+    "lower_en": [
+     "happy",
+     "technologically",
+     "nine",
+     "interim"
+    ],
+    "tokens": 815,
+    "tok_per_s": 47.6,
+    "finish": "stop"
+   },
+   {
+    "id": "samguk",
+    "answer": "",
+    "thinking": "The user asks in Korean to introduce three main characters from Romance of the Three Kingdoms (삼국지). I should respond in Korean with a nice introduction of three key figures. Let me pick the most iconic: 유비 (Liu Bei), 조조 (Cao Cao), 제갈량 (Zhuge Liang) — or 관우. Let me do a good, structured introduction with historical background.\n\nLet me be accurate about the novel vs. history. I'll present:\n\n1. 유비 (Lưu Bị, 161~223) — 자는 현덕 ( explanations: 유비, 한 황족의 후손, 맹덕, 경주 황성 사람, 삼고초려, 촉한 건국, 백제... no, 제갈량, 관우, 장비와 결의(난제의결은 소설)), 이백제 (Liaodong), 여포와 술�고..., 관도... no. Key battles: 관우·장비와 함께, 삼고초려(예언: 소설), 적벽대전, 한중 정복, 의릉 원정에서 사망 → 백제? no, 백제? — actually 백제 is Korea; the correct term is 백제? No! The correct is \"백제\"? No. Liu Bei died at Yong'an (백제? ) — the palace is 백제 palace = 백제? Let me think:  White Emperor City = 백제 (백제 city)? Actually -white emperor city = 백제 Chengdu... The Chinese is  White Emperor City (백제,  백제). In Korean it's 백제(white emperor city)? No, the Korean reading of  White Emperor City (백제성) would be Baekje-seong which conflicts with Baekje kingdom. Korean sources call it 영안(백제) or \"백제성\". Hmm, common Korean translations: \"유비는 영안(백제)에서 병사했다.\" Actually the typical Korean rendering is \"백제성(white emperor city)\". To avoid confusion, I'll say \"영안(오늘날 중칭 충현)에서 병사했다\" — Liu Bei died at Baidicheng/Yong'an in 223, at Yiweng (의릉? no, 영안). He died in June 223 after the defeat at Yiling (222). He entrusted Liu Shan to Zhuge Liang — \"백제부탁\" (entrusting at White Emperor City,  White Emperor City =  Yong'an). Common Korean: \"백제부탁(white emperor city)\". I'll just say \"유선을 제갈량에게 맡기고 세상을 떠났다.\"\n\n2. 조조 (Tsu Cao, 155~220) — 자는 맹덕, 표자(소자)? Actually 조조의 자는 맹덕 (Mono). His original name was 조일? He was given name SO, 자 맹덕, 고향 교현 (Today's 안현, 안후이). 위공, 한 무제... He is \"위\" founded by his son 조비. Known as 간웅 (cannon/hero in chaos), 시인 (poet: 관창행, 연행행, 하북?) — 명백: \"동시\", \"주공래\", \"관창행\". Also known for 살해? Novels portray him as negative (간웅). Key: 유비 죽임, 여포 정벌, 원소와 관도대전, 원술, 유표 정벌(경주), 적벽대전 패배, 한중 장비와 충돌, 위공이 되고 죽기 전에 진Book... He was a statesman, military strategist, and poet. 위국 건국 기반.\n\n3. 제갈량 (181~234) — 자는 공명, 호는 Wolryong(월량). 산동 양도(양명) 사람, 경주 제갈량? Actually he was from Langya Yangdu (산동), moved to 경주(양무) with uncle. 삼고초려 → 촉한 재상, 육출기원(북벌), 여의병, 목출? Died at 오장원(오장원, 234). Known for 충성, 지략. 소설에서 기략의 화신 — 공성계? no. In the novel he's depicted with 도사적 능력 (east wind, empty city strategy). Also 관우? \n\nMaybe better: 유비, 조조, 제갈량 — classic trio. I could also mention 관우 briefly. Let's include a brief \"그 외\" note.\n\nFormat: Use headers for each person with a short profile (자/호, sinh-death, 고향, 역할) and then 3-5 bullet points or a paragraph. Keep it engaging and readable. Add a closing note comparing novel vs history. Moderate length — not too long.\n\nLet me write in Korean with accurate details.\n\nDetails check:\n- 유비: 161~223 (223 June 10). 자 현덕(Explanation: 현덕? \"Explanation\" is  - I'll write \"자는 현덕(Explain)\"). 고향: 유주 탁현(Today's Hebei Zhuozhou). 한 황족의 후손이라 주장(중산 정왕의 후손). 초등학교 때 대나무 의자? no. Known for 인의, 굴절 — 관우·장비와 난제의 결의(소설). 여포에게 패배하며 전전, 소학에 từ... \"유비는 설득\" — 삼고려. 적벽대전에서 손권·유비 연합. 219 한중왕? 221 황제 즉위(소한? \"서한\"), 222 손권에게 복수하다 의릉에서 대패, 223 병사.\n- 조조: 155~220, 자 맹덕, 고향 예주 교현(Today's 안후이 하양). 가난한(?) — 그는 환관 조태의 양손자의 아들로 신분 문제. 소령현 현예(현령)로 시작, 난토벌 공로, 한 황제를 허도로 호위(196), \"천자를종\" poly. 관도대전(200)으로 원소 격파, 북방 통일. 208 경주 원정, 적벽대전 패배. 208 위공, 216 위왕. 시가: 관창행, 연행행. 간웅 — \"간웅\" in 소설, but historically a great statesman/military man/poet. Also 살해: 부패살(의친왕?), 화타 이야기.\n- 제갈량: 181~234, 자 공명, 호 월량, 산동 양도 출신, 형이 제갈현(형제? ) — uncle 제갈현 died in 경주, so he lived there. 경주",
+    "scripts": {},
+    "hybrids": [],
+    "lower_en": [],
+    "tokens": 1500,
+    "tok_per_s": 42.1,
+    "finish": "length"
+   },
+   {
+    "id": "mood",
+    "answer": "많이 지쳤구나… 요즘 이런 얘기 들으면 진짜로 좀 쉬라고 하고 싶어지더라.\n\n쉬는 방법도 어떤kind의 피곤인지에 따라서 different한 게 좋은데, 몇 가지 던져볼게.\n\n**머리만 지쳤을 때** — 이럴 땐 오히려 \"몰입\"이-rest에 좋아요. 게임, 드라마, 책, 뭐든 생각이 안 나게 만드는 거예요. 다만 스크롤만 몇 시간 하는 건 대체로 rest가 안 되고 공허해져서 비추.\n\n**사람이 지쳤을 때** — 주말 반나절은 일부러 아무한테도 안 알리고 있어보는 거예요. 혼자가서 산책하거나, 카페에서 혼자 앉아서 아무것도 안 하기.\n\n**몸은 안 쓰고 머리만 계속 돌고 있을 때** — 몸 쓰는 게.restore에 좋아요. 한 1시간 걷기, 목욕 길게 하고 나가기, 땀 slightly 나는 정도 운동. 잠을 못 자는 사람이 있는데, 이런 게 밤잠 잘 자게 만들어줘요.\n\n그리고 하나만 지켰으면 하는 건 — 주말에 \"아무것도 안 하기로\" 정해진 시간을 명시적으로 만들어두는 거예요. 안 한 게 죄송하게 느끼지 않는 조건으로요. 그게 없으면 주말이 밀린 설거지와 정리로 다 새버리는 경우가 많아서.\n\n혹시 지금 피로가 어떤 쪽이야? 일이 많아서 시간적으로 지친 건지, 아니면 사람 관계나 판단 같은 게 겹겹이 쌓인 건지에 따라서 추천이 좀 달라질 것 같아.",
+    "thinking": "The user is speaking casually in Korean, expressing tiredness from too much work lately, and asking what they could do over the weekend to rest. This is a casual, conversational message. I should respond warmly and helpfully in Korean, matching their casual tone (they used 반말-ish/casual \"지쳤어\" — actually they used 해체 \"지쳤어\", \"쉬면 좋을까?\" which is casual/informal but polite-ish. I should probably respond in a friendly polite-casual tone — Korean 해요체 or 존댓말 friendly. Given they used 반말-y forms, but I don't know their preference. Safer: friendly 해요체 (존댓말 but casual tone), which is warm without being overly formal. Actually since they used 반말, responding in 존댓말 could feel distant... but the safe default with strangers is polite. I'll use a warm 해요체.\n\nI should avoid being preachy or listing a huge generic list. Better: acknowledge, then ask a couple of quick questions OR offer a few concrete options based on different \"types\" of tiredness. Actually a good approach: give a short set of ideas grouped by what kind of rest they need, and ask what they lean toward. Keep it concise — not a giant wall of text.\n\nLet me think about genuinely useful ideas rather than generic \"take a bath, watch a movie.\" Some useful framing: tiredest from work is often mental/social — so passive consumption can actually be draining; something with light physical movement or low-stakes engagement often restores better. Also \"rest\" that requires decisions can be tiring.\n\nConcrete ideas:\n- 완전 방치형 휴식: 하루 아무 계획 없이 자기, 알림 끄고, 밀린 잠 자기\n- 몸 쓰는 휴식: 산책, 공원 앉아서 아무것도 안 하기, 목욕/사우나\n- 몰입형 휴식: 게임, 책, 악기, 그림 — 생각이 안 나는 활동\n- 사람 없이 있는 시간: 카페에서 혼자, 혼밥\n- 미련 정리: 일 관련 생각 날 때 메모해서 넘기기\n\nAlso mention: 주말 하루는 일부러 아무것도 안 하기로 정하기. And a caution: 주말에 밀린 집안일/설거지로 다 쓰지 않게.\n\nKeep it moderately short. Maybe 150-250 words in Korean with a light question at the end. Use a little formatting maybe — a few bullets is fine, but keep it feeling conversational, not like a report. I'll use minimal bullets.\n\nI shouldn't over-structure with headers for such a casual chat. Let me write it naturally.",
+    "scripts": {},
+    "hybrids": [
+     "떤kind"
+    ],
+    "lower_en": [
+     "kind",
+     "different",
+     "rest",
+     "slightly"
+    ],
+    "tokens": 886,
+    "tok_per_s": 45.1,
+    "finish": "stop"
+   },
+   {
+    "id": "cook",
+    "answer": "## 1. 김치볶음밥 + 계란후라이 (약 15분)\n**재료**: 밥 1공기, 김치 1/2팩, 마요네즈 조금, 계란 1~2개\n1. 잘 익은 김치를 잘게 썰어 중불에서 3~4분 볶아요.\n2. 밥을 넣고 국자가 풀릴 때까지 잘 섞어 볶습니다.\n3. 간은 김치 국물 한 스푼 또는 참치액 조금으로. 불을 끄고 참기름 한 바퀴 둘러요.\n4. 계란후라이를 올리고 Kim 배추김치·마요네즈 조금 곁들이면 끝.\n\n> 팁: 남은 밥이 있으면 제일 쉽고 배부른 메뉴예요. 김치는 설탕 한 꼬집 넣으면 단맛이 돌아와요.\n\n## 2. 토마토 참치 파스타 (약 15분)\n**재료**: 파스타면 150g, 통조림 토마토 반통(또는 방울토마토 8개), 참치캔 1개, 마늘, 고춧가루 조금\n1. 면을 소금 넣은 끓는 물에 포장이 적힌 시간보다 1분 짧게 삶아요.\n2. 올리브유에 다진 마늘 1쪽을 볶고, 토마토를 넣고 5분간 뭉개면서 끓입니다.\n3. 참치(기름은 빼고)와 면 일부를 넣어 2분 더 볶아요. 국물이 적으면 면 삶은 물 조금 추가.\n4. 후추·파슬리·소금으로 간하고 올리브유 조금 둘러요.\n\n> 매운 걸 좋아하시면 고춧가루나 고추기름 한 스푼 넣으면 잘 맞아요.\n\n## 3. 두부애호박 계란국 (약 15분)\n**재료**: 두부 반 모, 애호박 1/2개, 계란 2개, 대파, 된장 조금\n1. 애호박을 반달aign으로 썰어 물 500ml에 넣고 5분 끓여요.\n2. 된장 반 스푼을 물에 풀고, 큼직하게 썬 두부를 넣습니다.\n3. 계란을 그릇에 풀지 않고 국물에 슥슥 넣거나, halk halk 넣으면 얇게 떠집니다.\n4. 대파·소금 조금으로 간하고 참기름 몇 방울.\n\n> 밥 말아 드시면 되고, 참치나 김을 넣어도 잘 어울립니다.\n\n---\n\n집에 있는 재료를 알려주시면 그 재료에 맞춰서 더 구체적으로 조합해드릴게요!",
+    "thinking": "The user is asking in Korean for three dinner menu suggestions that can be made simply at home. I should give three practical, simple Korean-friendly dinner ideas with brief instructions. Keep it concise but useful. Let me respond in Korean.\n\nI'll pick three dishes that are commonly available ingredients in Korea and easy: \n1. 계란간장밥 (계란간장장조림?) — maybe 더 simples\n2. Kimchi bokkeumbap / 김치볶음밥\n3. 두부계란탕 or 된장국\n4. 삼겹살? not simple.\n5. 라면? too plain.\n\nGood picks: \n- 김치볶음밥 (with fried egg)\n- 계란간장밥 or 간장계란장? \n- 두부부침 or 애호박계란국\n- 제육볶음 (maybe a bit more)\n- 닭가슴살 샐러드 파스타\n\nLet me do: 1) 김치볶음밥 2) 두부계란장조림? Actually \"두부계란장조림\" is a bit involved. Simpler: 미역국? takes time.\n\nI'll choose:\n1. 김치볶음밥 + 계란후라이 (15분)\n2. 돼지고기(또는 소고기) 제육볶음 or 두부간장조림\n3. 마요네츠? \n\nMaybe better variety: 밥 요리, 면 요리, 국물 요리.\n1. 김치볶음밥 (밥)\n2. 계란간장파스타 / 토마토참치파스타 (면)\n3. 두부계란국 or 된장애호박계란국 (국물+밥)\n\nGive short ingredient list and steps for each. Keep it tight. Use headers, brief. Maybe add a tip at end asking about preferences/ingredients.\n\nLength: moderate — three items with brief steps. Use markdown with bold titles and short numbered steps.",
+    "scripts": {},
+    "hybrids": [
+     "달aign"
+    ],
+    "lower_en": [
+     "aign",
+     "halk",
+     "halk"
+    ],
+    "tokens": 1030,
+    "tok_per_s": 50.7,
+    "finish": "stop"
+   },
+   {
+    "id": "gpu",
+    "answer": "# 🧠 CPU와 🎨 GPU, 뭐가 다를까요?\n\n## 먼저, 한 가지로 비교해볼게요!\n\n**과제\"math 문제 1000개\"를 해결한다면?**\n\n- **CPU** = 아주 똑똑한 천재 학생 **8명**\n  어려운 문제(소수, 분수, 심지어 중학교 문제까지!)도 순식간에 풀어요.\n\n- **GPU** = supersimple 문제를 아주 잘하는 **학생 10,000명**\n  \"3 + 5 = ?\" 같은 문제만 하지만, **한꺼번에 다 풀어요!**\n\n---\n\n## 그럼 누가 더 빠를까요? 🤔\n\n| 상황 |winner |\n|---|---|\n| 어려운 문제 딱 1개? | 🧠 **CPU** |\n| 쉬운 문제 10,000개? | 🎨 **GPU** |\n\n**핵심은 이거예요!**\n- **CPU**는 *\"어떤 일이든 다 하는 만능 슈퍼맨\"* 🦸\n- **GPU**는 *\"한 가지를 REALLY 많이 하는 specialists\"* (예: 그림 그리기)\n\n---\n\n## 컴퓨터에서 뭘 담당할까요?\n\n### 🧠 CPU가 하는 일\n- 윈도우 켜기, 앱 열기\n- 마우스 클릭에 반응하기\n- 문서 입력, 유튜브 재생 같은 **복잡하고 순서 중요한 일**\n\n### 🎨 GPU가 하는 일\n- 게임 화면 그리기 🎮\n- 영상 편집, 3D 애니메이션 만들기\n- AI가 그림 그려주기 🖼️\n\n> **게임 예시로 볼까요?**\n> 게임 화면은 **수백만 개의 사각형 점(픽셀)** 으로돼 있어요. 이 점들을 **초당 60번씩** 다시 그려야 해요!\n> 천재 8명이 혼자 그리면 너무 느리죠? 그래서 **10,000명이 나눠서 빠르게** 그리는 GPU가 필요한 거예요! ⚡\n\n---\n\n## 그래서 둘 중 하나만 있으면 안 되나요?\n\n아니요! **서로 khác은 일**을 하니까 둘 다 필요해요.\n\n```\n🧠 CPU: \"게임 시작! 이제 캐릭터가 왼쪽으로 간다고~\"\n🎨 GPU: \"알겠어요! 화면 그릴게요!\"\n```\n\n요리점에 비유하면:\n- 🧠 CPU = **요리사 한 명** (정해진 레시피대로 정교하게 완성)\n- 🎨 GPU = **도우미 1000명** (채소 썰기, 접시 갖다주기 같은 단순 일 대량 처리)\n\n---\n\n## 정리! ✏️\n\n> **CPU**는 *\"똑똑하지만 혼자 일하는 만능 재주꾼\"*\n> **GPU**는 *\" MANY가 동시에 simple한 일을 하는 부대\"*\n\n우리 몸으로 비교하면 🙌\n- **CPU** = 두뇌 (생각하고 판단!)\n- **GPU** = 손발 (-many를 동시에 움직임!)\n\n---\n\n혹시 \"그래서GPU는 왜 비싸?\" 같은 후속 질문도 있습니다! 궁금한 거 있으면 물어보세요 😊",
+    "thinking": "The user wants an explanation of the difference between GPU and CPU in Korean, at an elementary school student's level. I should use friendly analogies, simple language, maybe emoji and clear structure. Let me think of good analogies.\n\nClassic analogy: CPU = a few genius workers/super-fast teachers who can solve hard problems one at a time. GPU = hundreds of elementary students who can each do simple addition really fast, many at once.\n\nAnother: CPU = a master chef who can cook any complex dish; GPU = 1000 kids making one simple snack each.\n\nOr: CPU = one super smart librarian; GPU = 1000 helpers each doing simple tasks.\n\nBest analogy: Homework/math. CPU = 8 top scholars who can solve hard problems (like calculus) quickly. GPU = 10,000 first-graders each solving 3+5, all at once. For lots of simple problems, the 10,000 finish faster.\n\nAlso: painting a picture — CPU draws with fine detail carefully; GPU fills lots of colors quickly pixel by pixel.\n\nAlso mention: which is in what device (phone has both, gaming PC needs GPU), why games need GPU (millions of pixels), and why the CPU is needed for running programs/logic.\n\nI should keep it fun, use headings, bullet points, and a summary. Not too long. Maybe add a small comparison table.\n\nLet me write in Korean, friendly tone with ~초등학생 level. Use simple words, explain terms like 코어 briefly.\n\nLength: medium — should be digestible. Use emoji sparingly but helpfully.",
+    "scripts": {},
+    "hybrids": [
+     "서GPU"
+    ],
+    "lower_en": [
+     "math",
+     "supersimple",
+     "winner",
+     "specialists",
+     "simple"
+    ],
+    "tokens": 1034,
+    "tok_per_s": 49.5,
+    "finish": "stop"
+   },
+   {
+    "id": "python",
+    "answer": "# 리스트 vs 튜플\n\n## 한 줄 요약\n\n> **리스트는 \"변경 가능한(mutable)\" 순서 있는 모음**, **튜플은 \"변경 불가능한(immutable)\" 순서 있는 모음**입니다.\n> 이 하나의 차이가 나머지 모든 차이(해시 가능, 메모리/속도, 지원 메서드)를 만들어냅니다.\n\n## 비교 표\n\n| 항목 | 리스트 `list` | 튜플 `tuple` |\n|---|---|---|\n| 표기 | `[1, 2, 3]` | `(1, 2, 3)` |\n| 변경 가능성 | ✅ 가능 (추가/수정/삭제) | ❌ 불가능 |\n| 지원 메서드 | `append`, `sort`, `pop` 등 15개 | `count`, `index` 만 |\n| 해시 가능 | ❌ (`TypeError`) | ✅ (요소 모두 해시 가능하면) |\n| `dict` 키 / `set` 요소 | ❌ | ✅ |\n| 생성 속도·메모리 | 약간 느림 / 약간 큼 | 약간 빠름 / 약간 작음 |\n| 용도 | 데이터가 계속 바뀌는 목록 | 고정된 데이터, 값의 묶음, 키 |\n\n---\n\n## 1. 문법\n\n```python\nlst = [1, 2, 3]\ntpl = (1, 2, 3)\n\n# 괄호 없어도 됩니다 (튜플 \"팩\"은 사실 괄호가 없는 게 본질)\ntpl2 = 1, 2, 3\nprint(tpl2)          # (1, 2, 3)\n\n# ⚠️ 요소가 1개일 때는 ",
+    "thinking": "The user is asking in Python about the difference between lists and tuples, with example code. I should answer in Korean. Let me give a thorough explanation with code examples.\n\nKey differences:\n1. Mutability (list is mutable, tuple is immutable)\n2. Syntax (square brackets vs parentheses)\n3. Performance (tuple creation is faster, memory usage)\n4. Hashability (tuples can be dict keys/set elements if all elements hashable)\n5. Duplicate methods / methods available (list has append, extend, remove, sort, reverse, pop, insert; tuple doesn't)\n6. Tuple unpacking, namedtuples\n7. Gotcha: single-element tuple needs trailing comma\n8. Gotcha: nested mutability — tuple containing a list can have list's contents changed\n9. Tuple as function multiple return values\n10. When to use which\n\nLet me write good code examples with outputs.\n\nAlso mention:\n- Tuples are slightly faster to create and access\n- Lists support in-place operations, slicing assignment\n- Tuple doesn't support item assignment\n- Both support indexing, slicing, iteration, `in`, `+`, `*`\n- list is implemented with dynamic array over-allocating; tuple is fixed\n\nLet me write the answer in Korean with well-organized structure.\n\nI'll include a comparison table, code examples for each difference, and practical use cases.\n\nLet me be careful with claims about performance — I can give approximate numbers and note they vary. Let me present a timeit example rather than hard numbers, but I can say tuple creation is generally somewhat faster. Actually memory: tuple of 1000 elements vs list — tuple uses less memory? For homogeneous... Actually in CPython, list over-allocates capacity, so a list of n elements may use more memory than a tuple. Let me give sys.getsizeof example but note the caveat that list over-allocates.\n\nLet me verify: sys.getsizeof([1,2,3]) = 88 bytes on 64-bit CPython 3.x; sys.getsizeof((1,2,3)) = 64 bytes. For a list built by append, over-allocation means more. E.g., `sys.getsizeof(list(range(1000)))` = 8520? Let's think: list of 1000 elements → allocated capacity ~1152? Actually growth formula: new_allocated = (newsize + (newsize >> 3) + 6) & ~7. Starting... for 1000 elements it'd be around 1120 or so. 56 + 8*1120 = 56 + 8960 = 9016. Hmm, let me not give exact numbers, or give approximate and say \"참고값\". Better: I'll show the code and say results vary, roughly list slightly larger due to over-allocation. Actually let me just be a bit careful and say \"대략\" numbers.\n\nLet me compute more precisely: For `list(range(1000))`, CPython builds from an iterator with length hint → it uses list_extend with pre-sizing. Hmm, it might allocate exactly. Hard to be sure. I'll just say \"환경에 따라 다를 수 있음\" and show code.\n\nActually for sys.getsizeof([1,2,3]): 88 (list) vs 64 (tuple) — this is stable and I'm fairly confident. For a list of 3 elements: sizeof(list) = 56 bytes overhead + allocated array. 88 - 56 = 32 = 4 * 8 bytes → allocated capacity 4 for size 3. Yes that matches: over-allocation. And tuple: 40 + 3*8 = 64. Yes.\n\nI'll present that with a caveat.\n\nAlso mention tuple is immutable but shallow — elements' internal state can change.\n\nAlso: dictionaries/sets keys must be hashable → tuple usable.\n\nAlso: performance of append in a loop — tuple can't.\n\nAlso mention `typing` and that lists are `list[T]`, tuples `tuple[T, ...]` or `tuple[int, str]`.\n\nAlso: `namedtuple` and `dataclass(frozen=True)` as immutable record alternatives.\n\nAlso: unpacking and swap.\n\nAlso: method difference: list.count/index exist on both. tuple has count/index too. list has append, extend, insert, remove, pop, clear, sort, reverse, copy.\n\nAlso mention that `+` on tuple creates new tuple.\n\nLet me write the answer.\n\nStructure:\n1. 한 줄 요약\n2. 비교 표\n3. 1. 문법\n4. 2. 변경 가능성 (핵심 차이)\n5. 3. 연산 가능 메서드\n6. 4. 해시 가능성 → dict key, set element\n7. 5. 성능 & 메모리\n8. 6. 튜플의 특이사항 (1-element, shallow immutability, packing/unpacking, swap, multiple return)\n9. 언제 무엇을 쓰나\n10. 불변 레코드 대안 (namedtuple, frozen dataclass)\n\nI'll write code blocks with comments and outputs.",
+    "scripts": {},
+    "hybrids": [],
+    "lower_en": [],
+    "tokens": 1500,
+    "tok_per_s": 53.6,
+    "finish": "length"
+   }
+  ]
+ },
+ "lora": {
+  "summary": {
+   "han": 138,
+   "other_scripts": {},
+   "hybrids": 2,
+   "lower_en": 3,
+   "empty_answers": 1,
+   "tokens": 11445,
+   "tok_per_s": 49.7
+  },
+  "control_zh": {
+   "answer": "我明天将在图书馆读经济学的书。",
+   "han_in_answer": 14,
+   "finish": "stop"
+  },
+  "rows": [
+   {
+    "id": "silhak",
+    "answer": "## 조선 후기 실학 사상의 특징\n\n조선 후기 실학은 유학의 교조적 주석에 문제를 제기하고, 실제와 현재에 쓸모 있는 학문을 지향한 사상입니다.\n\n**1. 실사구시(實事求是)** – 정약용이 제시한 표어로, 사실고증과 실용을 중시하며 공자의 언행만 주석하는 구경장서지학이나 오성·기호에 몰두한 학문을 '비루한 유학'으로 비판했습니다.\n\n**2. 경세치용** – 학문이 세상에 기여해야 한다는 원칙 아래, 전래·삼정·군역 등 폐단을 해결할 대동법 확대, 균역법, 면천법, 화폐 유통 등 구체적 개혁 방안을 제시했습니다.\n\n**3. 북학파의 대청(大清) 인식** – 이용후기·박제가는 청의 물물과 기술, 상공업의 가치를 인정하고 화폐와 상업 활동을 긍정하며 전통적인 사대주의를 반성했습니다.\n\n**4. 학문 영역의 확장** – 지리·역사·수학·의약·농업 등 실용 학문이 발전하고, 박지원의 지지망문처럼 백성의 생활과 여론에 관심을 두었습니다.\n\n**한계** – 왕권 강화를 통한 '조선 중흥'을 목표로 해 신분제적 질서를 전제로 삼았고, 북학파의 대청 인식도 문물 도입에 머물러 근대적 개척 사상으로 발전하지 못했습니다.",
+    "thinking": "The user asks in Korean for an explanation of the characteristics of late Joseon Silhak (practical learning) thought, about 400 characters (Korean: 400자 - could be characters including spaces). Let me write a well-organized explanation of ~400 자.\n\nKey points:\n1. 실사구시 (실제 사물에서 고증된 참된 학문) - 실용적 학문 지향, 주리론/기학, 반주자학\n2. 경세치용 - 학문은 세상에 유용하게 쓰여야 (실용)\n3. 비루한 유학(구경장서지학, 공양·팔요·전기주석에 매몰된 학문) 비판, 북학파\n4. 농공상익, 균역법, 대동법, 면천법, 화폐/상업 인정, 청나라 문물 도입 (이용후기, 박제가)\n5. 지지망문(박지원), 실사구시(정약용), 기발역용(박세당)\n6. 과학/기술, 지리학, 역사학 발달,.hardware\n7. 한류 비판, 사대주의 반성 → 반청(반청)의식, 소론 출신 북학파\n8. 한계: 실학 자체의 한계 - 북학파의 개방 정책은 국권... 실제 한계: 폐건/사민, 신분제 한계, 반청 감성 Revival 조선을 지키려 한 것, 왕조 중흥(조선 중흥)을 위한 개혁에 그침 - 자본주의적 근대로 가지 못함\n9. 배경: 사회 모순(삼정, 전래, 군역), 세도정치, 임진왜란·병자호란 후 물리적 회복, 명 청 교체, 왕권 강화를 위한 실학 지원(영조 정조)\n\nLet me write approximately 400 characters. Korean 400자 means about 400 characters including spaces probably. Let me aim for 380-450자.\n\nLet me draft:\n\n\"조선 후기 실학은 유학의 교조적 해석에 문제를 제기하고 실제와 현재에 유용한 학문을 지향한 사상입니다.\n\n첫째, 실사구시(實事求是)와 기발역용을 표방하며 공자의 언행을 주석하는 구경장서지학이나 공양·팔요에 몰두한 학문을 비루한 유학이라 비판했습니다. 둘째, 경세치용 정신에 따라 전래·삼정·군역 폐단 해결을 위한 대동법 확대, 균역법,면천법, 화폐 유통 등 개혁 정책을 제시했습니다. 셋째, 이용후기·박제가가 대표하는 북학파는 청나라의 문물과 기술, 상업과 공업의 중요성을 인정하고 사대주의를 반성했습니다. 넷째, 지리·역사·수학·농업 등 학문 분야가 넓어지고 백성 생활과 실용 기술에 관심이 커졌습니다.\n\n그러나 실학의 많은 부분은 왕권을 강화를 통해 조선 중흥을 이루려는 개혁으로, 신분제를 전제로 한 한계를 벗어나지 못했습니다.\"\n\nLet me count roughly. That's probably around 400. I'll format nicely with a short structure. Maybe use bullet-ish structure. Keep it ~400자.\n\nLet me count approximate: Paragraph 1 ~ 75자. Then 각 항목. It's fine—I'll aim close to 400-450.\n\nI'll present it cleanly, maybe with a 한 줄 정리 and 4가지 특징 + 한계.\n\nCount more carefully:\n\n\"조선 후기 실학은 유학의 교조적 주석에 문제를 제기하고, 실제와 현재에 쓸모 있는 학문을 지향한 사상입니다.\" — 약 58자\n\nThen 4 points. Fine.\n\nI'll write it.",
+    "scripts": {
+     "HAN": 10
+    },
+    "hybrids": [],
+    "lower_en": [],
+    "tokens": 1186,
+    "tok_per_s": 47.9,
+    "finish": "stop"
+   },
+   {
+    "id": "semicon",
+    "answer": "## 전체 흐름 먼저\n\n**설계 → 웨이퍼 제조 → 전공정(Fab, 회로 형성) → 후공정(조립·패키징·테스트)**\n\n일반적으로 \"반도체 8대 공정\"이라 부르는 건 **웨이퍼 위에 회로를 새기는 전공정 핵심 단계**입니다. (분류 기준에 따라 조금씩 다릅니다.)\n\n## 8대 핵심 공정\n\n| # | 공정 | 하는 일 | 대표 장비/기술 |\n|---|---|---|---|\n| 1 | **웨이퍼 제조·준비** | 실리콘 정련 → 결정 성장(ingle) → 슬라이싱 → 연마로 거울 같은 기판 제작 | 그라인더, 폴리셔 |\n| 2 | **산화·열처리** | 표면에 산화막 형성, 불순물 확산, 결함 회복 (로 ox/RTA) | 로(Horizontal/Furnace), RTP |\n| 3 | **박막 증착** | 폴리실리콘·산화막·질화막·금속막을 원자 단위로 쌓기 | CVD, PVD, ALD |\n| 4 | **포토(포토리소그래피)** | 레지스트 도포",
+    "thinking": "The user asks about \"반도체 8대 공정\" (the 8 major semiconductor processes) in Korean, wanting a brief summary. Let me think about what's typically meant by 반도체 8대 공정.\n\nActually, in Korean semiconductor industry, there are commonly referenced \"8대 공정\" or sometimes \"전공정/후공정\". Common lists of core semiconductor manufacturing processes include:\n\n1. 설계 (Design)\n2. 웨이퍼 제조 (웨이퍼 준비/결정 성장 & 슬라이싱) - Wafer fabrication\n3. 회로 패턴 생성 (포토/노광, 노리스)\n4. 식각 (Etch)\n5. 박막 증착 (CVD/PVD/ALD)\n6. 이온 주입 (Imp/Doping)\n7. CMP (화학기계적 연마)\n8. 세정 (Cleaning)\n9. 금속 배선 (배선/플러그)\n10. 테스트\n11. 어셈블리/패키징\n12. 최종 검사\n\nHmm, \"반도체 8대 공정\" — There are various versions. In Korean materials/equipment industry (소재·부품·장소), the 8대 공정 (processes where Korean equipment is weakest) is often listed as:\n1. 웨이퍼 처리 (Cleaning)\n2. 코팅/노광 (Coater/Developer)\n3. 노광 (Lithography)\n4. 식각 (Etch)\n5. 이온주입 (Ion Implantation)\n6. 세정 (Cleaning)\n7. 열처리 (Thermal process/RTP)\n8. 검사/측정 (Metrology/Inspection)\n9. CMP\n10. 증착 (CVD)\n\nActually, the frequently cited \"소재·부품·장소 100개 품목\" and \"8대 공정 장비\" — In Korean government's 시스템반도체 장비 목록, 8대 공정: 웨이퍼 전처리, 포토리소그래피(노광), 식각, 박막증착, 이온주입, 열처리, CMP, 세정... plus 계측.\n\nAlternatively, \"반도체 제조 8대 공정\" could be:\n1. 설계\n2. 웨이퍼 제조\n3. 회로 형성(포토/식각/도핑)\n4. 배선\n5. 테스트\n6. 패키징\n7. 어셈블리\n8. 최종 검사\n\nGiven ambiguity, I should present a clear answer. Best approach: give the commonly-cited 8 major manufacturing process steps in wafer fab (전공정 위주), and note that definitions vary. Let me structure:\n\n반도체 제조는 크게 설계 → 전공정(웨이퍼 fab) → 후공정(조립·시험·패키징)으로 나뉘고, 흔히 \"8대 공정\"이라 부르는 핵심 단계:\n\n1. 웨이퍼 제조(결정 성장~슬라이싱/폴리싱): 실리콘 용융 →ingle → 슬라이싱 → 연마\n2. 산화/열처리 (Thermal Oxidation, RTP): 표면에 산화막 형성, 불순물 확산, 필름 응밀화\n3. 박막 증착 (CVD/PVD/ALD): 폴리실리콘, 산화막, 질화막, 금속막\n4. 포토리소그래피(노광·현상): 레지스트 도포 → 베이크 → 노광 → 현상\n5. 식각 (Dry/Wet Etch): 회로 패턴을 아래.layer로 전사\n6. 이온 주입/도핑 (Imp, Diffusion): n형/p형 불순물 주입 → 어닐링\n7. CMP·세정 (Chemical Mechanical Polishing / Cleaning): 표면 평탄화, 오염물 제거\n8. 배선(금속 배선, 다이어/플러그) 및 계측·검사 → 후공정: 어셈블리, 패키징, 테스트\n\nHmm, that's more than 8 if I split. Let me be careful: I'll give 8 clean steps and then a note about 후공정 (패키징·테스트) as separate.\n\nActually maybe better to present the \"8대 공정\" as the standard equipment/process division used in the Korean 소재·부품·장소 context:\n\n| 공정 | 내용 | 대표 장비 |\n\nLet me include representative equipment for each since that's useful and often what people want.\n\nAlso add a 한 줄 요약 (순서 흐름) and 비유.\n\nI'll keep it \"간단히\" — brief but informative. Use a table or numbered list. Add note that 분류 기준에 따라 다양함.\n\nLet me write:\n\n## 반도체 제조 흐름 한눈에\n설계 → 웨이퍼 제조 → 전공정(회로 형성) → 후공정(어셈블리·패키징·테스트)\n\n## 흔히 말하는 8대 핵심 공정\n1. 웨이퍼 준비 (웨이퍼 제조/세정)\n2. 산화·열처리\n3. 박막 증착 (CVD/PVD/ALD)\n4. 포토(노광·현상) — 포토리소그래피\n5. 식각\n6. 이온 주입(도핑)\n7. CMP (평탄화) + 세정\n8. 계측·검사 및 금속 배선\n\nThen 후공정: 테스트, 어셈블리(다이 본딩), 패키징, 최종 검사.\n\nAdd 비유: 빌딩 지은 것과 유사 - 웨이퍼=터, 증착=콘크리트, 노광=설계도 전사, 식각=굴착, 배선=엘리베이터/배관.\n\nKeep it reasonably concise.",
+    "scripts": {},
+    "hybrids": [],
+    "lower_en": [
+     "ingle"
+    ],
+    "tokens": 1500,
+    "tok_per_s": 52.9,
+    "finish": "length"
+   },
+   {
+    "id": "analects",
+    "answer": "《논어》는 공자와 제자들의 말을 정리한 책으로, 핵심 사상은 **인(仁)과 예(예)** 입니다. 인은 남을 사랑하고 아끼는 사람다움, 곧 마음의 근본 덕이며, 예는 그 덕을 바르게 나타내는 사회적 규범입니다. 그래서 스스로를 고쳐 예에 돌아아가는 '격비복례(克己復禮)'를 덕의 중심에 두었고, \"내가 원하지 않는 것을 남에게 주지 말라\"는 **충서(忠恕)** 를 인을 실천하는 쉬운 길로 제시했습니다. 또한 배움과 반성을 통해 덕을 갖춘 군자(君子)가 되는 인격 수양을 중시했으며, 다스림에서는 형벌과 법보다 어질음으로 백성을 이끄는 **덕치**와, 이름과 실음이 다르지 못하면 정치가 어그러진다고 보는 **정명(正名)** 을 주장했습니다. 즉 개인의 수신이 곧 바른 정치와 사회로 이어진다는 '수신치국(修身治國)'의 정신이 논어의 골격이라 할 수 있습니다.",
+    "thinking": "The user asks about 논어 (Analects) - core thought, in Korean, about 300 characters. Let me write a concise explanation in Korean, around 300자 (characters, presumably including spaces or not — let's aim for roughly 300 characters).\n\nKey concepts: 인(仁, benevolence/humaneness), 의(義), 예(例/예의, propriety), 지(智), 신(信), 중용,-positive... 공자의 핵심: 인(앎과 사랑), 예(규범), 정명(正名), 학익(學翼), 인간(仁間)? Better: 인과 예, 교육 사상, 군자 인격, 시중도(時中도), 신사(신중), 충서(忠恕), 노치(為政어리), 대동/소강? Let me write ~300자.\n\nLet me draft:\n\n\"논어는 공자와 그 제자들의言行을 모은 것으로, 핵심 사상은 '인(仁)'과 '예(例)'입니다. 인은 사람다움, 곧 남을 사랑하고 배려하는 마음이며, 예는 이를 지키는 사회적 규범과 도립니다. 인이 내면의 근거라면 예는 그 표현이므로, \"인하여 예귀(仁而約以...)\" 실제로는 \"케이지예복(克己復禮)\" — 자신을 이겨 예에 돌아감. 또한 배움과 실천을 중시해 군자(君子)가 되는 수양을 강조했고, 충서(恕) 즉 '남에게 하고 싶지 않은 것을 베풀지 말라'는 어GYI 타인의 마음 헤아림. 정치에서는 덕치(德治)와 정명(正名)을, 사람됨에서는 중용과 시중을 추구했습니다.\"\n\nLet me count and refine. Aim for ~300자 in Korean (including spaces probably ~300). Let me write about 300자 (한자 포함). I'll produce a flowing paragraph.\n\nDraft final:\n\n\"《논어》는 공자와 제자들의 말을 모은 책으로, 핵심은 '인(仁)'과 '예(예, 예의)'입니다. 인은 남을 사랑하고 배려하는 사람다움이라는 내면의 근본 덕이고, 예는 그것을 바로 세우는 바깥의 규범입니다. 그래서 자신을 딛어 예로 돌아가는 '격비복례(克己復禮)'를 최고의 덕으로 삼았으며, '남에게 하고 싶지 않은 일을 베풀지 말라'는 충서(忠恕)를 통해 인을 실천했습니다. 또한 배움과 반성, 실천을 강조하여 덕을 갖춘 군자가 되는 인격 수양을 중시했고, 다스림에 있어서는 법과 형벌보다 어질음과 Beispiel 덕을 힘입는 덕치를, 이름과 실트가 맞아야 하는 정명(正名)을 주장했습니다. 결국 인애로운 사람됨이 바른 사회와 정치로 이어진다는 수신치국(修身治國)의-lenin...\"\n\nTrim. Let me count roughly.\n\nI'll write ~300자 version and mention it's about 300자. Keep it clean without errors. Avoid weird characters.\n\nFinal text (roughly 300 characters including spaces):\n\n\"《논어》는 공자와 제자들의 말을 정리한 책으로, 핵심 사상은 인(仁)과 예(예)입니다. 인은 남을 사랑하고 아끼는 사람다움, 곧 마음의 근본 덕이며, 예는 그 덕을 바르게 나타내는 사회적 규범입니다. 그래서 자신을 고쳐 예에 돌아아가는 '격비복례(克己復禮)'를 덕의 중심에 두었고, '남이 받기 싫은 일을 내게 하지 말라'는 충서(忠恕)를 인을 실천하는 방법이라 했습니다. 또한 배움과 반성을 통해 덕을 갖춘 군자가 되는 인격 수양을 중시했으며, 다스림에서는 형벌보다 어질음으로 이끄는 덕치와, 이름과 실음이 다르는 정명(正名)을 주장했습니다. 즉 개인의 수신이 바른 정치와 사회를 낳는 '수신치국'이 논어의 골격입니다.\"\n\nCount: roughly 320자. Good enough. Maybe note ~300자.\n\nLet me double-check Korean phrasing for errors: \"남이 받기 싫은 일을 내게 하지 말라\" — better: \"남이 싫어하는 일을 내게 하지 말라\" (己所不欲、勿施於人 = 내가 원하지 않는 것을 남에게 주지 말라). Actually correct: \"내가 원하지 않는 것을 남에게 베풀지 말라.\" Fix that.\n\nAlso \"정명(正名)\" — 이름과 실음이 다름. Fine.\n\nFinal.",
+    "scripts": {
+     "HAN": 83
+    },
+    "hybrids": [],
+    "lower_en": [],
+    "tokens": 1286,
+    "tok_per_s": 49.9,
+    "finish": "stop"
+   },
+   {
+    "id": "edo",
+    "answer": "**에도 시대(1603~1868) 문화**\n\n에도 시대는 도쿠가와 막부가 260여 년간 평화를 유지하면서 무사 계층의 절제된 문화 위에 상인·장인 계층의 활기가 더해져, 독자적인 도시 문화가 꽃핀 시기입니다. 오호라쿠부키에서 발전한 가부키와 겐로쿠엔, 우키요에 판화, 조로루시와 같은 유행이 에도와 오사카·교토 사이에서 어우러지며 번성했습니다. 또한 혼카도리·코쿠가쿠 등 고전 연구와 고만쿠가 성행했고, 서양 학문을 받아들이는 란학도 확산되었습니다. 다도와 이케보나, 하쿠라우교와 시라카와 같은 유교적 교양, 겟포나 다이헤이가 같은 회화까지 폭넓게 발전해 문화의 저변이 크게 넓어졌다가 메이지 유신과 함께 마무리되었습니다.",
+    "thinking": "The user asks in Korean: \"Explain Japanese Edo period culture in Korean, about 300 characters.\" I should write approximately 300 Korean characters (공백 포함 or 제외? Let's aim ~300자 정도). Let me write a good summary.\n\nKey points: 에도 시대 (1603-1685... actually 1603~1868), 도쿠가와 막부, 평화와 도시 문화 성장, 장인·상인 계층 부흥, 오호라쿠부키(흥행), 우키요에, 다례 다도, 겐로쿠엔, 가부키, 조로루시, 바이겐, 하쿠라우교, 시라카와, 나카센도, 혼카도리(본경전 해석), 고만쿠(학문), 란학 유입, 니혼서, 겟포와 타이헤이카, 부라쿠다이(카부키 초상화), 다루마, 초난감... \n\nLet me write ~300 characters.\n\nDraft:\n\n\"에도 시대(1603~1868)는 도쿠가와 막부가 260여 년간 평화를 유지하며 무사 계층의 문화 위에 상인·장인 계층의 활기가 더해져 독자적인 도시 문화가 꽃핀 시기입니다. 오호라쿠부키에서 발전한 가부키와 겐로쿠엔, 우키요에 판화, 조로루시 같은 유행이 오사카와 에도, 교토에서 상호작용하며 번성했습니다. 평화로운 여건 속에서 혼카도리·코쿠가쿠 등 고전 연구와 고만쿠, 서양 학문을 받아들이는 란학도 발전했습니다. 정갈한 다도와 이케보나, 가게이, 그리고 겟포나 다이헤이가와 같은 예술까지 서민적 취향이 폭넓게 확산된 것이 큰 특징입니다.\"\n\nCount roughly: Let me estimate. That's probably around 300자. Let me count characters.\n\nActually let me count more carefully by segments.\n\n\"에도 시대(1603~1868)는 도쿠가와 막부가 260여 년간 평화를 유지하며 무사 계층의 문화 위에 상인·장인 계층의 활기가 더해져 독자적인 도시 문화가 꽃핀 시기입니다.\" \n- Roughly 75 characters.\n\nSecond: \"오호라쿠부키에서 발전한 가부키와 겐로쿠엔, 우키요에 판화, 조로루시 같은 유행이 에도와 오사카, 교토에서 어우러지며 번성했습니다.\" ~ 70.\n\nThird: \"평온한 생활 속에서 혼카도리·코쿠가쿠 같은 고전 연구와 고만쿠, 그리고 서양 학문을 다루는 란학이 발전했습니다.\" ~ 58.\n\nFourth: \"다도와 이케보나, 노레교게이 등 정연한 예절 문화까지, 서민적 취향이 폭넓게 자라 문화의 저변이 넓어졌습니다.\" ~ 55.\n\nTotal ~258. Add a bit. Fine, roughly 300. Let me polish and maybe add 하쿠라우교/시라카와 or 겟포.\n\nI'll finalize around 290-310 characters.",
+    "scripts": {},
+    "hybrids": [],
+    "lower_en": [],
+    "tokens": 956,
+    "tok_per_s": 50.0,
+    "finish": "stop"
+   },
+   {
+    "id": "russia",
+    "answer": "# 러시아 혁명의 원인 요약\n\n## 1. 정치적으로 부패하고 불안정한 군주제\n- 니콜라이 2세는 절대군주제를 고수하며 의회(두마)의 권력을 약화시켰고, 정치 반대 운동은 잔혹하게 탄압당했습니다.\n- 1905년 '유혈의 일요일'(시위 농민 발포) 이후에도 개혁은 미온적이었고, 황실 주변은 라수푸틴 같은 인사로 문란해지며 왕실의 신뢰가 무너졌습니다.\n\n## 2. 깊은 사회적 계급 격차\n- 인구의 약 80%가 농민이었고, 농민들은 토호가 부족하고 1861년 해방 때 남은 '속령금' 빚에 시달렸습니다.\n- 귀족·성직자·부르주아지는 특권을 누렸고, 노동자는 열악한 임금·장시간 노동·안전장치 부속에 시달렸습니다.\n\n## 3. 지연된 경제 근대화\n- 서유럽보다 늦게 산업화가 진행되어 1차대전 당시 경제력·인프라가 매우 열약했습니다.\n- 반대로 산업이 소수의 대형 공장에 집중되면서, 조직화된 혁명 세력이 결집하기 유리한 조건이 만들어졌습니다.\n\n## 4. 제1차 세계대전 — 결정적 도화선\n- 참패와 대규모 사상자, 병참·수송 체계 붕괴로 군대와 민간 모두 고통을 겪었습니다.\n- 페트로그라드 등 도시의 식량·연료 부족과 인플레이션이 심각해졌습니다.\n- 니콜라이 2세가 직접 군 통수권을 잡으면서 전쟁 실패의 책임이 황제에게로 집중되었습니다.\n\n## 5. 이념적 동력과 조직적 리더십\n- 마르크스주의가 유입되고, 1903년 러시아 사회민주당은 볼셰비키(레닌)와 멘셰비키로 분당했습니다.\n- 레닌의 '전위당' 이론 — 규율 있는 소수 해당가들이 무산계급·농민을 조직해 정권 장악을 이끈다 — 가 실현되었습니다.\n\n## 6. 민족 문제\n- '민족들의 감옥'이라 불릴 만큼 다민족 제국이었으나 러시아화가 강요되어 폴란드·우크라이나· Caucasus 등지의 반발이 지속되었습니다.\n\n---\n\n**정리**: 절대군주의 통치 결여 + 계급적 불만 + 산업화 후발성의 구조적 모순 위에, 제1차 세계대전이 사회적 붕괴를 겹치면서 1917년 2월혁명(황제 퇴위)과 10월혁명(볼셰비키 집권)으로 이어졌습니다.",
+    "thinking": "The user asks for a brief summary of the causes of the Russian Revolution in Korean. Let me provide a well-organized, concise summary.\n\nKey causes:\n1. Political: Autocracy of Tsar Nicholas II, no political representation, repression, Romanov dynasty's out-of-touch rule, Bloody Sunday 1905, failure after Russo-Japanese War 1904-05\n2. Social: Rigid class structure, nobility privileges, peasants land hunger, emancipation 1861 with redemption payments, communal peasantry (mir), population growth\n3. Economic: Russia late industrialization, backward agriculture, mostly peasant (~80%), weak bourgeoisie, dependence on foreign capital, industrial growth but concentrated in few large factories → good conditions for revolutionary organization; 1890s-1900s economic crises; food shortages in Petrograd 1917\n4. WWI: Military disasters, casualties, supply failures, transport collapse, food/fuel shortages in cities, loss of confidence in the Tsar, Rasputin, Tsar took personal command of army 1915, economic disruption, inflation\n5. Ideological: Marxism, revolutionary parties (Bolshevik/Menhevik split 1903), Lenin's vanguard theory, desire for radical change; also intellectuals dissatisfied\n6. Immediate triggers: February Revolution 1917 (bread riots in Petrograd, soldiers refusing to fire, Duma), October Revolution by Bolsheviks\n7. Other: Nationalities question — \"prison of peoples\", Russianization policies\n\nFormat: Use headings/bullet points, brief. Maybe include a one-line conclusion. Should be \"간단히 요약\" so keep it reasonably concise but informative. Use markdown with headers.",
+    "scripts": {},
+    "hybrids": [],
+    "lower_en": [],
+    "tokens": 978,
+    "tok_per_s": 49.4,
+    "finish": "stop"
+   },
+   {
+    "id": "samguk",
+    "answer": "",
+    "thinking": "The user is asking in Korean for an introduction of three major figures from Romance of the Three Kingdoms (삼국지). I should provide a helpful, informative response in Korean.\n\nLet me pick three well-known figures: 유비 (Liu Bei), 조조 (Cao Cao), 제갈량 (Zhuge Liang) — or 관우 (Guan Yu). Let me do 유비, 조조, 제갈량, and maybe mention 관우 briefly. Actually the request says \"주요 인물 세 명\" - three major figures. Let me do 유비, 조조, 제갈량 as the three, since they're the most iconic. Or I could include 관우 since he's hugely popular in Korean culture. Let me do 조조, 유비, 제갈량 as the core three, and maybe briefly mention others.\n\nLet me write good content with accurate details from 삼국지연의 (the novel) and history.\n\n조조 (Cao Cao, 155-220):\n- 자는 맹덕(孟德), 배주(沛國) 교현(譙縣) 출신\n- 위(魏)의 기초를 다진 인물, 아들은 조비(曹丕)가 위를 세우고 추존\n- 연의에서는 \"간웅\"으로 portrayed, 배신과 계략, \"내가 천하를 배신하더라도...\" 식의 기면론\n- 시인으로도 뛰어남 (관창고언, 하북행, 이백고사 등)\n- 시해(殺害) 관련 에피소드: 어질 나그네 이야기 (\"인재가 천하에 있는 것이 좋은 일...\"), 땔감 이야기 (기예? 실제로는 '발기' 관련 일화 — 삼국지연의 72회, 조조가 산을 지날 때 밭을 깔아달라는...) 실은 조조가 전쟁 중 말라붙은 논을 통과할 때 \"이리로 하여 군사에게 식량을 마련하라\"는 계책을 쓴 일. 그리고 매미/땀? 정확히는: 조조가 갈증을 느껴 \"전방에 대숲이 있어 과인들이 매미로 갈증을 해결할 수 있다\"고 하자 병사들이 침을 삼켰다는 일화 (망매지극).\n- 관도대전에서 원소 격파, 원소군과 말과 똥을 섞어 물에 투척(원소의 군대 기강 문란)\n- 여포 토벌, 원소 격파, 유표 정벌, 원정 중 장판에서 손권·유비 연합군에 패배\n- 역사 평: 허조(許劭)가 \"치세_then 능신, 치아문 작신\" — \"청평한 THEN 임금이 될 수 없고, 난세 THEN 간웅이 되겠다\"\n- 실제 시문, 서예, 군사, 정치가\n\n유비 (Liu Bei, 161-223):\n- 자는 현덕(玄德), 삼국지연의에서 소덕? 아니 유비는 자 현덕(玄德). 조조와 \"청룡 백고\" (용호쟁? 실은 \"웅호쟁\" 青梅煮酒)에서 조조에게 \"천하의 웅호\"에 대해 묻는 자리에서 유비가 무리를 지어 매화를 삶는... 아니 유비가 오이(메추라기? 실은 \"식초에 절인 오이\")를ainingd... 정확히: 조조가 \"천하의 웅호는 누구인가\"라 물으며 자신을 가리켰고, 유비는 남을 딴 사람이 없는 데서 소를 굴리며 \"어리석은 사람이 매화를 삶고 이마에 붕대를 감고 있다\"는 식으로 체면을 숨김.\n- 유한황실의 후예라 함(경성후 대), 가난하게 태어나 뽕나무 심고 깔때기(개장) 팔던 사람\n- 관우·장비와 도원결의 (연의 창작, 역사적으론 함께.kill한 것은 사실이나 결의는 없음)\n- 삼고초려 (제갈량의 출사)\n- 적벽 대첩 전까지 계속 고생, 유표, 조조, 원소 기피\n- 이백(이백? 아니라 \"이백\"이 아니라 \"적벽\")에서 대패 후 하마평으로 도주하며 부하들을 버리는 장면 (연의),但最终 관로\n- 한중 정벌 승리, 황제 즉위 (221, 촉한)\n- 관우의 원수 토벌을 위해 오나라와 전쟁, 이도에서 대패, 백제산에서 병사 (223)\n- 유선에게 \"마능주자를 위임... 지혜가 부족하면 관진에게 물어보라\" — 연지의 famous 유언\n- 인간미, 인의(仁義)로 상징\n\n제갈량 (Zhuge Liang, 181-234):\n- 자는 공명(孔明), 호는 Wolong(와용/(util) — \"WO_LONG\"? 정확히 \"WoLong\" = 와용? 한자 臥龍, 한국어 독음 \"와용\". 성 호는 \"Trux? \" — 諸葛亮 字 孔明 號 臥龍, 한국식으로 \"와용(臥龍)\". 또한 \"복신? \" — 사마의가 \"삼국지에서 제갈량이 죽자\"라 하고 \"본래 죽지 않았다\"...\n- 산중처사, 삼고고려\n- 적벽: 동남풍 빌리기? (연의), 초선분, 화공\n- 육출기원산(六出祁山) — 실제로는 북벌 5번\n- 목우류마, 연발노(연노) 발명\n- 공성계? 공명등(제갈량의 등—구두형 모자)\n- 사마의와 대척\n- 오장원 출병, 오장원 요사(오장원 타격 후 사망, 234년 오장원에서 사망, 나이 54)\n- 출사표, 계표, 후출사표\n- 충성의 상징, 한국에서 특히 인기 (정체성: 지혜와 충성)\n- 관징? 제갈량 사후 후계: 강유, 마속, 위연 (마속질투로 마속처형)\n- 역사적 업적: 촉한의 정치·군사 장기, 유비를 왕에서 황제로, 남중 정벌\n\nAlso maybe mention 관우 as bonus. Let me write a nicely formatted response with three main figures, and offer to introduce more (관우, 조부, 손권, 여포, etc.).\n\nFormat: Use headers for each person, brief intro, 주요 일화, 특징, 역사적 평가. Keep it readable — not too long. Maybe moderate length with markdown headers.\n\nLet me write in",
+    "scripts": {
+     "HAN": 45
+    },
+    "hybrids": [],
+    "lower_en": [],
+    "tokens": 1500,
+    "tok_per_s": 42.2,
+    "finish": "length"
+   },
+   {
+    "id": "mood",
+    "answer": "일_many가 쌓이면 주말에서도 머리가 안 쉬어 보이잖아요. 회복은 \"뭘 했나\"보다 \"지금 어떤 쪽이 다 갔나\"에 따라 달라서, 몇 가지 방향 잡아드릴게요.\n\n**몸이 지쳤다면** — 잠 조금 더 자기, 목욕이나 샤워 천천히 하기, 스트레칭. 이런 건 별것도 아닌 것처럼 느껴지는데 실제로 제일 효과 있어요.\n\n**머리가 지쳤다면** — 낮은 자극의 활동이 좋아요. 책 한 권, 음악만 듣기, 산책하면서 이어폰 안 챙기기. 반대로 유튜브나 인스타 스크롤은 자극은 많고 회복은 적어서 MORE 지치는 경우가 많아요.\n\n**사람이 지쳤다면** — 혼자 있는 시간이 필요할 수도 있고, 말 안 해도 되는 사람과 조용히 있는 게 필요할 수도 있어요. 둘은 완전히 반대라 본인이 어떤지 알아야 해요.\n\n그리고 하나만 챙기시면 좋겠어요. 주말에 밀린 일 하나만 골라 처리해두세요. 많이 안 해도 되고요. 이게 월요일 아침의 불안 Quite 를 줄여줘서, 사실상 휴식의 질이 달라집니다. 나머지는 과감히 놓아두는 거예요.\n\n혹시 지금 어느 쪽에 더 가까운 것 같아요? 몸이 후한지, 머리가 무거운지, 아니면 그냥 사람·소리·일정 자체가 싫은 상태인지 알려주시면 더 구체적으로 같이 짜볼게요.",
+    "thinking": "The user is speaking Korean, saying they're exhausted from too much work lately, and asking what they could do on the weekend to rest. This is a casual conversational message. I should respond warmly in Korean, and offer some helpful suggestions.\n\nI should be careful not to be overly generic. Let me give a genuinely thoughtful response. Maybe ask a bit about what kind of tired they are, or offer a few options with different flavors. Actually, a good approach: acknowledge, then offer a few distinct directions of rest, and note that \"rest\" differs by person — physical fatigue vs. mental fatigue vs. social depletion.\n\nI should keep it conversational, not a giant bulleted list. Maybe moderate length with a few concrete ideas. Let me write in Korean, natural and warm.\n\nLet me think about actually good advice for weekend rest:\n- 회복의 종류에 따라 다름: 신체 피로 → 잠 많이 자기,/stretching, 온목욕; 정신적 피로 → 낮은 자극 활동 (책, 음악, 산책), 스크롤은 오히려 피로; 감정적 소진 → 사람 만나기 또는 혼자 있기\n- 주말 하루는 계획 비우기\n- \"의도적 게으름\" — 아무것도 안 하기, 알람 끄기\n- 자연/Light exercise — 산책, 한강\n- 밀려있던 작은 일 하나만 처리하고 나머지는 놓기 (월요일 불안 줄이기)\n- 완전 나홀로 vs 친구 — 기분에 따라\n\nAlso warn: 완전히 누워서 폰만 보면 더 피곤해지는 경우 많음.\n\nI'll end with a question to tailor — e.g., 어떤 종류의 피로인지, 혼자 있고 싶은지 사람 만나고 싶은지.\n\nLength: medium, maybe 200-300 words in Korean. Use a bit of structure but not heavy formatting. Maybe a few short paragraphs or a light list.",
+    "scripts": {},
+    "hybrids": [],
+    "lower_en": [],
+    "tokens": 707,
+    "tok_per_s": 48.9,
+    "finish": "stop"
+   },
+   {
+    "id": "cook",
+    "answer": "집에서 바로 만들 수 있는 세 가지 추천드릴게요.\n\n**1. 김치볶음밥 + 계란후라이** (약 10분)\n잘 익은 김치 한 컵, 밥 한 공기에 참기름과 김치를 살짝 볶은 뒤 밥을 넣고 간장·설탕 반 스푼씩. 위에 노른자 흐름 있는 계란후라이와 김 가루를 올리면 끝. 남는 반찬이 있을 때도 잘 소비됩니다.\n\n**2. 토마토 계란 파스타** (약 15분)\n토마토 한 개를 깍뚝 썰어 마요네즈 조금과 함께 볶으면 물기 없이 새콤해집니다. 계란 두 개를 스크램블해 넣고, 삶은 파스타에 소스를 버무린 뒤 후추와 소금으로 간. 면 삶는 시간에 같이 만들어서 효율 좋아요.\n\n**3. 순두부 애호박 된장국** (약 15분)\n애호박 반 개를 반달썰기로 썰어 물에 넣고, 된장 1스푼을 풀은 뒤 순두부 한 봉지를 넣습니다. 파와 고춧가루 톡톡, 해물이나 계란을 넣어도 좋고 밥 반찬으로 딱입니다.\n\n세 가지가 밥·면·국수류로 고루#index라 하루Menus로 삼기 좋고, 재료가 거의 겹치지 않게 골랐습니다.",
+    "thinking": "The user is asking in Korean for three simple dinner menu suggestions that can be made at home. I should respond in Korean. Let me give three practical, simple dinner ideas with brief explanations and maybe quick key steps/ingredients. Keep it concise but useful — three items, so a short list format works well.\n\nLet me pick three that are genuinely simple and varied (maybe different protein types / flavors):\n\n1. 김치볶음밥 + 계란후라이 — 초간단\n2. 간장계란장? 아니면 제육볶음? 좀 더 간단한 걸로... \n   - 두부계란장? \n   - 애호박계란국?\n   \nBetter variety: \n1. 김치볶음밥 (계란후라이 곁들이기) — 10분\n2. 양파마요 돈부리 / 간장계란밥? 김치볶음밥이 이미 밥이라 겹침. \n  \nLet's diversify: 밥 요리 1개, 국물 요리 1개, 면 요리 1개.\n\n1. 김치볶음밥 + 계란후라이 (밥)\n2. 순두부계란국 or 애호박된장국 or 계란국 (국물) — 순두부간장계란밥? \n3. 토마토참치파스타 또는 간장짜장? \n\nMaybe:\n1. 김치볶음밥 (계란후라이, 김) — 10분\n2. 토마토 계란 파스타 또는 참치마요 파스타 — 15분\n3. 순두부애호박된장국 + 밥 — 15분\n\nOr 제육볶음. Let me write with brief ingredient lists and 1-2 line methods. Keep it tight.\n\nI'll format with numbered items, short.",
+    "scripts": {},
+    "hybrids": [
+     "루Menus"
+    ],
+    "lower_en": [
+     "index"
+    ],
+    "tokens": 712,
+    "tok_per_s": 49.8,
+    "finish": "stop"
+   },
+   {
+    "id": "gpu",
+    "answer": "# 🖥️ CPU와 GPU, 뭐가 다를까요?\n\n## 한 줄 요약\n> **CPU는 \"천재 1명\", GPU는 \" 착한 아이 1,000명\"** 🧠 vs 👦👧👦👧...\n\n---\n\n## 🎨 붓으로 색칠하기 경쟁!\n\n종이 한 장에 그림 색칠을 해야 해요.\n\n**CPU 방식** → 붓을 아주 잘 다루는 **화가 1명**이 있습니다.\n- 한 칸한 칸 정교하게 그리고, 어려운 문제도 순식간에 판단해요\n- 그런데 한 번에 한 칸씩밖에 못 그립니다 🐢\n\n**GPU 방식** → 붓을 조금 대충 써도 되는 **아이 1,000명**이 있습니다.\n- 각자 색칠할 칸을 나눠서 **동시에**칠해요\n- 한 칸은 서투르지만, 같이 하면 순식간에 다 채워요 🐇💨\n\n---\n\n## 📊 표로 비교하면?\n\n| | 🧠 CPU | 💪 GPU |\n|---|---|---|\n| 만드는 사람 | 회사 몇 곳 (인텔, AMD, 애플) | 엔비디아, AMD 등 |\n| 코어(일하는 머리) 수 | 8~32개 정도 | **수천~수만 개!** |\n| 한 명의 능력 | 아주 똑똑하고_complex한 판단 가능 | simples하고 같은 일만 많이 |\n| 잘하는 일 | 문제 풀기, 규칙 계산, 순서 중점 | 같은 일을 MANY 동시에 |\n\n---\n\n## 🎮 왜 게임기·AI에 GPU가 필요할까요?\n\n게임 화면은 **1초에 60장**의 그림을 그려야 해요.\n그림 한 장마다 색 정해야 할 점이 **수백만 개**!\n\n- 이건 \"엄청 똑똑한 판단\"이 아니라\n- **\"같은 계산을 아주 많이 반복\"** 하는 일이에요\n\n이런 일은 **아이 1,000명이 나눠서 하는 것**이 훨씬 빠릅니다!\n요즘 유행하는 **AI(챗GPT 같은 것)** 도 수많은 숫자 계산을 반복해야 해서 GPU가 꼭 필요해요. 🤖\n\n---\n\n## 🤝 그래서 둘 중 뭐가 더 좋을까?\n\n**아니요, 둘 다 필요해요!** 서로 보완 관계랍니다.\n\n> CPU는 **반장** 👔\n> \"이건 네가 해, 저건 저기가 해\" 하고 **일 거를 나눠주고 전체를 관리**해요.\n>\n> GPU는 **반장 역할을 도와주는 여러 학생들** 👥\n> 반장이 나눠준 일을 **엄청 많이** 처리해요.\n\n컴퓨터가 반장만 있으면 일이 밀리고, 학생들만 있으면 누가 뭘 할지 몰라 우왕색왕자해요.\n그래서 좋은 컴퓨터는 **반장도 똑똑하고, 학생도 많아야** 빠른 거예요! ⚡",
+    "thinking": "The user wants an explanation of the difference between GPUs and CPUs that an elementary school student can understand, in Korean. Let me create a clear, friendly explanation with analogies.\n\nKey points:\n- CPU: 1-4 (or so) very powerful \"super teachers/smart workers\" who can do complex tasks quickly, sequential, good for logic-heavy tasks\n- GPU: thousands of simple workers doing the same simple task at once, great for parallel work like graphics\n\nClassic analogy: \n- CPU = 1명의 박식한 교수님 / 수학 천재 1명이 어려운 문제 풀기\n- GPU = 1,000명의 초등학생이 계산하기\n\nBetter analogy for kids: 색칠하기 (coloring pictures)\n- 한 사람이 그림 한 장을 아주 잘 그려서 완성 (CPU)\n- 1000명이 동시에 각자 색을 담당해서 빠르게 (GPU)\n\nOr: 문제 풀기\n- CPU: 어려운 수학 문제 한 문제를 푹 고민해서 푸는 천재 1명\n- GPU: 1+1 같은 쉬운 문제를 1000명이 동시에 계산\n\nAlso mention: 게임 그림, 영상, AI가 GPU를 쓰는 이유. 그리고 둘 다 컴퓨터에 필요하고 서로 보완 관계.\n\nLet me structure it nicely with headers, emoji maybe. Keep it engaging but not overly long. Use simple Korean.\n\nI'll write it with:\n1. 한 줄 요약\n2. 비교 (표 또는 목록)\n3. 그림으로 보는 비유\n4. 왜 이렇게 다를까\n5. 같이 쓰는 이유\n\nLet me make a table for clarity.\n\nAlso the \"색칠\" analogy in detail: 큰 그림 한 장을 색칠햐야 할 때\n- CPU: 붓을 잘 잡는 화가 1명이 한붓한붓 그린다\n- GPU: 붓을 대충 쓸 수 있는 아이들 1000명이 각자 칸을 나눠서 색칠했다 → 훨씬 빠르다\n\nGame example: 게임 화면은 1초에 60장 그림을 그려야 함. 각 그림은 수백만 개의 색 정하기 → 병렬 작업에 적합.\n\nAI 학습도 비슷한 이유.\n\nLet me write it.",
+    "scripts": {},
+    "hybrids": [
+     "챗GPT"
+    ],
+    "lower_en": [
+     "simples"
+    ],
+    "tokens": 1120,
+    "tok_per_s": 50.7,
+    "finish": "stop"
+   },
+   {
+    "id": "python",
+    "answer": "# 리스트 vs 튜플\n\n한 줄 요약: **문법은 다르고, 핵심 차이는 \"값을 바꿀 수 있는가(가변성)\"입니다.**\n\n---\n\n## 1. 문법\n\n```python\nlst = [1, 2, 3]           # 대괄호\ntpl = (1, 2, 3)           # 소괄호\ntpl2 = 1, 2, 3            # 괄호 없이도 튜플 (쉼표가 본체)\n\nt1 = (1)                  # 주의: 이건 튜플이 아니라 정수 1\nt2 = (1,)                 # 요소가 1개뿐인 튜플 → 쉼표 필수\nprint(type(t1), type(t2)) # <class 'int'> <class 'tuple'>\n```\n\n---\n\n## 2. 가변성 — 가장 중요한 차이\n\n리스트는 **제자리에서 수정**되지만, 튜플은 **새 객체를 만들어야** 합니다.\n\n```python\nlst = [1, 2, 3]\nlst[0] = 99\nlst.append(4)\nprint(lst)  # [99, 2, 3, 4]  ← 원래 리스트가 변경됨\n\ntpl = (1, 2, 3)\ntpl[0] = 99\n# TypeError: 'tuple' object does not support item assignment\n```\n\n연산해도 원본은 그대로고 새 객체가 나옵니다.\n\n```python\nlst += [4]                 # 같은 객체에 append (in-place)\ntpl += (4,)                # 새 튜플을 생성해 재할당\n\na = [1, 2]\nb = a\nb += [3]\nprint(a, b)                # [1, 2, 3] [1, 2, 3]  ← a도 바뀜! (같은 객체)\n\na = (1, 2)\nb = a\nb += (3,)\nprint(a, b)                # (1, 2) (1, 2, 3)  ← a는 그대로\n```\n\n---\n\n## 3. 해시 가능 여부와 불변성\n\n불변 객체만 해시할 수 있으므로, **튜플은 dict 키나 set 요소가 될 수 있지만 리스트는 안 됩니다.**\n\n```python\npoint = (10, 20)\nlocations = {point: \"집\"}     # ✅ 가능\nprint(locations[(10, 20)])    # 집\n\nbad = [10, 20]\nd = {bad: \"집\"}\n# TypeError: unhashable type: 'list'\n\n# 대안: 튜플로 바꾸거나 frozenset 사용\nd = {tuple(bad): \"집\"}        # ✅\n```\n\n또한 불변이라야 딕셔너리 내부 구조(해시 테이블)가 깨지지 않습니다.\n\n---\n\n## 4. 성능\n\n```python\nimport sys\n\nprint(sys.getsizeof([1, 2, 3]), sys.getsizeof((1, 2, 3)))\n# 88 64  → 리스트가 더 큰 메모리를 사용 (여유 공간 확보용)\n\nimport timeit\nsetup = \"n = 100000\"\nprint(timeit.timeit(\"list(range(n))\", setup=setup, number=1000))\nprint(timeit.timeit(\"tuple(range(n))\", setup=setup, number=1000))\n# 생성·읽기 모두 튜플이 약간 빠름\n```\n\n| 연산 | 리스트 | 튜플 |\n|---|---|---|\n| 생성 | 빠음 | 더 빠음 |\n| 인덱싱 | 빠음 | 비슷/약간 빠름 |\n| `append` | O(1)_amortized_ | 없음 (`+`는 O(n)) |\n| 메모리 | 많음 | 적음 |\n\n---\n\n## 5. 지원 메서드\n\n```python\nlst = [3, 1, 2]\nlst.append(4); lst.sort(); lst.reverse()\nprint(lst)  # [4, 3, 2, 1]  → append/pop/sort/reverse/insert/remove 등 다양\n\ntpl = (3, 1, 2)\nprint(tpl.count(1), tpl.index(2))  # 1 2  → 이 두 개만 지원\n# AttributeError: 'tuple' object has no attribute 'append'\n```\n\n---\n\n## 6. 알아둘 함정: 튜플 안의 가변 객체\n\n튜플이 \"불변\"이라는 건 **참조 자체**가 바뀌지 않는다는 뜻입니다.\n\n```python\nt = ([1, 2], 3)\nt[0].append(99)\nprint(t)        # ([1, 2, 99], 3)  ← 내부 리스트는 수정 가능\nt[0] = [7, 8]\n# TypeError: 'tuple' object does not support item assignment\n```\n\n그래서 튜플을 dict 키",
+    "thinking": "The user is asking in Korean about the difference between lists and tuples in Python, with example code. I should give a clear, well-organized explanation with code examples. Let me cover:\n\n1. Mutability (가변성 vs 불변성)\n2. Syntax\n3. Performance\n4. Hashability (dictionary keys, sets)\n5. Methods available\n6. Use cases\n7. Duplicate/nested considerations (shallow copy caveat - tuples containing lists)\n8. Duplicate names, tuple unpacking, namedtuples\n9. When to use which\n\nLet me write good code examples. Use Korean explanations. Format with headers and code blocks.\n\nLet me be thorough but not overly long. Include some interesting gotchas:\n- Tuple with a mutable element: `t = ([1,2], 3)` → t[0].append(4) works, tuple itself unchanged\n- Tuple caching in interpreter (small tuples interned) - maybe too deep\n- Memory usage\n- Performance: tuple creation/access faster\n- `list` vs `tuple` in function returns (multiple return values)\n- Counter accumulation with tuples\n\nLet me write it out.\n\nI'll structure:\n- 한 줄 요약\n- 1. 문법\n- 2. 가변성 (핵심 차이)\n- 3. 해시 가능성 (dict key, set)\n- 4. 성능\n- 5. 메서드 지원\n- 6. 주의할 함정 (중첩된 가변 객체)\n- 7. 언제 무엇을 쓰나\n- 정리 표\n\nAlso mention `+=` behavior difference for lists vs tuples with strings? Maybe mention that `tuple + tuple` creates new object.\n\nAlso mention `sys.getsizeof` memory.\n\nLet me write.",
+    "scripts": {},
+    "hybrids": [],
+    "lower_en": [],
+    "tokens": 1500,
+    "tok_per_s": 57.1,
+    "finish": "length"
+   }
+  ]
+ },
+ "lora+proxy": {
+  "summary": {
+   "han": 0,
+   "other_scripts": {},
+   "hybrids": 1,
+   "lower_en": 3,
+   "empty_answers": 1,
+   "tokens": 10400,
+   "tok_per_s": 48.7
+  },
+  "control_zh": {
+   "answer": "-  - ，      。",
+   "han_in_answer": 0,
+   "finish": "stop"
+  },
+  "rows": [
+   {
+    "id": "silhak",
+    "answer": "",
+    "thinking": "The user asks in Korean for an explanation of the characteristics of late Joseon Silhak (practical learning) thought, about 400 characters (400자 — likely Korean characters, so roughly 400 자 including spaces would be a short paragraph). Let me write about 400자 (Korean character count). That's a decent paragraph — roughly 200-250 words in Korean? Actually 400자 in Korean is around 400 characters, which is maybe 4-6 sentences.\n\nLet me cover key features:\n1. 경세치용(경세제민) - practical statecraft, addressing real-world problems\n2. 실사구시 - seeking truth from facts, criticizing Neo-Confucianism's empty abstraction (성리학의 공허한 논쟁, 의리·기리 논변)\n3. Utilitarian view - 이치와 기리, 오히려 기론적 경향, 이익 중시 ( Trader - 정약용 \"실사구시\", 박지원's 입선즉의 - 남의 이익을 이용하면 내가 그대ephemeral... actually \"입선즉의(ligation)\" - 이율배반)\n4. Non-agrarian (농상) view - 상공 업종 강조, 이익 중시\n5. Land/tax reform - 대동법 확대, 필전론, 균역법, 면양(양전) 통일 - 정약용의 여민전, 균전론\n6. Science/technology - 만기익하, Western science adoption, geography, history (역대황조정요), 실학자 대다수\n7. Education - 인재저양, 신분벌이\n8. Class background - 중류층(남인) 출신, 실력양성\n9. 한계: 실연학파 vs 이용학파; 본질적으로 봉건제도 개혁 한계, 후대에 근대적 계기\n\nLet me write ~400자. I'll count roughly. Maybe I'll structure with a brief intro, 3-4 numbered points, and a closing. But 400자 is short; a list might be fine. Let me write a flowing explanation with maybe a few bullet points. I'll aim for around 400-450 characters.\n\nLet me draft:\n\n\"조선 후기 실학은 왕조가 침체되고 실학적 모순이 심화되면서, 성리학의 공허한 의리·기리 논변을 비판하고 실제 문제를 해결하려 한 학풍이다. 그 특징을 정리하면 다음과 같다.\n\n첫째, 실사구시와 경세치용이다. 이해당사자... \"\n\nLet me refine and count.\n\nDraft:\n\n조선 후기의 실학은 성리학의 공허한 성리·기리 논쟁을 벗어나 현실 문제를 해결하려 한 학풍으로, 크게 네 가지 특징을 보인다.\n\n첫째, '실사구시'와 '경세치용'이다. 고전 연구에 머물지 않고 제도·재정·군정·교육의 폐단을 시정해 백성을 구제하고자 했다.\n\n둘째, 경제 사상에서 이익의 중시와 농상( agricultural and commercial) 본질 변화. 정약용은 \"민이 자유로우면...\" \n\n셋째, 과학·기술과 역학(geography, history)에 대한 관심. 만기익하.\n\n넷째, 실학파 내부 분화: 이용파/실연파.\n\n한계로 봉건적 한계.\n\nI'll write in clean Korean, ~400자. Include 한자어 with hanja maybe minimal. Let me count characters approximately as I write.\n\nFinal answer structure: short intro paragraph + 4 bullet points + 한계 문장. Keep it around 400자 (한글 자, 공백 포함 시 조금 더). I'll aim for ~420자 본문.\n\nLet me write it carefully.\n\n본문:\n\n\"조선 후기 실학은 주리(주리)와 기리 논변에 매몰된 성리학을 반성하고, 실제 사회 문제를 해결하려는 학문 태도에서 출발했다. 주요 특징은 다음과 같다.\n\n1. 실사구시·경세치용: 성리학적 도덕론만 좇던 태도를 버르고, 전대(전대)·세법·군정·교육의 폐단을 고쳐 백성을 살리는 실용적 정치와 제도를 추구했다.\n\n2. 농공(농상공) 진흥과 이익 중시: '본업은 농사, 부업은 상공'이라는 논리로 상공업을 옹호하고, 이익을 긍정적으로 평가했다(박지원의 입선즉의, 정약용의면양통일론).\n\n3. 과학·지리·역사에 대한 관심: 서학(서학)과 기술을 수용하며 만기익하(만기익하)를 지향했고, 지리·병가·농상·역대 실록 연구가 활발했다.\n\n4. 학파의 분화: 북인(남인) 중류층 기반의 이용학파(훈고, 세제)와 실연학파(박지원, 서유구 등)로 나뉘었다.\n\n다만 실학은 여전히 군주제·양인 체제 안에서의 개혁에 머물러 자본주의적 전환으로 이어가지는 못했고, 개항기 문명·사상 수용의 밑거름이 되었다.\"\n\nCount roughly: that's probably around 420-450자. Good enough. I'll polish wording. Note 박지원 입선즉의 — \"입선즉의(ligation)\" means 남의 이익을 이용하면... Actually 입선즉의: \"남의 이익을 꾀하면...\" Hmm, the phrase is \"입선즉의(ligation)\" — 박지원: \"입선즉의(입선즉의)\". The meaning: 세상의 이익을 취하면 결국 자기 손해를 받는다? Let me recall: 박지원 《야언》: \"세상 만물이 다 이익을 위해 움직인다\" 그리고 \"입선즉의(입선즉의)\" — 남을 이롭게 하면... Hmm. Actually 입선즉의 means \"입선즉의(입선즉의): 남의 이익을 이용하려 하면 곧 자신의 손해가 된다\" — I'm not fully sure. Better to avoid uncertain detail: I could say \"박지원의 입선즉의\" — 박지원이 이익을 중시하는 논리. Hmm, safer: \"정약용의 면양론, 홍대용의 우주론\" 등. Let me just mention \"이해(이해)와 이익을 긍정적으로 평가\" without specific disputed citations. Or mention \"박지원의 입선즉의(남의 이익을 취하면 곧 자신의 손해)\" — Actually I recall 입선즉의 = \"입선즉의: 세상의 이익을 추구하면 곧 도리어 자기",
+    "scripts": {},
+    "hybrids": [],
+    "lower_en": [],
+    "tokens": 1500,
+    "tok_per_s": 45.8,
+    "finish": "length"
+   },
+   {
+    "id": "semicon",
+    "answer": "## 반도체 제조 8대 공정 요약\n\n대규모로 통용되는 구분은 **앞공정(Front-end, 웨이퍼에서 소자 형성)** 과 **뒤공정(Back-end, 절단·패키징·검수)** 으로 나뉩니다.\n\n| # | 공정 | 핵심 내용 | 대표 장비/기술 |\n|---|------|-----------|----------------|\n| 1 | **웨이퍼 제작** | 단일결정 INGOT을 뽑고 갈아 Cutting → 연마 → 세정 (현재는 300mm 실리콘 웨이퍼가 표준) | 추출로(CZ법), 폴리셔 |\n| 2 | **산화 (Oxidation)** | 웨이퍼 표면에 산화막(SiO₂)을 키워 절연·보호·게이트층으로 사용 | 로(Oven), 열산화 |\n| 3 | **포토리소그래피(회로 패턴 형성)** |.photoresist 도포 → 노광 → 현상하여 마스크의 회로 패턴을 전사 | 노광장비(ASML EUV/DUV), 도포기 |\n| 4 | **식각 (Etching)** | 패턴이 없는 부위만 제거해 회로 모양을 새김 | 건식/습식 식각, Plasma |\n| 5 | **도핑 (불순물 주입)** | B, P 등 불순물을 넣어 n형/p형 반도체 특성 부여 | 이온주입기(Ion Implanter), 확산로 |\n| 6 | **박막 증착** | 금속·절연막을 원하는 두께로 쌓음 | CVD, PVD, ALD |\n| 7 | **금속화/배선** | 트랜지스터끼리 전선으로 연결(구리·알루미늄 배선, CMP 연마) | 스퍼터, CMP, 메우기(Plug) |\n| 8 | **패키징 & 테스트** | 웨이퍼를 칩 단위(Die)로 잘라 봉지하고 전기적 특성 검사 | Die Sort, 본딩, 모듈레이션 |\n\n### 한 줄 흐름\n> **모래 → 결정 성장 → 웨이퍼 → (산화·포토·식각·도핑·증착)로 트랜지스터 만들기 → 금속 배선으로 연결 → 잘라서 패키징 → 검사**\n\n### 참고\n- 위 3~6번이 실무에서 가장 자주 언급되는 **4대 핵심 공정(포토·식각·도핑·증착)** 입니다.\n- 실제 제조는 이 8단계를 **한 번만 하는 게 아니라 30~50회 반복(멀티레이어)** 하면서 적층하기 때문에 순서·명칭이 자료에 따라 다소 다릅니다.\n- 최근 트렌드는 앞공정의 **EUV 노광·GAA 트랜지스터**, 뒤공정의 **HBM용 TSV·2.5D/3D 패키징**이 경쟁의 핵심입니다.\n\n특정 공정(예: 포토리소그래피, 식각)을 더 깊게 설명해 드릴까요?",
+    "thinking": "사용자가 반도체 제조의 8대 공정을 간단히 요약해달라고 했다. 한국어로 답변. 반도체 Manufacturing 프로세스는 일반적으로 다음 8단계로 나뉜다:\n\n1. 웨이퍼 제작 (Ingot → Wafer, 결정 성장 및 웨이퍼 가공)\n2. 회로 패턴 설계 (또는 설계는 별도... 실제로 국내 교과서 기준 8대 공정:)\n\n일반적으로 알려진 반도체 제조 8대 공정:\n1. 웨이퍼 제작 (웨이퍼 준비)\n2. 산화 (Oxidation)\n3. 포토리소그래피 (포토/노광, Photolithography)\n4. 식각 (Etching)\n5. 도핑 (불순물 주입 - 이온 주입 / 확산)\n6. 박막 증착 (CVD, PVD)\n7. 금속화/배선 (금속 증착, Interconnection)\n8. 패키징 및 테스트\n\n어떤 순서/구성은 varies. 어떤 버전은:\n1. 설계 (Design)\n2. 웨이퍼 제작\n3. 회로 패턴 형성(포토, 식각)\n4. 불순물 도핑\n5. 박막 증착\n6. 금속 배선\n7. 테스트\n8. 패키징\n\n또 다른 자주 언급되는 8대 공정 (한국 산업인력 기준):\n웨이퍼 준비 → 산화 → 포토리소그래피(노광·현상) → 식각 → 불순물 도핑(이온주입/확산) → 박막증착 → 금속화(배선) → 패키지/테스트\n\n또한 일부 자료에서는 \"포토, 식각, 도핑, 증착\" 4대 공정으로 나누고 앞뒤로 웨이퍼 제작, 세정, 열처리, 금속배선, 패키징/테스트를 포함.\n\n표로 정리해서 제공하면 좋겠다. 간단히 요약 요청했으니 간결하게, 표 + 핵심 정리. 각 단계별 목적과 대표 장비를 언급하면 유용.\n\n구조:\n- 전제: 앞공정(Front-end, 웨이퍼/소자) 과 후공정(Back-end) 구분\n- 8단계 표: 단계 / 내용 / 핵심 장비·기술\n- 한 줄 요약 흐름도\n- 참고: 순서나 명칭은 자료마다 조금씩 다름\n\n간결하게 유지.",
+    "scripts": {},
+    "hybrids": [],
+    "lower_en": [],
+    "tokens": 1178,
+    "tok_per_s": 51.3,
+    "finish": "stop"
+   },
+   {
+    "id": "analects",
+    "answer": "**논어의 핵심 사상**\n\n논어는 공자와 제자들의 언행을 기록한 책으로, 핵심 사상은 '인(인)'입니다. 인은 남을 사랑하고 인간답게 살아가는 힘으로, 선한 마음에서 우러나는 덕을 뜻합니다. 인은 배움과 자기성찰로 길러지며, 그 표현과 질서가 바로 '예'입니다. 예는 겉치레가 아니라 감정과 욕망을 올바르게 다스리는 도리이고, 인과 예는 '충(남을engin히 생각하는 마음)'과 '서(상대를 대하는 마지노선)'로 실천됩니다.\n\n이처럼 완성된 인격을 공자는 '군자'라 불렀습니다. 군자가 스스로를 바로세우면 가정과 나라, 마침내 세상이 저절로 평화가 온다고 보았습니다. 즉 논어는 큰 제도나 법보다 한 사람의 됨됨이를 중시하며, 수양을 통해 세상과의 조화를 이루려 한 실천의 학문입니다.",
+    "thinking": "The user asks about 논어 (Analerta, the Analects of Confucius) — its core thought, in Korean, about 300 characters. Let me write a well-organized explanation in Korean around 300 자 (characters). Let me aim for roughly 300 characters including spaces maybe. Let me draft.\n\nKey concepts: 인(REN, 인간다움/앎), 의(의리), 예(예절/체통), 지(지혜), 신(성실), 인정을 통한 인간 완성, 군자의 인격, 인정을 실천하는 데서 정치·교화, 유교적 이상 정치, 교육 사상 (배우고 즐기며), 중용, 정명(정면? 아니), 아인(아이를 사랑함) — 유교의 사랑은 차등적 사랑.\n\nLet me write about 300자.\n\nDraft:\n\n\"논어는 공자와 그 제자들의 언행을 기록한 책으로, 핵심은 '인(인)'입니다. 인은 사랑과 인간다움으로, 스스로를 이기는 데서 인이 이루어진다(극복기인)고 봤습니다. 이를 실현하는 길은 '예'로, 몸가짐과 예법을 통해 인을 밖으로 표현하며, 어질고 의롭고 예의 barro...\" — let me be careful, no Chinese characters mixed weirdly.\n\nFinal:\n\n\"논어는 공자와 제자들의 말을 모은 책으로, 핵심 사상은 '인(인)'입니다. 인은 남을 사랑하고 인간다움을 지켜 가는 힘으로, '자기 자신을 이기는 것이 인'이라는 수상(수기극복인)을 제시할 만큼 내면 수양에서 나옵니다. 인은 '충'과 '서' — 즉 남을 위해 생각하는 마음과 상대를 대하는 원칙 — 으로 실천되며, 이를 다스리는 틀이 '예'입니다. 예를 익힌 사람은 격식만 지키는 사람이 아니라 어진 사람이 됩니다. 논어는 이런 인격을 '군자'라 부르며, 배움과 자기성찰로 이를_Height...\"\n\nLet me finalize clean Korean, ~300자.\n\nCount roughly. I'll write about 4-5 sentences.\n\n\"논어는 공자와 제자들의 언행을 기록한 책으로, 핵심 사상은 '인(인)'입니다. 인은 사람을 사랑하고 인간답게 살아가는 힘으로, '군자는 인을 품고 있다'는 말처럼 선한 마음에서 우러나는 덕을 뜻합니다. 인은 배움과 자기성찰로 길러지며, 그 표현과 질서가 '예'입니다. 예는 단순히 겉치레가 아니라 감정과 욕망을 올바르게 다스리는 도리이지요. 이러한 인격을 지닌 이를 '군자'라 했고, 군자가 나라를 다스리면 백성이 저절로 바로선다고 보았습니다. 결국 논어는 한 개인의 됨됨이를 통해 가정과 나라, 세상의 평화를 이루려 한 수양과 실천의 학문입니다.\"\n\nCount: that's roughly 300자 (including spaces). Good enough. Maybe add 충서. Let's check length: I'll estimate ~310 characters. Fine.",
+    "scripts": {},
+    "hybrids": [
+     "을engin"
+    ],
+    "lower_en": [
+     "engin"
+    ],
+    "tokens": 895,
+    "tok_per_s": 46.7,
+    "finish": "stop"
+   },
+   {
+    "id": "edo",
+    "answer": "에도 시대(1603~1868)는 도쿠가와 막부가 에도(현재의 도쿄)를 중심으로 260여 년간 평화를 유지했던 시기입니다. 무사 계급 중심의 체제임에도 상공인과 수공업자가 모여드는 도시가 성장하면서 새로운 서민 문화가 피어났습니다.\n\n가부키, 우키요에(풍경화), 하이쿠, 라쿠고 등 대중예술이 크게 번성했고, 유쿠와이 거리의 유흥문화와 미관(.putches)이 발전했습니다. 막부는 신분별 복식과 사치를 규제했지만 도시인의 취미는 사회 전반에 스며들었습니다.\n\n사찰에서 열린 테라코야 학교로 배움이 확산되고, 네덜란드어를 통해 서양 학문을 알아보는 란가쿠, 고전을 연구하는 국학이 성립되며 일본의 정체성도 다듬어졌습니다. 이 독자적 문화는 이후 유럽의 미술과 디자인에도 큰 영향을 주었습니다.",
+    "thinking": "The user asks in Korean for a ~300 character explanation of Edo period culture in Japan. \"300자\" means 300 characters in Korean. Let me write about 300 characters (including spaces probably). Let me draft.\n\nEdo period (1603-1868), Tokugawa shogunate, Edo (Tokyo) as political center. Peace and stability led to urban culture development — townsmen (chonin) culture. Kabuki, ukiyo-e, haiku, rakugo, geisha. Chōchin ninpō... Also education: terakoya, ostracism... Sumptuary laws for samurai but merchants wealthy culturally. Also Japanese national learning (kokugaku), rangaku (Dutch studies). Craftsmanship, townscapes: bridges, pleasure districts (yūkaku). Influence on later West (japonisme).\n\nLet me write about 300 Korean characters.\n\nDraft:\n\n\"에도 시대(1603~1868)는 도쿠가와 막부가 에도(현 도쿄)를 수도로 삼아 260여 년간 평화를 유지했던 시기입니다. 무사 중심의 사회에도 상인·수공업자가 모인 도시가 성장하면서 새로운 '천민(정인) 문화'가 피어났습니다. 가부키, 우키요에, 하이쿠, 라쿠고 같은 대중예술이 번성했고, 유쿠와이와 같은 오락지에서도 문화가 만개했습니다. 막부는 반상별 규제를 통해 규범을 유지했지만, 서민들의 정취는 조화롭게 스며들었습니다. 또한 사찰 학교 테라코야와 Dutch 학문을 통해 배움이 확대되고, 국학이 연구되면서 일본 정체성도 자리 잡았으며, 이 문화는 이후 유럽에서도 큰 감명을 남겼습니다.\"\n\nLet me count roughly. That's probably around 320-350 characters. Close enough to ~300. Let me trim slightly.\n\nI'll present it cleanly.",
+    "scripts": {},
+    "hybrids": [],
+    "lower_en": [],
+    "tokens": 658,
+    "tok_per_s": 47.1,
+    "finish": "stop"
+   },
+   {
+    "id": "russia",
+    "answer": "# 러시아 혁명의 원인\n\n## 1. 정치적 원인: 절대군주의 붕괴\n- **로마노프 왕조의 절대군주제** – 니콜라스 2세는 의회(두마)의 힘을 약화시키고 독재적으로 통치\n- **정치적 부패와 무능** – 대신 교체 잦음, 여동생의 총리 암살, 승려라스푸틴의 정치 개입로 왕실 신뢰 상실\n- **1905년일 \"유혈의 일요일\"** – 평화적 시위를 무력 진압하며 왕조와 국민 간 틈 좁힐 수 없게 만듦\n\n## 2. 경제적·사회적 원인\n- **농민 문제** – 농노제 해방(1861) 이후에도 토지가 부족하고, 땅을 가진 계층과 소작농 간 불평등 심화\n- ** rapid 산업화** – 19세기 말~20세기 초 급속한 도시화로 열악한 조건의 산업 노동자 계급 대량 양산\n- **극심한 빈부 격차** – 귀족·부르주아와 서민 간 경제적 양극화\n\n\n\n# 참고: 이 요약은 1차 세계대전과 1917년 혁명의 배경을 포함합니다. 추가 설명이 필요하시면 말씀해 주세요!",
+    "thinking": "The user asks in Korean for a brief summary of the causes of the Russian Revolution. I should give a clear, organized summary in Korean. Let me cover: autocracy/political repression, social structure (serfdom legacy, peasants, land), rapid industrialization and urbanization, working class conditions, economic weaknesses, WWI impact, the Romanov dynasty's problems (Nicholas II, Rasputin, Bloody Sunday), 1905 revolution unfinished, food shortages in Petrograd 1917, February Revolution, then October Revolution. Keep it concise but informative — use headings and bullets.\n\nLength: \"간단히 요약\" - brief. So maybe moderate length, with clear bullet structure. Let's aim for a compact but substantive answer.",
+    "scripts": {},
+    "hybrids": [],
+    "lower_en": [
+     "rapid"
+    ],
+    "tokens": 447,
+    "tok_per_s": 48.2,
+    "finish": "stop"
+   },
+   {
+    "id": "samguk",
+    "answer": "# 삼국지(삼국연의)의 주요 인물 3명\n\n## 1. 유비(유비, 161~223)\n\n| 항목 | 내용 |\n|---|---|\n| 자(자) | 현덕(현덕) |\n| 국가 | 촉한(소한)의 건국 황제 |\n\n- 한실의 후예라 주장하며 \"한실의 황족\"을 표방하며 시작합니다.\n- 관우·장비와 **도원결의**(소설 창작)를 하고, 인재를 밝히는 인물로 유명합니다.\n- **삼고초려**로 제갈량을 등용한 일화이 가장 대표적입니다.\n- 적벽대전 이후 형주를 확보하고 익주를 가져 촉한을 세웁니다.\n- 백제성에서 죽기 전에 아들 유선에게 \"총재는 제갈량에게 의지하라\"는 말을 남겼습니다.\n- 성격: 인의와 신뢰로 사람을 대하는 \"어진인(어진인)\"의 대표.\n\n## 2. 조조(조조, 155~220)\n\n| 항목 | 내용 |\n|---|---|\n| 자(자) | 맹덕(맹덕) |\n| 국가 | 위(위)의 실질적 건조 |\n\n- **치세지간웅** — \"치세지간웅\"이라는 말로 알려진 다재다능한 정치가이면서 시인이었습니다.\n- 한헌제를 모시고 천자를 호위(천자이종)하여 정치 기반을 닦았습니다.\n- 관속·원소를 평정하고 화북을 통일, 난량원토를 거쳐 실질적 최대 세력이 되었습니다.\n- 적벽대전에서 손권·유비 연합에 패하지만(소설의 화상·봉기산 등), 이후에도 Western 위나라의 기반을 놓지 않았습니다.\n- 아들 조비가 위나라를 세운 뒤 조조는 **조위 세조**로 추존되었습니다.\n- 성격: 간악 Calculate하면서도 용단과 문재(건안 문학적)를 지닌 입체적 인물.\n\n## 3. 제갈량(제갈량, 181~234)\n\n| 항목 | 내용 |\n|---|---|\n| 자(자) | 공명(공명) |\n| 호(호) | Wolong(와래) |\n| 직위 | 촉한 승상 |\n\n- 경주에서 태어나 형주 경양으로 이주, **삼고초려**로 유비에게 등용되었습니다.\n- 적벽대전에서 손권과 동맹을 맺는 데 핵심 역할을 했습니다.\n- 《전출사표》의 명문: \"구원 속에 임명되어, 난량 가운데서 승상 노릇을 받았나이다.\"\n- **육출기원산**으로 위나라를 공격했으나 끝내 이루지 못하고 오장원에서 사망했습니다.\n- 성격: 충성과 지혜의 화신. 『삼국연의』에서 지혜의 상징이자 \"청래지재\"의 대표.\n\n---\n\n**참고:** 위 인물들은 소설 『삼국연의』의 묘사와 실제 역사(『삼지』)가 섞여 있습니다. 예를 들어 **도원결의**, **삼고초려**, **빈공계(빈공계)**, **화상·봉기산** 등은 주로 소설에서 알려진 내용입니다.\n\n혹시 **관우, 장비, 손권, 여포, 조정(주유)** 등 다른 인물을 알고 싶으시면 말씀해 주세요!",
+    "thinking": "The user asks in Korean: \"Introduce three main characters from Romance of the Three Kingdoms in Korean.\" I should provide a helpful, informative response in Korean about three major figures from 삼국지 (Romance of the Three Kingdoms) by 나관중 (Luo Guanzhong). Let me pick the most iconic three: 유비 (Liu Bei), 조조 (Cao Cao), 제갈량 (Zhuge Liang) — or 관우,ASON. Let me do 유비, 조조, 제갈량, and maybe mention 관우, 손권 briefly.\n\nLet me write good Korean with details:\n\n1. 유비 (Lua, 161-223) — 자는 현덕 (xuándé), 고향 촉군 팔 ( Zhuo commandery, Lingshan). 한실의 후예라 주장 (중산경왕 유복자). 도검을 만들고 난립. 관우·장비와 도원결의 (실제로는 소설), 삼고초려로 제갈량 영입. 적벽대전 이후 형주 확보, 익주 획득, 한중왕. 221년 성도에서 황제로 즉위 (소한/촉한), 223년 백제성에서 병사 (아들 유선에게 아들을임). 성격: 인의와 인심, 관중에서 낙렬.\n\n2. 조조 (Cao Cao, 155-220) — 자는 맹덕, 고향 교주 안향 교현. 명필... 무예와 문학, 시 (시경). \"세치의 간웅\" (치세지간웅). 허도에서 천자를 모시고 (천자이종), 관족·원소 평정, 난관원토, 적벽대전 패배 (화상봉산? 실제로는 화상결승은 소설), 208년 손권·유비 연합. 위왕작 위공. 아들 조비(조예? 실제 건조)가 220년 사후, 조대가 위나라 건국. 시인으로서 건안시.\n\n3. 제갈량 (Zhuge Liang, 181-234) — 자는 공명, 호는 Wolong (와래/몽룡). 경주 양도 양현 출신. 형주 경으로 이주. 유비의 삼고고려. 적벽대전에서 손권과 연합 (차견? 소설에서 봉의기도). 유선에게 승상. 육출기원산 (실제로는 출기산 5번). 234년 오장원 원정에서 사망. 문집 제갈정론. 충신의 화신.\n\nMaybe add 관우 as a bonus. The user asked for three, so I'll do three but can offer to introduce more.\n\nFormat: use headers with brief info, maybe a table? A short structured list would be nice. Keep it reasonably concise but informative.\n\nI'll write in Korean.",
+    "scripts": {},
+    "hybrids": [],
+    "lower_en": [],
+    "tokens": 1429,
+    "tok_per_s": 46.2,
+    "finish": "stop"
+   },
+   {
+    "id": "mood",
+    "answer": "많이 지치셨네요. 주말이라니 꼭 좀 쉬셨으면 좋겠어요.\n\n지친 유형에 따라 뭐가 더 효과적이냐가 좀 달라서요.\n\n**몸이 지린 경우면** — 아무것도 안 하는 게 제일 좋습니다. 누워 있고, 자고, 따뜻한 물에 오래 목욕하고. 이럴 때 \"주말 알차게 써야지\" 하고 계획을 채우면 오히려 월요일이 더 힘들어져요.\n\n**머리나 눈이 지린 경우면** — 화면에서 한참 떨어지는 게 핵심이에요. 산책만 해도 생각보다 잘 먹혀서, 낮에 좀 걸으면 밤에 잠도 잘 오고요. 창 밖이나 공원 같은 데 오래 있는 것만으로도 머리가 좀 비워집니다.\n\n**사람 상대하기 지친 경우면** — 혼자 있는 시간 확보가 최우선. 안 만나도 되는 약속은 미루셔도 돼요.\n\n그리고 하나만 말씀드리면, 뭘 해야 할지 모르겠을 때는 \"재미있을 것 같은 거\"보다 \"하기 싫은 걸 안 해도 되는 것\"을 고르는 게 더 쉬울 때가 있어요. 지쳤을 땐 새로운 취미나 배움 같은 것도 결국 노력이 되니까요.\n\n혹시 평소에 뭘 하고 나면 회복이 되는 편이었어요? 예전에 좋았던 게 있었다면 그걸 떠올리는 게 제일 빠를 것 같아서요. 아니면 딱히 없다 싶으면 같이 몇 개 골라볼게요.",
+    "thinking": "The user is expressing exhaustion from work being too much lately, and asking what they could do over the weekend to rest. This is a casual, conversational message in Korean. I should respond warmly, empathetically, and practically.\n\nI should be careful not to just dump a generic list. Better to be conversational, maybe ask a bit about what kind of tiredness they have, but also offer some useful suggestions so the response isn't purely a question. Let me balance: acknowledge, offer a few directions based on types of tiredness (physical vs. mental vs. social), and ask what usually recharges them.\n\nKeep it in Korean, warm, natural tone. Not too long — conversational. Maybe medium length with a few concrete ideas, then a question.\n\nLet me think about actually useful advice for resting when exhausted:\n- Exhaustion often makes \"productive rest\" suggestions (hiking, classes, new hobbies) feel like more work\n- Real rest: lowering stimulation, sleep, not filling the schedule\n- Physical tiredness → sleep, warm bath, massage\n- Mental/screen fatigue → time away from phone, walking, nature, quiet\n- Socially drained → alone time\n- Emotionally drained → things you enjoy, journaling, talking to someone close\n\nAlso the \"do nothing\" option is legitimate and underrated.\n\nI'll keep it fairly concise and ask a follow-up.\n\nFormat: conversational prose with maybe a few short groupings. Avoid heavy markdown for a casual chat. Maybe light structure but mostly flowing. I'll keep it moderate length.",
+    "scripts": {},
+    "hybrids": [],
+    "lower_en": [],
+    "tokens": 647,
+    "tok_per_s": 46.4,
+    "finish": "stop"
+   },
+   {
+    "id": "cook",
+    "answer": "집에서 만들기 쉬운 저녁 메뉴 세 가지를 추천해드릴게요.\n\n## 1. 김치볶음밥 + 계란후라이\n\n가장 빠르고 실패 없는 메뉴예요.\n\n- **재료**: 밥 1공기, 김치 한 줌, 마요네즈 조금, 계란 1개\n- **만들기**: 참기름에 잘 짜서 썬 김치를 2~3분 볶고 → 밥 넣어 잘 섞기 → 간장 한 스푼, 설탕 반 스푼 → 계란 후라이를 올리거나 계란을 넣고 섞어도 좋아요\n- **팁**: 김치를 더 잘게 썰고 신김치를 쓰면 훨씬 맛있고, 스팸·참치·베이컨을 넣으면 만족도가 확 올라갑니다\n\n## 2. 순두부계란국 (또는 된장찌개)\n\n따뜻한 국물이 당길 때 좋아요.\n\n- **재료**: 순두부 1봉, 계란 2개, 대파, 고춧가루 약간\n- **만들기**: 물 500ml에 다진 마늘·고춧가루 약간 넣고 끓이다 → 순두부 깨서 넣기 → 소금·간으로 간 → 불 끈 후 계란 풀기 → 대파\n- **변주**: 된장 1스푼과 감자·애호박·양파를 추가하면 된장찌개, 새우나 바지락을 넣으면 해물국이 됩니다\n\n## 3. 간장계란밥\n\n재료가 3개뿐이라 특히 바쁜 저녁에 유용해요.\n\n- **재료**: 따뜻한 밥, 계란 2개, 간장 1스푼, 버터 조금, 김가루·참기름\n- **만들기**: 뜨거운 밥에 버터 → 간장 → 반숙 계란 노른자를 올리고 휘저어 섞기 → 참기름·김가루\n- **팁**: 계란을 잘 섞을수록 밥이 부드럽고 감칠맛이 살아나요\n\n---\n\n혹시 특정 재료가 있거나, 국물 있는 걸 피한다거나, 채식을 원하시면 그에 맞춰 다시 추천해드릴게요!",
+    "thinking": "The user is asking in Korean for three simple dinner menu ideas that can be made at home. I should give a helpful, concise response with three dishes. Let me pick practical, popular Korean home-cooking options with brief explanations.\n\nLet me choose three varied dishes:\n1. 김치볶음밥 (kimchi fried rice) - or 계란간장볶음밥\n2. 된장찌개 / 순두부찌개\n3. 닭갈비 or 간장계란밥\n\nMaybe give variety: a rice dish, a soup/stew, and a noodle dish or protein dish. Let me make them practical with quick ingredient lists and simple steps. Keep it reasonably concise but useful — maybe 3 dishes with short descriptions and key ingredients/steps.\n\nI'll format with headers or bold names, brief ingredient list and steps. Not too long.",
+    "scripts": {},
+    "hybrids": [],
+    "lower_en": [],
+    "tokens": 657,
+    "tok_per_s": 51.2,
+    "finish": "stop"
+   },
+   {
+    "id": "gpu",
+    "answer": "# 🖥️ CPU와 GPU, 뭐가 다를까요?\n\n## 먼저 한 줄 요약\n**CPU는 \"천재 한 명\", GPU는 \"성실한 학생 1,000명\"** 이에요!\n\n---\n\n## 🍳 주방으로 비유해볼까요?\n\n### CPU = 만능 쉐프 한 명\n엄청 똑똑하고, 어떤 요리든 잘해요.\n손님이 \"스테이크 → 수프 → 케이크\" 하면 **순서대로 완벽하게** 만들어내요.\n복잡한 요리 비법(어려운 계산)도 금방 이해한답니다.\n\n### GPU = 초등학교 학생 1,000명\n한 명 한 명은 쉐프만큼 똑똑하진 않아요.\n하지만 **전원 동시에** 일할 수 있어요!\n\"색칠만 해!\"라는 간단한 명령은 1,000명이 순식간에 해내죠.\n\n---\n\n## 🎨 그래서 언제 뭘 쓸까요?\n\n**게임 화면 예시를 볼게요.**\n게임 화면은 사실 **100만 조각(픽셀)** 으로 되어 있어요. 각각에 색을 입혀야 하죠!\n\n| | 하는 방식 | 시간 |\n|---|---|---|\n| 👨‍🍳 CPU 쉐프 | 한 조각씩 100만 번 색칠 | 오래 걸려요 😢 |\n| 👦👧 GPU 학생 1,000명 | 한 명이 1,000조각씩 동시 작업 | **1,000배 빠름** ⚡ |\n\n그림은 **\"같은 일을 MANY에다 반복\"** 하는 거라, 학생들(GPU)이 훨씬 잘해요!\n\n반면, **\"손님 주문 하나하나를 차례로 정교하게\"** 처리하는 건 천재 쉐프(CPU)가 잘해요.\n> 💡 자동차가 방향을 바꾸거나, 마우스를 클릭하거나, 창을 여는 일 같은 거요!\n\n---\n\n## 🛣️ 도로로 보면 더 쉬워요\n\n```\nCPU  : 차선 4개, 차가 엄청 빠르고 부스터 탑재 🏎️\nGPU  : 차선 1,000개, 차는 좀 느리지만 대량 이동 🚌🚌🚌\n```\n\n같은 공간에 CPU는 \"두뇌(제어 장치)\"를 많이 넣어 똑똑하게 만들어요.\nGPU는 그 자리를 **계산하는 회로로 꽉 채워서** 숫자 계산에 특화했죠.\n\n---\n\n## 🤖 요즘은 왜 GPU가 더 인기일까요?\n\n최근 유행하는 **AI도 사실 \"엄청 큰 더하기·곱하기 계산\"의 반복**이에요.\n그래서 천재 한 명보다 **학생 1,000명이 필요한** 거죠!\n그래서 AI 회사들은 GPU를 산처럼 사들인다고 해요. 😲\n\n---\n\n## 정리하면!\n\n- 🧠 **CPU** → 똑똑하지만 한 번에 한 가지. 컴퓨터의 **두뇌**\n- 🎨 **GPU** →simple한 일을 1,000배 동시에. 그림·숫자 특화 **근육 팀**\n- ✨ 우리 폰과 컴퓨터엔 **둘 다 들어있고, 서로 도와가며** 일한답니다!\n\n> 우리 반으로 치면?\n> **수학 올림피아드 금메달리스트가 CPU**,\n> **학예제 그림 준비할 때 다 같이 붓 잡는 반 학생들**이 GPU라고 생각하면 딱이에요! 🎉",
+    "thinking": "The user is asking for an explanation of the difference between GPU and CPU, understandable to an elementary school student, in Korean. Let me craft a friendly, vivid explanation with analogies.\n\nKey points:\n- CPU: general-purpose, few very fast & smart cores, great for sequential complex tasks\n- GPU: many simple cores, great for parallel tasks (like graphics rendering), high throughput but less flexible\n\nGood analogies:\n1. CPU =super smart tutor/one expert, GPU = many elementary kids working together\n2. Or: CPU = a Ferrari sports car, GPU = many buses? Actually a better one: CPU = 1명의 박식한 박사, GPU = 1000명의 초등학생\n3. Math problem: CPU solves 1000 problems one at a time quickly; GPU has 1000 kids each solving 1 problem\n\nLet me use a concrete example: 그림 그리기 (픽셀 하나씩 칠하기) - 게임 화면. Or 계산: 1+2+3...\n\nClassic example: 계산하기\n- 1부터 100까지 더하기 같은 순차적 문제\n- 1000개의 서로 다른 간단한 문제\n\nLet me structure:\n1. 한 문장 요약\n2. 쉬운 비유 (요리사 vs 학생들, 또는 선생님 1명 vs 학생 1000명)\n3. 실제 예 (숙제, 게임 그림)\n4. 표로 정리\n5. 왜 요즘 둘 다 필요한지 (AI)\n6. 마무리\n\nUse emojis sparingly, make it fun. Keep it reasonably concise but complete. Let me write in Korean, friendly tone.\n\nLet me make the analogy crisp:\n\n**CPU**: 머리가 참 똑똑한 스포츠카 한 대... hmm, mixing metaphors. Better keep one main metaphor.\n\nMain metaphor: **과일 가게/주방**\n- CPU = 만능 쉐프 한 명 (어떤 요리든 잘하고, 순서대로 하나씩 정교하게)\n- GPU = 초등학교 학생 1000명 (한 명은 별로지만, 같이 동시에하면 엄청 빠름)\n\nActually let me refine: GPU의 학생들은 간단한 일만 잘함 (과일 깎기, 색칠하기). 그래서 1000명이 동시에 하면 그림 칠하기엔 아주 빠름. 하지만 어려운 미적분 문제 못 푼다.\n\n그림판 예시: 게임 화면 100만 조각(픽셀) 색칠하기\n- CPU 쉐프: 한 조각씩 색칠했다가 100만 번 → 오래 걸림\n- GPU 학생 1000명: 각각 1000조각씩 → 1000배 빠름\n\n특징 정리:\n- CPU: 레인(차선)이 적고 넓음, 부스터 강함\n- GPU: 차선이 매우 많고 좁음\n\n이유: 트랜지스터 대부분을 연산회로에 씀 (CPU는 제어/캐시에 씀)\n\nAI 관련: 요즘 AI도 이 \"동시 계산\" 방식이라 GPU가 각광.\n\nAlso mention: 우리 컴퓨터엔 보통 둘 다 있음 - 폰에도. 그리고 통합.\n\nLength: medium. Use headers and a small table. Not too long.",
+    "scripts": {},
+    "hybrids": [],
+    "lower_en": [
+     "simple"
+    ],
+    "tokens": 1489,
+    "tok_per_s": 48.6,
+    "finish": "stop"
+   },
+   {
+    "id": "python",
+    "answer": "# 리스트 vs 튜플\n\n## 한눈에 보는 비교\n\n| 항목 | 리스트 `list` | 튜플 `tuple` |\n|---|---|---|\n| 표기 | `[1, 2, 3]` | `(1, 2, 3)` 또는 `1, 2, 3` |\n| 변경(mutation) | 가능 | **불가능** |\n| 길이 변경 | 가능 (`append`, `pop`...) | 불가능 |\n| 해시 가능 | ❌ (`TypeError`) | ✅ 가능할 때 있음 (원소가 해시 가능하면) |\n| dict key / set 원소 | ❌ | ✅ |\n| 성능 | 상대적으로 느림 | 생성·읽기가 더 빠름 |\n| 메서드 | 40여 개 | 2개 (`count`, `index`) |\n| 의도 | \"모으고 조작하는 데이터\" | \"함께 하나의 값을 이루는 불변 데이터\" |\n\n---\n\n## 1. 기본 문법\n\n```python\na = [1, 2, 3]          # 리스트\nb = (1, 2, 3)          # 튜플\nc = 1, 2, 3            # 괄호 없어도 튜플 (패킹, packing)\nd = (1)                # ❌ 튜플 아님! 그냥 int\ne = (1,)               # ✅ 원소가 1개뿐일 때는 콤마가 필수\nf = []                 # 빈 리스트\ng = ()                 # 빈 튜플\n\nprint(type(d), type(e))   # <class 'int'> <class 'tuple'>\n```\n\n---\n\n## 2. 핵심 차이: 변경 가능 vs 불변\n\n```python\n# 리스트: 자유자재로 수정\nnums = [1, 2, 3]\nnums[0] = 99\nnums.append(4)\nnums.remove(2)\nprint(nums)        # [99, 3, 4]\n\n# 튜플: 수정 불가\npoint = (10, 20)\npoint[0] = 99      # TypeError: 'tuple' object does not support item assignment\n```\n\n```python\npoint = (10, 20)\npoint.append(30)   # AttributeError: 'tuple' object has no attribute 'append'\n```\n\n> **불변(immutable)** 이라는 건 \"요소를 절대 못 바꾼다\"가 아니라\n> **리스트를 통째로 새로 만들어야 한다**는 뜻입니다.\n\n```python\nt = (1, 2, 3)\nt2 = t + (4,)       # 새 튜플 생성 (기존 t는 그대로)\nprint(t, t2)        # (1, 2, 3) (1, 2, 3, 4)\n```\n\n### ⚠️ 중요한 예외: 튜플 \"안\"의 리스트는 수정 가능\n\n```python\ndata = ([1, 2], [3, 4])   # 튜플인데 원소가 리스트\ndata[0].append(99)        # ✅ 에러 안 남!\nprint(data)               # ([1, 2, 99], [3, 4])\n\ndata[0] = \"hello\"         # ❌ 튜플 자체의 슬롯은 바꿀 수 없음\n```\n\n즉 튜플의 불변성은 **\"현재 슬롯에 다른 객체를 넣을 수 없다\"** 는 보장일 뿐,\n**중첩된 객체의 내부까지 보호하지는 않습니다.**\n\n---\n\n## 3. 해시 가능성 → dict 키, set 원소\n\n불변이라 해시값이 고정되므로 키로 쓸 수 있습니다. 리스트는 안 됩니다.\n\n```python\nd = {}\nd[(1, 2)] = \"서울 강남구\"     # ✅ 튜플은 키로 사용 가능\nprint(d[(1, 2)])               # 서울 강남구\n\nd[[1, 2]] = \"실패\"             # ❌ TypeError: unhashable type: 'list'\n```\n\n집합 연산에도 활용됩니다.\n\n```python\nvisited = {(1, 0), (0, 0)}     # 격자 탐색에서 위치를 집합으로 관리\nprint((1, 0) in visited)       # True\n\nvisited_list = {[1, 0]}        # ❌ 불가\n```\n\n---\n\n## 4. 언패킹과 값 교환 (튜플의 대표 용도)\n\n```python\nx, y = 10, 20\nprint(x, y)        # 10 20\n\n# 튜플 스왑은 실제로 언패킹을 사용\nx, y = y, x\nprint(x, y)        # 20 10\n\n# 함수의 여러 반환값\ndef min_max(values):\n    return min(values), max(values)   # 사실은 튜플 반환\n\nlo, hi = min_max([3, 1, 4, 1, 5])\nprint(lo, hi)      # 1 5\n\n# 별개 변수로 남는 값들\nfirst, *others = [1, 2, 3, 4]\nprint(first, others)   # 1 [2, 3, 4]\n```\n\n리스트도 언패킹은 되지만, 튜플",
+    "thinking": "The user asks in Korean about the difference between Python lists and tuples, with example code. I should give a thorough explanation with code examples: mutability, syntax, performance, methods, hashing/immutability as dict keys, packing/unpacking, tuple methods (count, index), list methods, nested modification, shallow copy caveat (tuple containing a mutable list), performance comparison, when to use which, type hints, memory, etc.\n\nLet me write in Korean, well-organized with code blocks. Use markdown headers, code examples. Keep it practical.\n\nLet me include:\n\n1. 핵심 요약 표\n2. 문법 차이\n3. 수정 가능 vs 불가능 (예제, 에러 메시지)\n4. 튜플 안의 리스트는 수정 가능 (중요한 뉘앙스)\n5. 해시 가능성 / dict key, set 원소\n6. 성능 차이 (측정 코드)\n7. 메모리\n8. 언패킹, 스왑\n9. 가변 기본값 실수\n10. 싱글턴 / 1요소 튜플 콤마\n11. 언제 쓰면 좋은지\n12. NamedTuple, dataclass(frozen=True) 대안\n13. 타입 힌트, 주의사항\n\nAlso note: 튜플도 연산자 +, * 동일. 리스트 컴프리헨션 vs 제너레이터 표현식.\n\nLet me write measured numbers roughly but note they're approximate.\n\nAlso mention `sys.getsizeof`.\n\nLet's write it.",
+    "scripts": {},
+    "hybrids": [],
+    "lower_en": [],
+    "tokens": 1500,
+    "tok_per_s": 55.3,
+    "finish": "length"
+   }
+  ]
+ }
+}
