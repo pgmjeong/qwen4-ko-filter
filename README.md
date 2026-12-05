@@ -125,16 +125,30 @@ Strata를 내부 포트로 띄우고 프록시가 원래 포트를 받게 합니
 python3 ko_filter_proxy.py --tokenizer /path/to/pack/tokenizer --messages-mode inject --listen-port 8080 --upstream-port 8081
 ```
 
-### Basalt (미검증)
+### Basalt
 
-Basalt의 `.basalt` 팩은 어휘를 직접 읽을 수 없어서, GGUF에서 금지 목록을 미리 파일로 만들어 씁니다.
+Basalt의 `.basalt` 팩은 어휘를 직접 읽을 수 없어서, GGUF에서 금지 목록을 미리 파일로 만들어 씁니다. Basalt 0.6.2는 `logit_bias`를 `/v1/chat/completions`에서 객체 형식(`{"id": -100}`)으로만 받으므로 프록시 옵션이 Strata와 다릅니다.
 
 ```
 python ko_filter_proxy.py --model X.gguf --export-ids ids.json
-python ko_filter_proxy.py --ids-file ids.json --messages-mode inject --listen-port 8090 --upstream-port 8080
+python ko_filter_proxy.py --ids-file ids.json --messages-mode translate --bias-format object --listen-port 8090 --upstream-port 8080
 ```
 
-Qwen3.8-Flash-Next용 목록, 점검 스크립트, 실행기는 `basalt` 폴더에 있습니다([안내](basalt/README-basalt.md)). Basalt에서는 아직 실행해 보지 않았고, 검증 지시서는 [HANDOFF-basalt.md](HANDOFF-basalt.md)입니다.
+DGX Spark의 Basalt v0.6.2 + `Qwen3.8-FN-UD-Q4_K_XL.basalt`에서 확인한 결과입니다(질문 6개, 조건당 1회, 답변과 생각 구간 합계).
+
+| 조건 | 경로 | 한자 | 다른 문자 | 속도 |
+|---|---|---|---|---|
+| 필터 없음 | `/v1/messages` | 29자 | 0자 | 55.4 tok/s |
+| 프록시 `foreign` | `/v1/messages` | 0자 | 0자 | 56.0 tok/s |
+| 프록시 `foreign` | `/v1/chat/completions` | 0자 | 0자 | 52.1 tok/s |
+
+- 금지 목록은 팩에서 꺼낸 어휘로 다시 만든 목록과 96,037개 전부 같습니다.
+- 스트리밍, 도구 호출, 도구 결과 후속 턴이 프록시 경유로 동작했습니다.
+- Basalt를 `--parallel`(병렬 슬롯)로 띄우면 서버가 `logit_bias`를 거부합니다(소스에서 확인, 실행해 보지는 않음).
+- `/v1/messages` 요청은 프록시가 chat 형식으로 바꿔 보내며, `thinking` 설정 같은 필드는 넘기지 않습니다.
+- 윈도우에서의 동작과 `run-basalt-ko.bat` 실행은 확인하지 않았습니다.
+
+Qwen3.8-Flash-Next용 목록, 점검 스크립트, 실행기는 `basalt` 폴더에 있습니다([안내](basalt/README-basalt.md), [검증 결과](basalt/RESULTS-basalt.md)). 검증 지시서는 [HANDOFF-basalt.md](HANDOFF-basalt.md)입니다.
 
 ### 윈도우 배치 파일에 넣는 예
 
