@@ -1,0 +1,10 @@
+{
+ "file_bytes": 115307561176,
+ "sha256_original": "1e33bd4837ec26f5771509e3f8e2ab911af4562264e6fb8e0993d6711da00c01",
+ "sha256_merged": "5f2d0591853dbaf450f14a01fbdd381a8dd82a473bce3109bc5498c3badf2d27",
+ "bytes_differing_in_section_table_hash": 31,
+ "bytes_differing_in_output_weight": 554215476,
+ "bytes_differing_elsewhere": 0,
+ "rows_changed": 223465,
+ "merged_gguf_section_hash_matches_table": true
+}

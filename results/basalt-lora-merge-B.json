@@ -1,0 +1,18 @@
+{
+ "tensor": "output.weight",
+ "type": "Q8_0",
+ "rows": 248320,
+ "cols": 2560,
+ "lora_rank": 1,
+ "lora_alpha": 1.0,
+ "scale": 1.0,
+ "rows_lora_nonzero": 55328,
+ "rows_bytes_changed": 55328,
+ "rms_weight": 0.013250175925002296,
+ "rms_delta": 0.003917345270589581,
+ "rms_requant_error": 7.61527202983782e-05,
+ "max_requant_error": 0.0007868697866797447,
+ "gguf_section_sha256_before": "f0161e6de08ef4e409dc2d8d466243f235855e3c4703ab2b4a3596e60b502a2b",
+ "gguf_section_sha256_after": "7295a29ab3ad395e5045741882d36ca8d22c8dd020ee73279bf856e7875ce1cc",
+ "requant_error_over_delta": 0.019439879571023062
+}

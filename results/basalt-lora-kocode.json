@@ -1,0 +1,203 @@
+{
+ "loraA": {
+  "questions": [
+   {
+    "id": "ko_listcomp",
+    "question": "파이썬 리스트 컴프리헨션을 예제 코드와 함께 설명해줘.",
+    "answer": "파이썬 **리스트 컴프리헨션(list comprehension)** 은 리스트를 더 짧고 읽기 쉽게 만드는 표현식입니다.\n\n기본 문법은 다음과 같습니다.\n\n```python\n[표현식 for 변수 in 반복가능한객체]\n```\n\n---\n\n## 1. 기본 예제\n\n### 일반 for문\n\n```python\nnumbers = [1, 2, 3, 4, 5]\n\nresult = []\nfor n in numbers:\n    result.append(n * 2)\n\nprint(result)\n```\n\n```text\n[2, 4, 6, 8, 10]\n```\n\n### 리스트 컴프리헨션\n\n```python\nnumbers = [1, 2, 3, 4, 5]\n\nresult = [n * 2 for n in numbers]\n\nprint(result)\n```\n\n```text\n[2, 4, 6, 8, 10]\n```\n\n각 숫자를 2배로 한 새로운 리스트를 간단하게 만들 수 있습니다.\n\n---\n\n## 2. 조건문 `if` 사용\n\n조건에 맞는 요소만 포함할 때 사용합니다.\n\n```python\nnumbers = [1, 2, 3, 4, 5, 6]\n\neven_numbers = [n for n in numbers if n % 2 == 0]\n\nprint(even_numbers)\n```\n\n```text\n[2, 4, 6]\n```\n\n`n % 2 == 0` 즉, 짝수만 새로운 리스트에 넣습니다.\n\n---\n\n## 3. `if...else` 사용\n\n`if...else`는 `for` 앞에 위치합니다.\n\n```python\nnumbers = [1, 2, 3, 4]\n\nresult = [n * 10 if n > 2 else n for n in numbers]\n\nprint(result)\n```\n\n```text\n[1, 2, 30, 40]\n```\n\n조건을 만족하면 `n * 10`, 아니면 `n`을 리스트에 넣습니다.\n\n---\n\n## 4. 문자열 리스트 변환\n\n```python\nnames = [\"alice\", \"bob\", \"chris\"]\n\nupper_names = [name.upper() for name in names]\n\nprint(upper_names)\n```\n\n```text\n['ALICE', 'BOB', 'CHRIS']\n```\n\n각 이름을 대문자로 바꿉니다.\n\n---\n\n## 5. 중첩 리스트 컴프리헨션\n\n2차원 리스트를 만들 때 사용할 수 있습니다.\n\n```python\nmatrix = [[i * j for j in range(1, 4)] for i in range(1, 4)]\n\nprint(matrix)\n```\n\n```text\n[[1, 2, 3],\n [2, 4, 6],\n [3, 6, 9]]\n```\n\n풀어서 쓰면 다음과 같습니다.\n\n```python\nmatrix = []\n\nfor i in range(1, 4):\n    row = []\n    for j in range(1, 4):\n        row.append(i * j)\n    matrix.append(row)\n```\n\n---\n\n## 6. 리스트 컴프리헨션이 좋은 경우\n\n짧고 직관적인 변환에는 좋습니다.\n\n```python\nsquares = [x ** 2 for x in range(5)]\nprint(squares)\n```\n\n```text\n[0, 1, 4, 9, 16]\n```\n\n---\n\n## 7. 너무 복잡한 경우\n\n조건과 변환이 너무 많아지면 가독성이 떨어집니다.\n\n```python\nresult = [\n    x * 2\n    for x in numbers\n    if x > 10\n    if x < 100\n]\n```\n\n이 정도는 괜찮을 수 있지만, 더 복잡해지면 일반 `for`문으로 쓰는 것이 좋습니다.\n\n```python\nresult = []\nfor x in numbers:\n    if x > 10 and x < 100:\n        result.append(x * 2)\n```\n\n---\n\n## 핵심 요약\n\n```python\n[표현식 for 변수 in 순회대상 if 조건]\n```\n\n- 짧은 리스트 변환에 유용\n- 조건 필터링 가능\n- 가독성이 떨어질 것 같으면 일반 반복문 사용\n\n예를 들어,\n\n```python\nresult = [n * 2 for n in range(5) if n % 2 == 0]\nprint(result)\n```\n\n```text\n[0, 4]\n```",
+    "thinking": "We need answer in Korean. User: \"파이썬 리스트 컴프리헨션을 예제 코드와 함께 설명해줘.\" Need explain list comprehensions with example code. Done. Now craft final. Should be clear, maybe syntax, examples: basic, if, nested? Mention when not to use. Korean. Include code blocks. Ensure not too terse.\n",
+    "han_answer": 0,
+    "han_thinking": 0,
+    "other_scripts": {},
+    "tokens": 1066,
+    "tok_per_s": 62.8,
+    "examples_answer": [],
+    "examples_thinking": [],
+    "stop": "end_turn",
+    "headers": {},
+    "expected": [
+     "for",
+     "in",
+     "```"
+    ],
+    "ok": true
+   },
+   {
+    "id": "ko_git",
+    "question": "git에서 rebase와 merge의 차이를 명령어 예시와 함께 한국어로 설명해줘.",
+    "answer": "Git에서 **merge**와 **rebase**의 가장 큰 차이는 **\"브랜치 히스토리를 어떻게 정리하는가\"** 입니다.\n\n---\n\n## 1. 기본 차이 요약\n\n| 구분 | merge | rebase |\n|---|---|---|\n| 의미 | 다른 브랜치의 변경사항을 현재 브랜치에 병합 | 현재 브랜치의 커밋을 다른 브랜치 최신 위에 다시 쌓기 |\n| 히스토리 | 실제 작업 순서대로 브랜치 구조가 남음 | 히스토리를 선형적으로 깔끔하게 정리 |\n| 병합 커밋 | 생성될 수 있음 | 일반적으로 생성되지 않음 |\n| 커밋 해시 | 기존 커밋 해시 유지 | 커밋이 다시 생성되어 해시가 바뀜 |\n| 장단점 | 히스토리가 정확하지만 지저분할 수 있음 | 히스토리가 깔끔하지만 재작성이 위험할 수 있음 |\n\n---\n\n# 2. Merge 예시\n\n## 상황\n\n`main` 브랜치가 있고, `feature` 브랜치에서 작업 중이라고 가정합니다.\n\n```bash\ngit switch main\n```\n\n```text\nA---B---C  main\n```\n\n여기서 `feature` 브랜치를 만듭니다.\n\n```bash\ngit switch -c feature\n```\n\n`feature`에서 커밋을 두 개 만듭니다.\n\n```bash\ngit commit -m \"feature: A 작업\"\ngit commit -m \"feature: B 작업\"\n```\n\n```text\nA---B---C              main\n         \\\n          D---E        feature\n```\n\n이제 `main`에 변경사항이 생겼다고 가정합니다.\n\n```bash\ngit switch main\n```\n\n```bash\ngit commit -m \"main: C 작업\"\n```\n\n```text\nA---B---C---F  main\n             \\\n              D---E   feature\n```\n\n---\n\n## `feature` 브랜치에 `main` 변경사항을 병합\n\n`feature` 브랜치로 이동합니다.\n\n```bash\ngit switch feature\n```\n\n그 다음 `main`을 병합합니다.\n\n```bash\ngit merge main\n```\n\n결과는 다음과 같습니다.\n\n```text\nA---B---C---F        main\n             \\\n              D---E---M  feature\n```\n\n여기서 `M`은 **merge commit** 입니다.\n\n---\n\n## merge의 특징\n\n- `feature`가 `main` 위에서 다시 작업한 것처럼 보임\n- 실제 히스토리를 그대로 보존\n- 병합 커밋이 생김\n- 브랜치 구조가 명확함\n- 협업할 때 상대적으로 안전\n\n---\n\n# 3. Rebase 예시\n\n같은 상황에서 이번에는 `merge` 대신 `rebase`를 사용합니다.\n\n## 초기 상태\n\n```text\nA---B---C---F  main\n             \\\n              D---E   feature\n```\n\n`feature` 브랜치로 이동합니다.\n\n```bash\ngit switch feature\n```\n\n`main`을 기준으로 리베이스합니다.\n\n```bash\ngit rebase main\n```\n\nGit은 내부적으로 다음처럼 동작합니다.\n\n1. `feature` 브랜치에 있는 `D`, `E` 커밋을 잠시 분리\n2. `main`의 최신 커밋 `F` 위로 `feature` 브랜치를 이동\n3. `D`, `E` 커밋을 `F` 위에 다시 적용\n\n결과는 다음과 같습니다.\n\n```text\nA---B---C---F             main\n             \\\n              D'---E'     feature\n```\n\n여기서 `D'`, `E'`는 원래 `D`, `E`와 내용은 같지만 커밋 해시가 바뀐 커밋입니다.\n\n---\n\n## rebase의 특징\n\n- 히스토리가 거의 일직선으로 정리됨\n- 병합 커밋이 필요하지 않을 수 있음\n- 커밋이 새로 생성됨\n- 커밋 해시가 변경됨\n- 이미 원격에 push된 커밋을 리베이스하면 주의 필요\n\n---\n\n# 4. 히스토리 비교\n\n## merge 후\n\n```text\nA---B---C---F              main\n             \\\n              D---E---M    feature\n```\n\n장점:\n\n- 실제 작업 흐름을 그대로 보존\n- 브랜치가 언제 합쳐졌는지 명확\n- 협업 중에도 비교적 안전\n\n단점:\n\n- 브랜치가 많으면 히스토리가 복잡해짐\n- 병합 커밋이 많이 생길 수 있음\n\n---\n\n## rebase 후\n\n```text\nA---B---C---F---D'---E'    feature\n```\n\n장점:\n\n- 히스토리가 깔끔함\n- 코드 리뷰나 로그 확인이 쉬움\n- 병합 커밋이 적음\n\n단점:\n\n- 커밋 이력이 다시 작성됨\n- 이미 공유된 브랜치를 잘못 리베이스하면 다른 사람이 충돌을 겪을 수 있음\n- 원본 작업 순서를 그대로 보존하지 않음\n\n---\n\n# 5. 일반적인 사용 흐름\n\n## 로컬 작업 브랜치를 최신화하는 경우\n\n예를 들어 `feature` 브랜치에서 작업 중인데 `main`이 많이 진행되었을 때,\n\n```bash\ngit switch feature\n```\n\n```bash\ngit fetch origin\n```\n\n```bash\ngit rebase origin/main\n```\n\n이렇게 하면 `feature` 작업이 `main` 최신 버전 위에 다시 쌓입니다.\n\n---\n\n## 반대로 merge로 최신화하는 경우\n\n```bash\ngit switch feature\n```\n\n```bash\ngit fetch origin\n```\n\n```bash\ngit merge origin/main\n```\n\n이렇게 하면 실제 병합 기록이 남습니다.\n\n---\n\n# 6. 충돌이 발생했을 때\n\n## merge 충돌 시\n\n```bash\ngit merge main\n```\n\n충돌이 나면:\n\n1. 충돌 파일을 수동으로 수정\n2. `git add`로 변경사항 스테이징\n3. 병합 완료\n\n```bash\ngit add .\n```\n\n```bash\ngit commit\n```\n\n또는 병합 자체를 취소하려면:\n\n```bash\ngit merge --abort\n```\n\n---\n\n## rebase 충돌 시\n\n```bash\ngit rebase main\n```\n\n충돌이 나면:\n\n1. 충돌 파일을 수동으로 수정\n2. `git add`\n3. 리베이스 계속\n\n```bash\ngit add .\n```\n\n```bash\ngit rebase --continue\n```\n\n리베이스를 취소하려면:\n\n```bash\ngit rebase --abort\n```\n\n---\n\n# 7. 이미 push한 브랜치를 rebase할 때\n\n주의가 필요합니다.\n\n예를 들어 `feature` 브랜치를 원격에 이미 push했는데 로컬에서 rebase를 하면 원격과 이력이 달라집니다.\n\n```bash\ngit switch feature\n```\n\n```bash\ngit rebase main\n```\n\n```bash\ngit push origin feature\n```\n\n이때 오류가 날 수 있습니다.\n\n안전하게 push하려면:\n\n```bash\ngit push --force-with-lease\n```\n\n또는:\n\n```bash\ngit push origin feature --force-with-lease\n```\n\n단, `--force-with-lease`는 다른 사람이 원격 브랜치를 변경했을 수 있는 경우를 보호하기 때문에 일반적인 `--force`보다 낫습니다.\n\n---\n\n## 주의: 공유 브랜치에서는 재베이스 위험\n\n다음과 같은 브랜치는 리베이스를 조심해야 합니다.\n\n```bash\ngit checkout main\n```\n\n```bash\ngit rebase other-branch\n```\n\n특히 이미 여러 사람이 사용 중인 `main`, `develop`, 협업 브랜치를 리베이스하면 히스토리가 꼬일 수 있습니다.\n\n일반적으로 다음을 권장합니다.\n\n- **개인 작업 브랜치**: rebase 추천\n- **공유/메인 브랜치**: merge 추천\n- **PR/MR 전 정리**: 대상 브랜치 기준으로 rebase 가능, 단 본인 브랜치에서만\n- **이미 원격에 있는 공유 이력**: 무리한 force push 주의\n\n---\n\n# 8. 간단한 사용 예시\n\n## 기능 브랜치를 최신화한 후 PR 올리기 전 정리\n\n```bash\ngit switch feature/login\n```\n\n```bash\ngit fetch origin\n```\n\n```bash\ngit rebase origin/main\n```\n\n충돌 해결:\n\n```bash\ngit add .\ngit rebase --continue\n```\n\n원격에 강제로 올리기:\n\n```bash\ngit push --force-with-lease\n```\n\n---\n\n## 단순 병합으로 최신화\n\n```bash\ngit switch feature/login\n```\n\n```bash\ngit fetch origin\n```\n\n```bash\ngit merge origin/main\n```\n\n충돌 해결:\n\n```bash\ngit add .\ngit commit\n```\n\n원격에 올리기:\n\n```bash\ngit push\n```\n\n---\n\n# 9. 추천 전략\n\n개인적인 기능 브랜치라면 보통 이렇게 합니다.\n\n```bash\ngit switch feature/example\ngit fetch origin\ngit rebase origin/main\ngit push --force-with-lease\n```\n\n이유:\n\n- 히스토리가 깔끔해짐\n- PR/MR이 보기 쉬워짐\n- 불필요한 병합 커밋이 줄어듦\n\n하지만 팀에서 이미 합의된 방식이 있다면 그 방식을 따르는 것이 좋습니다.\n\n---\n\n## 한 줄 요약\n\n- **merge**: 실제 히스토리를 남기며 병합한다.\n- **rebase**: 내 브랜치를 최신 기준 위에 다시 쌓아 히스토리를 깔끔하게 한다.",
+    "thinking": "We need answer in Korean. User asks: \"git에서 rebase와 merge의 차이를 명령어 예시와 함께 한국어로 설명해줘.\" Need explain difference rebase vs merge with command examples. done. Now craft final answer. Include concepts, branch history, commands, pros/cons, when to use, warning rewrite history. Examples: merge develop into feature: git switch feature, git merge develop; rebase: git switch feature, git rebase develop. Explain resulting commit graph. Maybe interactive rebase. Conflict resolution commands. Also common workflow feature branch sync. Include caution rebase public branches. Need clear Korean. Could include ASCII graphs. Ensure commands examples. Maybe mention fast-forward merge. Let's draft thorough but concise.\n",
+    "han_answer": 0,
+    "han_thinking": 0,
+    "other_scripts": {},
+    "tokens": 2206,
+    "tok_per_s": 55.2,
+    "examples_answer": [],
+    "examples_thinking": [],
+    "stop": "end_turn",
+    "headers": {},
+    "expected": [
+     "git rebase",
+     "git merge"
+    ],
+    "ok": true
+   },
+   {
+    "id": "ko_http",
+    "question": "HTTP 상태 코드 404와 500의 차이를 설명하고, curl로 확인하는 명령을 알려줘.",
+    "answer": "HTTP 상태 코드 **404**와 **500**의 차이는 다음과 같습니다.\n\n## 1. HTTP 404 vs 500 차이\n\n| 상태 코드 | 의미 | 주된 원인 | 누가 문제를 해결할 가능성 |\n|---|---|---|---|\n| **404 Not Found** | 요청한 리소스를 서버에서 찾지 못함 | URL 오타, 삭제된 페이지, 잘못된 경로, API 엔드포인트 없음 | 클라이언트/개발자가 URL 경로 확인 |\n| **500 Internal Server Error** | 서버 내부에서 처리 중 오류 발생 | 서버 코드 오류, DB 문제, 설정 오류, 예외 처리 실패 | 서버 관리자/개발자가 서버 로그 확인 |\n\n쉽게 말하면:\n\n- **404**: “해당 페이지/리소스를 찾을 수 없습니다.”\n- **500**: “요청은 받았지만 서버에서 처리하지 못했습니다.”\n\n예를 들어:\n\n```text\nGET /user/123\n```\n\n- `/user/123` 경로 자체가 없거나 잘못된 경로라면 **404** 가능\n- 경로는 맞지만 서버 코드에서 DB 조회 중 예외가 발생했다면 **500** 가능\n\n---\n\n## 2. curl로 HTTP 상태 코드 확인하는 명령\n\n### 1) 상태 코드만 확인\n\n```bash\ncurl -s -o /dev/null -w \"%{http_code}\\n\" https://example.com\n```\n\n출력 예:\n\n```text\n200\n```\n\n- `-s`: 조용히 출력\n- `-o /dev/null`: 응답 본문은 버림\n- `-w \"%{http_code}\\n\"`: HTTP 상태 코드만 출력\n\n---\n\n### 2) 헤더 포함해서 확인\n\n```bash\ncurl -I https://example.com\n```\n\n또는 더 자세하게:\n\n```bash\ncurl -I -v https://example.com\n```\n\n`-I`는 **HEAD 요청**을 사용합니다.  \n단, 일부 서버는 `HEAD`와 `GET` 동작이 다를 수 있습니다.\n\n---\n\n### 3) GET 요청으로 상태 코드만 확인\n\n```bash\ncurl -s -o /dev/null -w \"%{http_code}\\n\" https://example.com/some/path\n```\n\n---\n\n### 4) 특정 경로가 404인지 확인\n\n```bash\ncurl -s -o /dev/null -w \"%{http_code}\\n\" https://example.com/not-exist\n```\n\n404가 나오면:\n\n```text\n404\n```\n\n---\n\n### 5) 특정 경로가 500인지 확인\n\n```bash\ncurl -s -o /dev/null -w \"%{http_code}\\n\" https://example.com/error-endpoint\n```\n\n500이 나오면:\n\n```text\n500\n```\n\n---\n\n## 3. 실전 예시\n\n### 200인지 확인\n\n```bash\ncurl -s -o /dev/null -w \"%{http_code}\\n\" https://www.google.com\n```\n\n예상:\n\n```text\n200\n```\n\n---\n\n### 존재하지 않는 경로로 404 확인\n\n```bash\ncurl -s -o /dev/null -w \"%{http_code}\\n\" https://www.google.com/does-not-exist\n```\n\n예상:\n\n```text\n404\n```\n\n---\n\n### 응답 헤더까지 함께 보기\n\n```bash\ncurl -sI https://www.google.com/does-not-exist\n```\n\n출력 예시 중 일부:\n\n```text\nHTTP/2 404\ncontent-type: text/html; charset=UTF-8\n```\n\n---\n\n## 4. 요약\n\n```bash\ncurl -s -o /dev/null -w \"%{http_code}\\n\" URL\n```\n\n이 명령이 가장 간단하고 실용적인 HTTP 상태 코드 확인 방법입니다.\n\n- **404**: 요청 경로/리소스 문제\n- **500**: 서버 내부 처리 문제",
+    "thinking": "We need answer in Korean. User asks: Explain difference between HTTP status codes 404 and 500, and give curl commands to check. Done. Need produce final. Need include 404 client/request not found, 500 server error. curl commands: curl -I -sS URL, check status, maybe specific endpoint returns 404/500. Could show grep. Also note -I sends HEAD but some servers handle HEAD differently, for exact GET use curl -s -o /dev/null -w \"%{http_code}\\n\" URL. Could mention 404 path missing/resource, 500 server exception/misconfiguration. Provide examples.\n",
+    "han_answer": 0,
+    "han_thinking": 0,
+    "other_scripts": {},
+    "tokens": 1023,
+    "tok_per_s": 58.1,
+    "examples_answer": [],
+    "examples_thinking": [],
+    "stop": "end_turn",
+    "headers": {},
+    "expected": [
+     "curl",
+     "404",
+     "500"
+    ],
+    "ok": true
+   }
+  ],
+  "route": "messages"
+ },
+ "loraB": {
+  "questions": [
+   {
+    "id": "ko_listcomp",
+    "question": "파이썬 리스트 컴프리헨션을 예제 코드와 함께 설명해줘.",
+    "answer": "파이썬 **리스트 컴프리헨션(list comprehension)**은 리스트를 빠르고 간결하게 만들 때 사용하는 문법입니다.\n\n기본적인 형태는 다음과 같습니다.\n\n```python\n[표현식 for 항목 in 반복가능 객체]\n```\n\n---\n\n## 1. 기본 사용법\n\n### 기존 for문 사용\n\n```python\nsquares = []\nfor i in range(1, 6):\n    squares.append(i * i)\n\nprint(squares)\n```\n\n결과:\n\n```python\n[1, 4, 9, 16, 25]\n```\n\n### 리스트 컴프리헨션 사용\n\n```python\nsquares = [i * i for i in range(1, 6)]\n\nprint(squares)\n```\n\n결과:\n\n```python\n[1, 4, 9, 16, 25]\n```\n\n---\n\n## 2. 조건문 사용\n\n조건문을 붙이면 특정 조건을 만족하는 항목만 포함할 수 있습니다.\n\n### 짝수만 포함하기\n\n```python\nnumbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]\n\neven_numbers = [n for n in numbers if n % 2 == 0]\n\nprint(even_numbers)\n```\n\n결과:\n\n```python\n[2, 4, 6, 8, 10]\n```\n\n---\n\n## 3. if-else 조건 사용\n\n리스트 컴프리헨션에서 값을 선택적으로 바꾸고 싶으면 `if-else`를 앞쪽에 쓸 수 있습니다.\n\n```python\nnumbers = [1, 2, 3, 4, 5, 6]\n\nresult = [\"짝수\" if n % 2 == 0 else \"홀수\" for n in numbers]\n\nprint(result)\n```\n\n결과:\n\n```python\n['홀수', '짝수', '홀수', '짝수', '홀수', '짝수']\n```\n\n주의: 필터 조건인 `if`는 뒤쪽에 쓰지만, 값 선택용 `if-else`는 앞쪽에 씁니다.\n\n---\n\n## 4. 문자열 처리 예제\n\n```python\nnames = [\"alice\", \"bob\", \"charlie\"]\n\nupper_names = [name.upper() for name in names]\n\nprint(upper_names)\n```\n\n결과:\n\n```python\n['ALICE', 'BOB', 'CHARLIE']\n```\n\n---\n\n## 5. 문자열에서 특정 문자만 제거\n\n```python\ntext = \"hello world\"\n\nno_spaces = [char for char in text if char != \" \"]\n\nprint(no_spaces)\n```\n\n결과:\n\n```python\n['h', 'e', 'l', 'l', 'o', 'w', 'o', 'r', 'l', 'd']\n```\n\n문자열로 다시 만들기:\n\n```python\nresult = \"\".join([char for char in text if char != \" \"])\n\nprint(result)\n```\n\n결과:\n\n```python\nhelloworld\n```\n\n---\n\n## 6. 중첩 리스트 컴프리헨션\n\n2차원 리스트를 만들 때 사용할 수 있습니다.\n\n```python\nmatrix = [[j for j in range(3)] for i in range(3)]\n\nprint(matrix)\n```\n\n결과:\n\n```python\n[[0, 1, 2], [0, 1, 2], [0, 1, 2]]\n```\n\n---\n\n## 7. 두 리스트 요소 조합하기\n\n```python\ncolors = [\"red\", \"blue\"]\nsizes = [\"S\", \"M\", \"L\"]\n\ncombinations = [c + \" \" + s for c in colors for s in sizes]\n\nprint(combinations)\n```\n\n결과:\n\n```python\n['red S', 'red M', 'red L', 'blue S', 'blue M', 'blue L']\n```\n\n---\n\n## 8. dict.items()와 함께 사용\n\n```python\nscores = {\"math\": 90, \"english\": 85, \"science\": 70}\n\npass_subjects = [subject for subject, score in scores.items() if score >= 80]\n\nprint(pass_subjects)\n```\n\n결과:\n\n```python\n['math', 'english']\n```\n\n---\n\n## 9. 가독성이 떨어지는 경우\n\n리스트 컴프리헨션이 너무 길어지면 오히려 코드가 이해하기 어려워질 수 있습니다.\n\n```python\nresult = [x for x in range(100) if x % 2 == 0 and x % 3 == 0 and x > 10]\n```\n\n이 정도는 괜찮지만, 조건이나 처리가 너무 복잡하면 일반 `for`문이 더 나을 수 있습니다.\n\n---\n\n## 10. 요약\n\n```python\n# 기본\n[x for x in iterable]\n\n# 조건 필터링\n[x for x in iterable if 조건]\n\n# 값 선택\n[값A if 조건 else 값B for x in iterable]\n\n# 중첩\n[표현식 for x in iterable1 for y in iterable2]\n```\n\n리스트 컴프리헨션은 코드를 짧고 명확하게 만들 수 있지만, 너무 복잡하게 쓰기보다는 **간결하면서도 이해하기 쉬운 경우**에 사용하는 것이 좋습니다.",
+    "thinking": "We need answer in Korean. User asks: \"파이썬 리스트 컴프리헨션을 예제 코드와 함께 설명해줘.\" Need explain list comprehensions with examples. Need final only. Ensure maybe include syntax, examples, nested, conditional, generator, caveats. Korean.\n",
+    "han_answer": 0,
+    "han_thinking": 0,
+    "other_scripts": {},
+    "tokens": 1235,
+    "tok_per_s": 65.5,
+    "examples_answer": [],
+    "examples_thinking": [],
+    "stop": "end_turn",
+    "headers": {},
+    "expected": [
+     "for",
+     "in",
+     "```"
+    ],
+    "ok": true
+   },
+   {
+    "id": "ko_git",
+    "question": "git에서 rebase와 merge의 차이를 명령어 예시와 함께 한국어로 설명해줘.",
+    "answer": "Git에서 **merge**와 **rebase**는 두 브랜치의 변경 사항을 합치는 방식이 다릅니다.  \n핵심 차이는 **이력을 어떻게 기록하느냐**입니다.\n\n---\n\n## 1. merge: 이력을 그대로 유지하면서 병합\n\n`merge`는 두 브랜치를 만나게 하는 방식입니다.  \n병합 시점에 **merge commit**이 생성될 수 있습니다.\n\n### 예시 상황\n\n- `main`: 기본 브랜치\n- `feature`: 개발 브랜치\n- `feature` 브랜치에서 작업한 후 `main`에 합치려 함\n\n```bash\ngit checkout main\ngit merge feature\n```\n\n이때 이력이 단순하지 않다면 merge commit이 생깁니다.\n\n### merge 후 이력 예시\n\n```text\n      A---B---C feature\n     /         \\\nD---E---F---G---H main\n```\n\n`H`가 merge commit이 될 수 있습니다.\n\n---\n\n## 2. rebase: 이력을 다시 써서 매끄럽게 만듦\n\n`rebase`는 현재 브랜치를 기준 브랜치 위로 “재배치”하는 방식입니다.  \n즉, 내 커밋들을 기준 브랜치의 최신 커밋 뒤에 다시 올리는 것처럼 만듭니다.\n\n### 예시 상황\n\n`feature` 브랜치를 `main`의 최신 상태 위에 다시 올리고 싶을 때:\n\n```bash\ngit checkout feature\ngit rebase main\n```\n\n이 명령은 `main` 기준으로 `feature`의 커밋들을 새로 쌓는 방식으로 이력을 정리합니다.\n\n### rebase 후 이력 예시\n\n```text\nD---E---F---G---C'---B'---A' feature\n```\n\n원래 `feature`에 있던 커밋들이 `main` 뒤에 다시 생성된 것처럼 보이기 때문에 이력이 더 깔끔해집니다.\n\n---\n\n# 3. merge와 rebase의 차이 요약\n\n| 구분 | merge | rebase |\n|---|---|---|\n| 기본 개념 | 두 브랜치를 합침 | 한 브랜치를 다른 브랜치 위로 옮겨 다시 쌓음 |\n| 이력 | 실제 병합 이력이 남음 | 이력을 재정렬한 것처럼 정리됨 |\n| merge commit | 생길 수 있음 | 보통 안 생김 |\n| 이력 난독도 | 다소 복잡해질 수 있음 | 깔끔해 보임 |\n| 주의점 | 상대적으로 안전 | 이미 push된 브랜치를 재작성하면 문제 가능 |\n| 추천 사용법 | 팀 브랜치 병합 시 | 개인 작업 브랜치를 최신 상태로 정리할 때 |\n\n---\n\n# 4. 명령어 예시 비교\n\n## merge 예시\n\n`feature` 브랜치를 `main`에 합치기:\n\n```bash\ngit checkout main\ngit merge feature\n```\n\n이력이 복잡하면:\n\n```bash\ngit checkout main\ngit merge --no-ff feature\n```\n\n`--no-ff`는 항상 merge commit을 만들어 병합 사실을 명확히 남깁니다.\n\n---\n\n## rebase 예시\n\n`main`의 최신 변경을 `feature`에 반영하기:\n\n```bash\ngit checkout feature\ngit rebase main\n```\n\n또는 현재 브랜치가 `feature`일 때 바로:\n\n```bash\ngit rebase main\n```\n\n---\n\n## interactive rebase 예시\n\n마지막 3개 커밋을 수정, 압축, 재정렬할 때:\n\n```bash\ngit rebase -i HEAD~3\n```\n\n또는 `main`과의 차이 커밋을 정리할 때:\n\n```bash\ngit rebase -i main\n```\n\n실행하면 편집기가 열리고 커밋 앞에 다음 명령을 붙여 수정할 수 있습니다.\n\n```text\npick abc123 첫 번째 커밋\npick def456 두 번째 커밋\npick ghi789 세 번째 커밋\n```\n\n명령 예:\n\n- `pick`: 그대로 사용\n- `reword`: 커밋 메시지 수정\n- `edit`: 커밋 내용 수정\n- `squash`: 직전 커밋과 하나로 합침\n- `fixup`: 메시지 없이 합침\n- `drop`: 커밋 삭제\n\n예를 들어 마지막 커밋 메시지를 수정하고 싶다면:\n\n```text\npick abc123 첫 번째 커밋\nreword def456 두 번째 커밋\npick ghi789 세 번째 커밋\n```\n\n---\n\n# 5. 충돌이 나면 어떻게 할까?\n\n## merge 충돌 처리\n\n```bash\ngit checkout main\ngit merge feature\n```\n\n충돌이 나면 파일을 수정한 뒤:\n\n```bash\ngit add .\ngit commit\n```\n\n---\n\n## rebase 충돌 처리\n\n```bash\ngit checkout feature\ngit rebase main\n```\n\n충돌이 나면:\n\n```bash\n# 충돌 파일 수정\ngit add .\ngit rebase --continue\n```\n\n재베이스를 중단하고 싶으면:\n\n```bash\ngit rebase --abort\n```\n\n---\n\n# 6. 이미 push된 브랜치에서 rebase 주의\n\n`rebase`는 커밋의 **SHA 해시**를 바꿔버립니다.  \n그래서 이미 원격 브랜치에 push한 이력을 재작성하면, 다른 사람과 충돌이 생길 수 있습니다.\n\n예를 들어 `feature` 브랜치를 강제로 push해야 한다면:\n\n```bash\ngit push --force-with-lease\n```\n\n`--force`보다 `--force-with-lease`가 더 안전합니다.  \n원격 브랜치가 예상대로인 경우에만 강제 push하기 때문입니다.\n\n---\n\n# 7. 실무 추천 전략\n\n## 개인 작업 브랜치에서 최신 main 반영할 때\n\n```bash\ngit checkout feature\ngit fetch origin\ngit rebase origin/main\n```\n\n장점:  \n- 이력이 깔끔함\n- 코드 리뷰가 쉬움\n\n---\n\n## 팀 브랜치를 main에 병합할 때\n\n```bash\ngit checkout main\ngit merge feature\n```\n\n장점:  \n- 병합 기록이 명확함\n- 협업 브랜치에서는 더 안전함\n\n---\n\n## GitHub에서 Pull Request 병합할 때\n\n- **Merge commit**: 병합 사실 보존\n- **Squash and merge**: 여러 커밋을 하나로 정리해서 main에 합침\n- **Rebase and merge**: feature 브랜치 커밋을 main 위에 그대로 얹는 방식\n\n---\n\n# 8. 간단 결론\n\n- **merge**는 “두 작업을 만나게” 합치는 방식입니다.\n- **rebase**는 “내 작업을 최신 기준 위에 다시 올리는” 방식입니다.\n- **혼자 쓰는 브랜치**에서는 `rebase`가 깔끔합니다.\n- **이미 공유된 브랜치**에서는 `merge`가 더 안전한 경우가 많습니다.\n\n한 줄 요약:\n\n```bash\ngit merge feature      # 병합 이력을 남기며 합치기\ngit rebase main        # 내 브랜치를 main 위로 깔끔하게 재배치\n```",
+    "thinking": "We need answer in Korean. User asks: \"git에서 rebase와 merge의 차이를 명령어 예시와 함께 한국어로 설명해줘.\" Need provide explanation with command examples. Now final answer Korean. Include differences, when to use, commands: merge, rebase, interactive rebase, workflow, conflict handling, pros cons. Ensure clear. Maybe mention history graph. Avoid too long? Desired 9. Provide examples.\n",
+    "han_answer": 0,
+    "han_thinking": 0,
+    "other_scripts": {},
+    "tokens": 1614,
+    "tok_per_s": 52.8,
+    "examples_answer": [],
+    "examples_thinking": [],
+    "stop": "end_turn",
+    "headers": {},
+    "expected": [
+     "git rebase",
+     "git merge"
+    ],
+    "ok": true
+   },
+   {
+    "id": "ko_http",
+    "question": "HTTP 상태 코드 404와 500의 차이를 설명하고, curl로 확인하는 명령을 알려줘.",
+    "answer": "## HTTP 상태 코드 404와 500의 차이\n\n### 404 Not Found\n- **클라이언트가 요청한 자원을 서버에서 찾을 수 없을 때** 반환됩니다.\n- 일반적으로 **URL 경로가 잘못되었거나**, 자원이 삭제된 경우 발생합니다.\n- 예: `https://example.com/not-exist`\n\n### 500 Internal Server Error\n- **서버 내부에서 오류가 발생해 요청을 처리하지 못했을 때** 반환됩니다.\n- 원인은 서버 코드 오류, 설정 문제, 데이터베이스 연결 실패, 서버 다운 등 다양합니다.\n- 예: 서버 앱이 내부 예외로 실패하는 경우\n\n---\n\n## curl로 상태 코드 확인하기\n\n### 1. 상태 코드만 간단히 확인\n```bash\ncurl -s -o /dev/null -w \"%{http_code}\\n\" https://example.com\n```\n\n### 2. 응답 헤더까지 확인\n```bash\ncurl -i https://example.com\n```\n\n### 3. 상세 요청/응답 과정 확인\n```bash\ncurl -v https://example.com\n```\n\n### 4. GET 요청이 아닌 경우 예시\n```bash\ncurl -s -o /dev/null -w \"%{http_code}\\n\" -X POST https://example.com/api/test\n```",
+    "thinking": "사용자가 HTTP 상태 코드 404와 500의 차이 및 curl로 확인하는 명령을 묻고 있다. 한국어로 답해야 한다. 간단히 설명하고 예시 curl 명령 제공하면 된다. 404 Not Found: 클라이언트 요청에 서버가 자원 찾지 못함, 보통 URL/경로 오류. 500 Internal Server Error: 서버 쪽 오류로 요청 처리 불가, 코드/설정/의존성 등. curl로 상태코드만 확인: curl -s -o /dev/null -w \"%{http_code}\\n\" URL; 전체 헤더/본문: curl -i URL 또는 curl -v URL. 필요시 -X 옵션, 예시.\n",
+    "han_answer": 0,
+    "han_thinking": 0,
+    "other_scripts": {},
+    "tokens": 438,
+    "tok_per_s": 55.6,
+    "examples_answer": [],
+    "examples_thinking": [],
+    "stop": "end_turn",
+    "headers": {},
+    "expected": [
+     "curl",
+     "404",
+     "500"
+    ],
+    "ok": true
+   }
+  ],
+  "route": "messages"
+ },
+ "nofilter": {
+  "questions": [
+   {
+    "id": "ko_listcomp",
+    "question": "파이썬 리스트 컴프리헨션을 예제 코드와 함께 설명해줘.",
+    "answer": "파이썬 **리스트 컴프리헨션(List Comprehension)** 은 기존 리스트나 반복 가능한 자료형에서 조건에 맞는 요소만 뽑아 **새로운 리스트를 깔끔하게 만드는 표현식**입니다.\n\n---\n\n## 1. 기본 문법\n\n```python\nnew_list = [expression for item in iterable]\n```\n\n예를 들어, 기존 리스트의 각 요소에 2를 곱해서 새 리스트를 만들 수 있습니다.\n\n```python\nnumbers = [1, 2, 3, 4, 5]\n\nsquared_numbers = [num * 2 for num in numbers]\n\nprint(squared_numbers)\n```\n\n실행 결과:\n\n```text\n[2, 4, 6, 8, 10]\n```\n\n---\n\n## 2. 조건문 사용하기\n\n리스트 컴프리헨션에서는 `if` 조건을 사용할 수 있습니다.\n\n```python\nnew_list = [expression for item in iterable if condition]\n```\n\n예제를 보면:\n\n```python\nnumbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]\n\neven_numbers = [num for num in numbers if num % 2 == 0]\n\nprint(even_numbers)\n```\n\n실행 결과:\n\n```text\n[2, 4, 6, 8, 10]\n```\n\n`num % 2 == 0`은 2로 나누었을 때 나머지가 0이라는 뜻이므로, 짝수만 선택합니다.\n\n---\n\n## 3. for 문과 비교하기\n\n리스트 컴프리헨션 이전에는 보통 `for` 문으로 이렇게 작성합니다.\n\n```python\nnumbers = [1, 2, 3, 4, 5]\n\nresult = []\nfor num in numbers:\n    result.append(num * 2)\n\nprint(result)\n```\n\n이 코드는 리스트 컴프리헨션으로 한 줄로 줄일 수 있습니다.\n\n```python\nnumbers = [1, 2, 3, 4, 5]\n\nresult = [num * 2 for num in numbers]\n\nprint(result)\n```\n\n실행 결과:\n\n```text\n[2, 4, 6, 8, 10]\n```\n\n---\n\n## 4. 문자열과 함께 사용\n\n문자열도 반복 가능한 객체라서 리스트 컴프리헨션에 사용할 수 있습니다.\n\n```python\nname = \"python\"\n\nletters = [char.upper() for char in name]\n\nprint(letters)\n```\n\n실행 결과:\n\n```text\n['P', 'Y', 'T', 'H', 'O', 'N']\n```\n\n공백을 제외하고 글자만 저장하고 싶다면 조건문을 추가합니다.\n\n```python\ntext = \"hello world\"\n\nletters = [char for char in text if char != \" \"]\n\nprint(letters)\n```\n\n실행 결과:\n\n```text\n['h', 'e', 'l', 'l', 'o', 'w', 'o', 'r', 'l', 'd']\n```\n\n---\n\n## 5. if-else 사용하기\n\n리스트 컴프리헨션에서 조건에 따라 다른 값을 넣을 수도 있습니다.\n\n문법은 다음과 같습니다.\n\n```python\nnew_list = [value_if_true if condition else value_if_false for item in iterable]\n```\n\n예제:\n\n```python\nnumbers = [1, 2, 3, 4, 5, 6]\n\nresult = [\"짝수\" if num % 2 == 0 else \"홀수\" for num in numbers]\n\nprint(result)\n```\n\n실행 결과:\n\n```text\n['홀수', '짝수', '홀수', '짝수', '홀수', '짝수']\n```\n\n주의할 점은 `if`와 `else`를 사용하는 조건 선택은 `for` 앞에 위치하고, 필터링하는 `if`는 `for` 뒤에 위치한다는 점입니다.\n\n---\n\n## 6. 중첩 리스트 컴프리헨션\n\n2차원 리스트를 만들 때 사용할 수 있습니다.\n\n```python\nmatrix = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]\n\nflattened = [num for row in matrix for num in row]\n\nprint(flattened)\n```\n\n실행 결과:\n\n```text\n[1, 2, 3, 4, 5, 6, 7, 8, 9]\n```\n\n2차원 리스트를 1차원으로 평탄화하는 예제입니다.\n\n또는 다음과 같이 2차원 리스트 자체를 만들 수도 있습니다.\n\n```python\ngrid = [[i * j for j in range(1, 4)] for i in range(1, 4)]\n\nprint(grid)\n```\n\n실행 결과:\n\n```text\n[[1, 2, 3], [2, 4, 6], [3, 6, 9]]\n```\n\n---\n\n## 7. 딕셔너리 값 변환에 사용\n\n딕셔너리의 키와 값을 변환해서 리스트를 만들 수도 있습니다.\n\n```python\nprices = {\"apple\": 1000, \"banana\": 500, \"orange\": 800}\n\ndiscounted_prices = [price - 100 for price in prices.values()]\n\nprint(discounted_prices)\n```\n\n실행 결과:\n\n```text\n[900, 400, 700]\n```\n\n---\n\n## 8. 조건에 맞는 이름만 추출하기\n\n```python\nnames = [\"Alice\", \"Bob\", \"Charlie\", \"David\", \"Eve\"]\n\nresult = [name.upper() for name in names if len(name) > 3]\n\nprint(result)\n```\n\n실행 결과:\n\n```text\n['ALICE', 'CHARLIE', 'DAVID']\n```\n\n이 예제는 길이가 3을 넘는 이름만 대문자로 변환합니다.\n\n---\n\n## 9. 숫자 리스트에서 특정 값만 필터링\n\n```python\nscores = [85, 72, 90, 60, 78, 95]\n\npassed = [score for score in scores if score >= 70]\n\nprint(passed)\n```\n\n실행 결과:\n\n```text\n[85, 72, 90, 78, 95]\n```\n\n---\n\n## 10. 리스트 컴프리헨션을 남용하지 않기\n\n리스트 컴프리헨션은 간편하지만, 너무 복잡한 조건이나 중첩이 많아지면 가독성이 떨어집니다.\n\n가독성이 나쁜 예:\n\n```python\nresult = [\n    value\n    for row in matrix\n    for value in row\n    if value > 0 and value % 2 == 0 and value < 100 and value != 50\n]\n```\n\n이렇게 복잡하다면 일반 `for` 문이 더 낫습니다.\n\n```python\nresult = []\nfor row in matrix:\n    for value in row:\n        if value > 0:\n            if value % 2 == 0:\n                if value < 100 and value != 50:\n                    result.append(value)\n```\n\n리스트 컴프리헨션은 단순한 변환이나 필터링에서 가장 빛을 발합니다.\n\n---\n\n## 핵심 정리\n\n```python\n[처리할 값 for 변수 in 반복 대상 if 조건]\n```\n\n예:\n\n```python\nnumbers = [1, 2, 3, 4, 5]\nresult = [x * 2 for x in numbers if x % 2 == 0]\nprint(result)\n```\n\n실행 결과:\n\n```text\n[4, 8]\n```\n\n리스트 컴프리헨션은 코드를 짧고 명확하게 만드는 유용한 기능이지만, 너무 복잡해지면 오히려 가독성을 해칠 수 있으므로 적절히 사용하는 것이 중요합니다.",
+    "thinking": "We need to answer in Korean. User asks: \"파이썬 리스트 컴프리헨션을 예제 코드와 함께 설명해줘.\" We called. Now final answer in Korean. Need explain list comprehensions with example code. Include syntax, simple, condition, nested, enumerate maybe pitfalls. Keep friendly.\n",
+    "han_answer": 0,
+    "han_thinking": 0,
+    "other_scripts": {},
+    "tokens": 1852,
+    "tok_per_s": 64.8,
+    "examples_answer": [],
+    "examples_thinking": [],
+    "stop": "end_turn",
+    "headers": {},
+    "expected": [
+     "for",
+     "in",
+     "```"
+    ],
+    "ok": true
+   },
+   {
+    "id": "ko_git",
+    "question": "git에서 rebase와 merge의 차이를 명령어 예시와 함께 한국어로 설명해줘.",
+    "answer": "Git에서 **merge**와 **rebase** 모두 브랜치를 합치는 기능이지만, **역사를 만드는 방식**이 다릅니다.\n\n---\n\n## 1. 기본 개념\n\n### merge\n- 두 브랜치의 이력을 **하나로 합치는 커밋**을 새로 만듭니다.\n- 원래 브랜치 이력이 그대로 남아 있습니다.\n- 역사가 자연스럽게 남지만, 커밋 트리가 다소 복잡해질 수 있습니다.\n\n### rebase\n- 특정 브랜치의 커밋들을 **다른 브랜치 끝으로 다시 놓는 것처럼** 만듭니다.\n- 이력이 **직선형**으로 깔끔해집니다.\n- 기존 커밋의 해시가 바뀔 수 있기 때문에 **공유된 브랜치에는 주의**가 필요합니다.\n\n---\n\n## 2. 예시 구조\n\n처음에는 이렇게 되어 있다고 해보겠습니다.\n\n```text\nmain:    A --- B --- C\n                    \\\nfeature:             D --- E\n```\n\n- `main`에 `C`가 있고\n- `feature`는 `C`에서 갈라져 `D`, `E`가 있음\n\n---\n\n## 3. merge 예시\n\n```bash\ngit checkout main\ngit merge feature\n```\n\n결과:\n\n```text\nmain:    A --- B --- C --- F\n                    \\     /\nfeature:             D - E\n```\n\n- `F`는 **merge commit**입니다.\n- `main`이 `feature`를 완전히 흡수합니다.\n- 브랜치가 갈라졌던 사실도 그대로 남습니다.\n\n### 장단점\n\n#### 장점\n- 안전합니다.\n- 기존 커밋을 바꾸지 않습니다.\n- 협업 시 더 예측하기 쉽습니다.\n\n#### 단점\n- 머지가 많으면 이력이 지저분해 보일 수 있습니다.\n\n---\n\n## 4. rebase 예시\n\n```bash\ngit checkout feature\ngit rebase main\n```\n\n결과:\n\n```text\nmain:    A --- B --- C\n                          \\\nfeature:                   D' --- E'\n```\n\n- `D`, `E`를 마치 `main`의 `C` 이후에서 새로 만든 것처럼 **다시 배치**합니다.\n- 커밋 내용은 비슷하지만 **새로운 커밋**이 됩니다.\n- 그래서 `D -> D'`, `E -> E'`로 표현하는 경우가 많습니다.\n\n### 그 다음 feature를 main에 합치려면\n 보통 `fast-forward merge`가 될 수 있습니다.\n\n```bash\ngit checkout main\ngit merge feature\n```\n\n결과:\n\n```text\nmain:    A --- B --- C --- D' --- E'\n```\n\n- 아주 깔끔한 직선 이력이 됩니다.\n\n### 장단점\n\n#### 장점\n- 이력이 깔끔합니다.\n- 코드 리뷰나 로그 확인이 쉬워집니다.\n\n#### 단점\n- 이미 push해서 다른 사람과 공유 중인 커밋을 rebase하면 문제가 생길 수 있습니다.\n- 강제로 다시 푸시해야 할 수 있습니다.\n\n---\n\n## 5. merge vs rebase 요약\n\n| 구분 | merge | rebase |\n|---|---|---|\n| 이력 형태 | 브랜치 이력이 유지됨 | 직선형이 됨 |\n| 새 커밋 | merge commit 생성 | 기존 커밋을 다시 만듦 |\n| 커밋 해시 | 기존 그대로 | 변경됨 |\n| 안전성 | 높음 | 공유 브랜치에서는 주의 필요 |\n| 난이도 | 쉬움 | 조금 더 주의 필요 |\n| 깔끔함 | 상대적으로 복잡해질 수 있음 | 깔끔함 |\n\n---\n\n## 6. 자주 쓰는 실제 예시\n\n### A. main 최신화 후 feature에서 작업 이어가기\n\n#### merge 방식\n```bash\ngit checkout feature\ngit merge main\n```\n\n#### rebase 방식\n```bash\ngit checkout feature\ngit rebase main\n```\n\n### B. feature 작업 후 main에 합치기\n\n#### merge 방식\n```bash\ngit checkout main\ngit merge feature\n```\n\n#### rebase 방식\n```bash\ngit checkout feature\ngit rebase main\ngit checkout main\ngit merge feature\n```\n\n---\n\n## 7. interactive rebase 예시\n\n커밋을 정리할 때 많이 씁니다.\n\n```bash\ngit checkout feature\ngit rebase -i main\n```\n\n그러면 편집창이 뜨고, 아래처럼 커밋들을 수정할 수 있습니다.\n\n```text\npick 1111111 feat: 첫 번째 커밋\npick 2222222 feat: 두 번째 커밋\npick 3333333 fix: 오타 수정\n```\n\n예를 들어 두 번째, 세 번째 커밋을 합치고 싶다면:\n\n```text\npick 1111111 feat: 첫 번째 커밋\npick 2222222 feat: 두 번째 커밋\nsquash 3333333 fix: 오타 수정\n```\n\n이렇게 하면 마지막 커밋들이 합쳐집니다.\n\n---\n\n## 8. 이미 push한 브랜치를 rebase하면?\n\n로컬에서 rebase를 하면 커밋 해시가 바뀌기 때문에, 원래 원격 저장소와 충돌이 날 수 있습니다.\n\n```bash\ngit push origin feature\n```\n\n이때 거절될 수 있습니다.\n\n이때는 보통 이렇게 합니다:\n\n```bash\ngit push --force-with-lease origin feature\n```\n\n### 중요한 주의\n- **혼자 사용하는 브랜치**에서는 크게 문제없습니다.\n- **다른 사람과 같이 쓰는 브랜치**에서는 강제 push로 인해 협업자에게 피해를 줄 수 있습니다.\n\n---\n\n## 9. 언제 무엇을 쓰는 게 좋은가?\n\n### merge가 좋은 경우\n- 팀 프로젝트\n- 여러 명이 같은 브랜치에서 작업 중\n- 이력 보존이 중요할 때\n- 단순하게 안전하게 합치고 싶을 때\n\n### rebase가 좋은 경우\n- 개인 브랜치에서 이력을 깔끔하게 만들고 싶을 때\n- main 최신화 후 작업을 이어가고 싶을 때\n- PR 전 커밋을 정리하고 싶을 때\n- 직선형 히스토리를 선호할 때\n\n---\n\n## 10. 한 줄 요약\n\n- **merge**: 합치는 커밋을 만들고 이력을 그대로 남긴다.\n- **rebase**: 커밋을 다른 브랜치 끝으로 옮기는 것처럼 다시 만들어 깔끔하게 만든다.\n\n---\n\n## 11. 추천 사용 패턴\n\n실무에서는 이렇게 많이 씁니다.\n\n1. 기능 개발용 브랜치를 만든다\n2. 작업한다\n3. main 최신화를 `rebase`로 한다\n4. 커밋을 `interactive rebase`로 정리한다\n5. PR 후 main 병합은 **merge** 또는 **squash merge**로 합친다\n\n예:\n\n```bash\ngit checkout -b feature/login\ngit commit -m \"feat: 로그인 폼 추가\"\ngit rebase main\ngit push -u origin feature/login\n```\n\n그 다음 GitHub/GitLab에서 PR을 올리고,\n병합할 때는 **merge commit** 또는 **squash merge**를 쓰는 방식입니다.\n\n---\n\n원하면 이어서  \n**merge/rebase 충돌 해결법**이나  \n**squash merge vs rebase merge vs merge commit 차이**도 예시로 설명해줄 수 있습니다.",
+    "thinking": "We need answer in Korean. User asks: explain difference between rebase and merge in git with command examples. Now craft final. Need include concepts, history, commands, interactive rebase, merge, pros/cons, when to use, warnings rebase public branches. Maybe diagrams. Ensure Korean.\n",
+    "han_answer": 0,
+    "han_thinking": 0,
+    "other_scripts": {},
+    "tokens": 1663,
+    "tok_per_s": 53.2,
+    "examples_answer": [],
+    "examples_thinking": [],
+    "stop": "end_turn",
+    "headers": {},
+    "expected": [
+     "git rebase",
+     "git merge"
+    ],
+    "ok": true
+   },
+   {
+    "id": "ko_http",
+    "question": "HTTP 상태 코드 404와 500의 차이를 설명하고, curl로 확인하는 명령을 알려줘.",
+    "answer": "HTTP 상태 코드 **404**와 **500**의 차이는 간단히 다음과 같습니다.\n\n## 1. HTTP 상태 코드 차이\n\n### 404 Not Found\n- **의미**: 요청한 리소스, 즉 URL이나 페이지를 서버에서 찾을 수 없습니다.\n- **책임 주체**: 일반적으로 **클라이언트 측 요청 문제** 또는 경로 설정 문제입니다.\n  - 예: URL을 잘못 입력함\n  - 예: 페이지가 삭제됨\n  - 예: 라우팅 설정 오류\n- **특징**: 서버는 정상적으로 작동하고 있지만, 요청한 자원이 없다는 의미입니다.\n\n예를 들어, 존재하지 않는 페이지를 요청하면 404가 반환될 수 있습니다.\n\n```bash\ncurl -I https://example.com/does-not-exist\n```\n\n---\n\n### 500 Internal Server Error\n- **의미**: 서버 내부에서 예기치 않은 오류가 발생했습니다.\n- **책임 주체**: 주로 **서버 측 문제**입니다.\n  - 예: 서버 코드 오류\n  - 예: 데이터베이스 연결 실패\n  - 예: 서버 설정 오류\n  - 예: 리소스 부족\n- **특징**: 클라이언트의 요청은 정상일 수 있지만, 서버가 요청을 처리하지 못했습니다.\n\n예를 들어, 서버에서 예외가 발생하면 500이 반환될 수 있습니다.\n\n```bash\ncurl -I https://example.com/error-endpoint\n```\n\n---\n\n## 2. curl로 HTTP 상태 코드 확인하기\n\n### HTTP 헤더만 확인하기\n```bash\ncurl -I https://example.com\n```\n\n`-I`는 `HEAD` 요청을 보내서 응답 헤더만 확인합니다.\n\n출력 예시:\n\n```bash\nHTTP/1.1 200 OK\n...\n```\n\n---\n\n### 상태 코드만 출력하기\n```bash\ncurl -s -o /dev/null -w \"%{http_code}\\n\" https://example.com\n```\n\n- `-s`: 조용한 모드, 진행 상황 표시 제거\n- `-o /dev/null`: 응답 본문은 버림\n- `-w \"%{http_code}\\n\"`: HTTP 상태 코드만 출력\n\n출력 예시:\n\n```bash\n404\n```\n\n또는\n\n```bash\n500\n```\n\n---\n\n### 요청과 응답 헤더 상세히 보기\n```bash\ncurl -i https://example.com\n```\n\n`-i`는 응답 헤더와 응답 본문을 함께 보여줍니다.\n\n---\n\n### 더 자세히 디버그하기\n```bash\ncurl -v https://example.com\n```\n\n서버 연결 과정, 요청 헤더, 응답 헤더, SSL 정보까지 확인할 수 있습니다.\n\n---\n\n## 3. 실전 예시\n\n### 404인지 확인\n```bash\ncurl -s -o /dev/null -w \"%{http_code}\\n\" https://example.com/not-found-page\n```\n\n결과가 `404`이면 요청한 페이지를 찾을 수 없습니다.\n\n---\n\n### 500인지 확인\n```bash\ncurl -s -o /dev/null -w \"%{http_code}\\n\" https://example.com/error-endpoint\n```\n\n결과가 `500`이면 서버 내부 오류입니다.\n\n---\n\n## 한 줄 요약\n\n| 상태 코드 | 의미 | 주요 원인 |\n|---|---|---|\n| **404 Not Found** | 요청한 URL을 서버에서 찾을 수 없음 | 잘못된 URL, 삭제된 페이지, 경로 오류 |\n| **500 Internal Server Error** | 서버 내부에서 오류 발생 | 서버 코드 오류, DB 문제, 설정 오류 |",
+    "thinking": "We need answer in Korean. User asks: Explain difference between HTTP 404 and 500 and provide curl command to check. Simple. Need final with clear explanation and commands. Mention curl -I -v, checking status line, -s, -w. Maybe examples: curl -I https://example.com; curl -s -o /dev/null -w \"%{http_code}\\n\" URL; curl -i; to simulate 404 nonexistent path and 500 server error. Also explain 404 Not Found client/resource issue, 500 Internal Server Error server-side. Provide commands, maybe headers. Ensure safe.\n",
+    "han_answer": 0,
+    "han_thinking": 0,
+    "other_scripts": {},
+    "tokens": 933,
+    "tok_per_s": 59.7,
+    "examples_answer": [],
+    "examples_thinking": [],
+    "stop": "end_turn",
+    "headers": {},
+    "expected": [
+     "curl",
+     "404",
+     "500"
+    ],
+    "ok": true
+   }
+  ],
+  "route": "messages"
+ }
+}

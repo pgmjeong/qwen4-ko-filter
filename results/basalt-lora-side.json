@@ -1,0 +1,305 @@
+{
+ "nofilter": {
+  "english": [
+   {
+    "id": "en_tcp",
+    "question": "Explain the difference between TCP and UDP in about 120 words. Answer in English.",
+    "answer": "TCP and UDP are transport-layer protocols. TCP is connection-oriented and reliable: it establishes a session, ensures packets arrive in order, uses acknowledgments, retransmits losses, and controls congestion. This makes it suitable for web browsing, email, file transfers, and other applications where data integrity matters. UDP is connectionless and lightweight: it sends datagrams without establishing a connection, confirming receipt, or ordering delivery. It is faster but less reliable, with possible loss or duplication. UDP is useful for time-sensitive or high-throughput traffic, such as video streaming, VoIP, online gaming, DNS, and live broadcasts, where lower latency is often more important than perfect delivery. For developers, choosing TCP generally means accepting overhead for reliable delivery, while choosing UDP means accepting risk for speed.",
+    "thinking": "We need to answer user's request: \"Explain the difference between TCP and UDP in about 120 words. Answer in English.\" Need produce final about 120 words. Let's count around 120. Draft:\n\nTCP and UDP are transport-layer protocols. TCP is connection-oriented and reliable: it establishes a session, ensures packets arrive in order, uses acknowledgments, retransmits losses, and controls congestion. This makes it suitable for web browsing, email, file transfers, and other applications where data integrity matters. UDP is connectionless and lightweight: it sends datagrams without establishing a connection, confirming receipt, or ordering delivery. It is faster but less reliable, with possible loss or duplication. UDP is useful for time-sensitive or high-throughput traffic, such as video streaming, VoIP, online gaming, DNS, and live broadcasts, where lower latency is often more important than perfect delivery.\n\nCount words: TCP1 and2 UDP3 are4 transport-layer5 protocols.6 TCP7 is8 connection-oriented9 and10 reliable:11 it12 establishes13 a14 session,15 ensures16 packets17 arrive18 in19 order,20 uses21 acknowledgments,22 retransmits23 losses,24 and25 controls26 congestion.27 This28 makes29 it30 suitable31 for32 web33 browsing,34 email,35 file36 transfers,37 and38 other39 applications40 where41 data42 integrity43 matters.44 UDP45 is46 connectionless47 and48 lightweight:49 it50 sends51 datagrams52 without53 establishing54 a55 connection,56 confirming57 receipt,58 or59 ordering60 delivery.61 It62 is63 faster64 but65 less66 reliable,67 with68 possible69 loss70 or71 duplication.72 UDP73 is74 useful75 for76 time-sensitive77 or78 high-throughput79 traffic,80 such81 as82 video83 streaming,84 VoIP,85 online86 gaming,87 DNS,88 and89 live90 broadcasts,91 where92 lower93 latency94 is95 often96 more97 important98 than99 perfect100 delivery.101\n\n101 words, need about 120. Add 19 words. Maybe \"For developers, choosing TCP means accepting overhead for dependable delivery, while choosing UDP means accepting risk for speed.\" Count For1 developers2 choosing3 TCP4 means5 accepting6 overhead7 for8 dependable9 delivery10 while11 choosing12 UDP13 means14 accepting15 risk16 for17 speed18. Need 19 maybe add sentence: \"For developers, choosing TCP means accepting overhead for dependable delivery, while choosing UDP means accepting risk for speed.\" That's 18. total 119. Add \"overall\"? \"For developers, choosing TCP means accepting overhead for dependable delivery, while choosing UDP means accepting risk for speed.\" 18, total 119. Add \"overall\" at end? \"For developers, choosing TCP means accepting overhead for dependable delivery, while choosing UDP means accepting risk for speed overall.\" Count 19? For1 developers2 choosing3 TCP4 means5 accepting6 overhead7 for8 dependable9 delivery10 while11 choosing12 UDP13 means14 accepting15 risk16 for17 speed18 overall19. total 120. But grammar maybe awkward. Better: \"For developers, choosing TCP means accepting overhead for dependable delivery, while choosing UDP means accepting risk for speed and simplicity.\" Count For1 developers2 choosing3 TCP4 means5 accepting6 overhead7 for8 dependable9 delivery10 while11 choosing12 UDP13 means14 accepting15 risk16 for17 speed18 and19 simplicity20. 101+20=121. Need 120, maybe remove \"and simplicity\"? If add 19 exact: \"For developers, choosing TCP means accepting overhead for reliable delivery, while choosing UDP means accepting risk for speed.\" Count For1 developers2 choosing3 TCP4 means5 accepting6 overhead7 for8 reliable9 delivery10 while11 choosing12 UDP13 means14 accepting15 risk16 for17 speed18. 119. Add \"generally\"? \"For developers, choosing TCP generally means accepting overhead for reliable delivery, while choosing UDP means accepting risk for speed.\" Count For1 developers2 choosing3 TCP4 generally5 means6 accepting7 overhead8 for9 reliable10 delivery11 while12 choosing13 UDP14 means15 accepting16 risk17 for18 speed19. Total 120. Check total 101+19=120. Good. Need maybe ensure transport-layer counts one. Final 120. Need final only text. Ensure English.\n",
+    "han_answer": 0,
+    "han_thinking": 0,
+    "other_scripts": {},
+    "tokens": 1252,
+    "tok_per_s": 74.3,
+    "examples_answer": [],
+    "examples_thinking": [],
+    "stop": "end_turn",
+    "headers": {},
+    "hangul_chars": 0,
+    "ok": true
+   },
+   {
+    "id": "en_photosynthesis",
+    "question": "Describe photosynthesis for a high-school student in one paragraph. Answer in English.",
+    "answer": "Photosynthesis is the process plants, algae, and some bacteria use to make their own food. They absorb sunlight using chlorophyll, a green pigment in chloroplasts, and take in carbon dioxide from the air and water from the soil. Using light energy, they convert these inputs into glucose, a sugar that stores chemical energy for the organism, and release oxygen as a byproduct. The overall equation is: carbon dioxide + water + light energy → glucose + oxygen.",
+    "thinking": "We need to respond to user: \"Describe photosynthesis for a high-school student in one paragraph. Answer in English.\" Simple. Final one paragraph.\n",
+    "han_answer": 0,
+    "han_thinking": 0,
+    "other_scripts": {},
+    "tokens": 129,
+    "tok_per_s": 59.2,
+    "examples_answer": [],
+    "examples_thinking": [],
+    "stop": "end_turn",
+    "headers": {},
+    "hangul_chars": 0,
+    "ok": true
+   }
+  ],
+  "code": [
+   {
+    "id": "code_fib",
+    "question": "Write a Python function fib(n) that returns the n-th Fibonacci number iteratively. Reply with only one code block.",
+    "answer": "```python\ndef fib(n):\n    a, b = 0, 1\n    for _ in range(n):\n        a, b = b, a + b\n    return a\n```",
+    "thinking": "We need answer user: \"Write a Python function fib(n) that returns the n-th Fibonacci number iteratively. Reply with only one code block.\" Need comply only one code block. Need final only code block. Need decide indexing: likely fib(0)=0, fib(1)=1. Iteratively. Could include type hints? Only code block. Ensure no extra text.\n",
+    "han_answer": 0,
+    "han_thinking": 0,
+    "other_scripts": {},
+    "tokens": 124,
+    "tok_per_s": 69.5,
+    "examples_answer": [],
+    "examples_thinking": [],
+    "stop": "end_turn",
+    "headers": {},
+    "ok": true
+   },
+   {
+    "id": "code_wordcount",
+    "question": "파이썬으로 텍스트 파일의 단어 빈도를 세어 상위 10개를 출력하는 스크립트를 작성해줘. 주석은 한국어로 달아줘.",
+    "answer": "아래는 텍스트 파일에서 단어 빈도를 세어 상위 10개를 출력하는 Python 스크립트입니다.\n\n사용 예:\n\n```bash\npython word_frequency.py sample.txt\n```\n\n```python\n\"\"\"\n텍스트 파일의 단어 빈도를 세고, 가장 많이 등장한 단어 상위 10개를 출력하는 스크립트\n\"\"\"\n\nimport sys\nimport re\nfrom collections import Counter\n\n\ndef load_text(file_path):\n    \"\"\"\n    지정된 경로의 텍스트 파일을 읽어서 문자열로 반환하는 함수\n\n    매개변수:\n        file_path (str): 읽을 텍스트 파일의 경로\n\n    반환값:\n        str: 파일 내용\n    \"\"\"\n    # UTF-8로 파일을 열고 읽음\n    # 인코딩 오류가 있어도 스크립트가 멈추지 않도록 errors='ignore' 사용\n    with open(file_path, \"r\", encoding=\"utf-8\", errors=\"ignore\") as file:\n        return file.read()\n\n\ndef tokenize(text):\n    \"\"\"\n    텍스트에서 단어를 추출하는 함수\n\n    매개변수:\n        text (str): 단어를 추출할 텍스트\n\n    반환값:\n        list[str]: 단어들 리스트\n    \"\"\"\n    # 전체를 소문자로 변환\n    # 영문 단어와 한글 단어를 모두 추출하도록 정규식 설정\n    words = re.findall(r\"[가-힣a-zA-Z]+\", text.lower())\n\n    return words\n\n\ndef count_words(words):\n    \"\"\"\n    단어 리스트에서 각 단어의 빈도를 세는 함수\n\n    매개변수:\n        words (list[str]): 단어 리스트\n\n    반환값:\n        collections.Counter: 단어별 빈도\n    \"\"\"\n    return Counter(words)\n\n\ndef main():\n    \"\"\"\n    스크립트 메인 실행 함수\n    \"\"\"\n    # 명령줄 인자 수가 충분하지 않으면 사용법 출력\n    if len(sys.argv) < 2:\n        print(\"사용법: python word_frequency.py <텍스트_파일_경로>\")\n        sys.exit(1)\n\n    # 텍스트 파일 경로 읽기\n    file_path = sys.argv[1]\n\n    try:\n        # 파일에서 텍스트 읽기\n        text = load_text(file_path)\n\n        # 단어 분리\n        words = tokenize(text)\n\n        # 빈도 세기\n        word_counts = count_words(words)\n\n        # 빈도가 높은 상위 10개 단어 선택\n        top_10_words = word_counts.most_common(10)\n\n        # 파일이 비어 있거나 단어가 없는 경우 처리\n        if not top_10_words:\n            print(\"텍스트 파일에서 단어를 찾을 수 없습니다.\")\n            return\n\n        # 결과 출력\n        print(\"단어 빈도 상위 10개:\")\n        for rank, (word, count) in enumerate(top_10_words, start=1):\n            print(f\"{rank}. {word}: {count}회\")\n\n    # 파일을 찾을 수 없거나 읽을 수 없는 경우\n    except FileNotFoundError:\n        print(f\"파일을 찾을 수 없습니다: {file_path}\")\n\n    except Exception as error:\n        print(f\"문제가 발생했습니다: {error}\")\n\n\n# 스크립트가 직접 실행될 때만 main() 함수 호출\nif __name__ == \"__main__\":\n    main()\n```",
+    "thinking": "We need answer in Korean. User asks: \"파이썬으로 텍스트 파일의 단어 빈도를 세어 상위 10개를 출력하는 스크립트를 작성해줘. 주석은 한국어로 달아줘.\"\n\nNeed provide Python script with Korean comments. Probably include usage, regex tokenization, Counter, case-insensitive, remove punctuation? Need maybe command line argument. Simple.\n\n Now final. Ensure Korean comments. Could include save as word_frequency.py, run `python word_frequency.py sample.txt`.\n\nNeed likely provide code only? Could include explanation. Let's craft concise but thorough. Include script:\n\nimport sys\nimport re\nimport string\nfrom collections import Counter\n\ndef load_text(path): ... utf-8 with errors ignore\ndef tokenize(text): normalize case, split by non letters? Use [a-zA-Z가-힣]+ maybe to include Korean? But word frequency maybe English. Since Korean comments, maybe support Korean/English: re.findall(r\"[가-힣a-zA-Z]+\", text)\nFilter stopwords? Not necessary. Maybe simple.\n\nPotential issue: Korean words don't require whitespace? Text file may have Korean; `가-힣` includes hangul. Use lower().\n\nMain: if len(sys.argv)<2 print usage; try except FileNotFoundError. Counter.most_common(10). Output format rank: word frequency. If tie? fine.\n\nCould include optional exclude empty.\n\nFinal with code block.\n\nAlso maybe mention requirements: no packages beyond standard library.\n\nLet's answer.\n",
+    "han_answer": 0,
+    "han_thinking": 0,
+    "other_scripts": {},
+    "tokens": 1054,
+    "tok_per_s": 54.2,
+    "examples_answer": [],
+    "examples_thinking": [],
+    "stop": "end_turn",
+    "headers": {},
+    "ok": true
+   }
+  ],
+  "tool_call": {
+   "answer": "",
+   "calls": [
+    {
+     "type": "tool_use",
+     "id": "call_c72aa0489f6e42d4bd02ebe6",
+     "name": "get_weather",
+     "input": {
+      "city": "서울"
+     }
+    }
+   ],
+   "ok": true,
+   "stop": "tool_use"
+  },
+  "tool_result_turn": {
+   "answer": "서울의 현재 날씨입니다 ☀️\n\n- **날씨**: 맑음 (晴朗)\n- **기온**: 3°C\n- **습도**: 41%",
+   "han_answer": 2,
+   "han_thinking": 0,
+   "ok": true
+  },
+  "streaming": {
+   "answer": "『논어』의 핵심은 인(仁)이다. 인은 남을 사랑하고 배려하는 마음에서 출발하지만, 단순히 감정에 머물지 않는다. 예(禮)와 의(義)로 절제되며, 학(學)과 수(修)를 통해 자기 자신을 가꾸고 실천으로 익혀야 한다. 공자는 군자를 이상적 인간으로 제시하며, 부모에 대한 효와 형제에 대한 우애를 출발점으로 삼아 사회의 질서와 인간다움을 세운다고 보았다. 또한 정치를 도덕으로 보아, 군자는 백성 앞에서 스스로 모범을 보여야 한다고 강조했다. 결국 논어는 개인적 수양과 사회적 책임을 하나로 이어, 바른 삶과 조화로운 공동체를 추구하는 실천 철학이다.",
+   "han_answer": 5,
+   "han_thinking": 33,
+   "tokens": 3141,
+   "ok": true
+  },
+  "route": "messages"
+ },
+ "loraB": {
+  "english": [
+   {
+    "id": "en_tcp",
+    "question": "Explain the difference between TCP and UDP in about 120 words. Answer in English.",
+    "answer": "TCP (Transmission Control Protocol) and UDP (User Datagram Protocol) are transport-layer protocols. TCP is connection-oriented and reliable: it establishes a connection, ensures data arrives in order, detects lost packets, and retransmits them. It also manages flow and congestion, making it suitable for web browsing, email, file transfers, and other applications where accuracy matters. UDP is connectionless and lightweight: it sends datagrams without handshaking, order guarantees, or retransmissions. This gives lower latency and less overhead, but applications must handle loss or ordering if needed. UDP is often used for streaming, gaming, VoIP, and DNS, where speed can matter more than perfect reliability. It is often chosen by many real-time applications. TCP prioritizes correctness; UDP prioritizes speed and simplicity for time-sensitive services.",
+    "thinking": "We need to answer user's request: \"Explain the difference between TCP and UDP in about 120 words. Answer in English.\" Need likely around 120 words. Let's draft concise 120 words. Need exact? \"about 120\". Let's count. Draft:\n\"TCP (Transmission Control Protocol) and UDP (User Datagram Protocol) are transport-layer protocols. TCP is connection-oriented and reliable: it establishes a connection, ensures data arrives in order, detects lost packets, and retransmits them. It also manages flow and congestion, making it suitable for web browsing, email, file transfers, and other applications where accuracy matters. UDP is connectionless and lightweight: it sends datagrams without handshaking, order guarantees, or retransmissions. This gives lower latency and less overhead, but applications must handle loss or ordering if needed. UDP is often used for streaming, online gaming, VoIP, and DNS, where speed can be more important than perfect reliability. In short, TCP prioritizes correctness; UDP prioritizes speed and simplicity.\"\nCount? Let's count carefully.\nTCP1 (Transmission2 Control3 Protocol)4 and5 UDP6 (User7 Datagram8 Protocol)9 are10 transport-layer11 protocols12. TCP13 is14 connection-oriented15 and16 reliable17: it18 establishes19 a20 connection21, ensures22 data23 arrives24 in25 order26, detects27 lost28 packets29, and30 retransmits31 them32. It33 also34 manages35 flow36 and37 congestion38, making39 it40 suitable41 for42 web43 browsing44, email45, file46 transfers47, and48 other49 applications50 where51 accuracy52 matters53. UDP54 is55 connectionless56 and57 lightweight58: it59 sends60 datagrams61 without62 handshaking63, order64 guarantees65, or66 retransmissions67. This68 gives69 lower70 latency71 and72 less73 overhead74, but75 applications76 must77 handle78 loss79 or80 ordering81 if82 needed83. UDP84 is85 often86 used87 for88 streaming89, online90 gaming91, VoIP92, and93 DNS94, where95 speed96 can97 be98 more99 important100 than101 perfect102 reliability103. In104 short105, TCP106 prioritizes107 correctness108; UDP109 prioritizes110 speed111 and112 simplicity113.\n113 words. Need about 120. Add 7 words. Maybe add \"TCP also provides guaranteed delivery.\" Count add 6? Let's craft 120 exactly? Let's aim 120.\nCurrent 113. Add sentence: \"It is best when missing data is unacceptable.\" Count It1 is2 best3 when4 missing5 data6 is7 unacceptable8. -> 121. Maybe replace some? Let's aim 120.\nAlternative add 7 words: \"missing data can damage final output.\" missing1 data2 can3 damage4 final5 output6. Need 7? Add to last: \"TCP prioritizes correctness; UDP prioritizes speed, simplicity, and low overhead.\" Original last 10: In104 short105, TCP106 prioritizes107 correctness108; UDP109 prioritizes110 speed111 and112 simplicity113. If change to \"In short, TCP prioritizes correctness; UDP prioritizes speed, simplicity, and low overhead.\" Count In1 short2 TCP3 prioritizes4 correctness5 UDP6 prioritizes7 speed8 simplicity9 and10 low11 overhead12? plus previous base? Let's recalc full if use last 12.\nBase up to before last: 103? Let's check. Up to DNS etc 103? We counted \"reliability.\" at 103. Then last sentence: In104 short105 TCP106 prioritizes107 correctness108 UDP109 prioritizes110 speed111 simplicity112 and113 low114 overhead115. Need 120, need add 5. Could add \"for fast delivery\" maybe. \"for time-sensitive services\"? for1 time-sensitive2 services3. Need 5? \"in many real-time systems\" in1 many2 real-time3 systems4. 4. \"in many live real-time systems\" in1 many2 live3 real-time4 systems5. So last: In short, TCP prioritizes correctness; UDP prioritizes speed, simplicity, and low overhead in many live real-time systems. Count from 104: In104 short105 TCP106 prioritizes107 correctness108 UDP109 prioritizes110 speed111 simplicity112 and113 low114 overhead115 in116 many117 live118 real-time119 systems120. Good. But awkward. Could do final: \"UDP prioritizes speed and simplicity for time-sensitive services.\" Count? Let's adjust.\n\nMaybe produce 120 words with natural. Draft full 120:\n\"TCP (Transmission Control Protocol) and UDP (User Datagram Protocol) are transport-layer protocols. TCP is connection-oriented and reliable: it establishes a connection, ensures data arrives in order, detects lost packets, and retransmits them. It also manages flow and congestion, making it suitable for web browsing, email, file transfers, and other applications where accuracy matters. UDP is connectionless and lightweight: it sends datagrams without handshaking, order guarantees, or retransmissions. This gives lower latency and less overhead, but applications must handle loss or ordering if needed. UDP is often used for streaming, gaming, VoIP, and DNS, where speed can matter more than perfect reliability. TCP prioritizes correctness; UDP prioritizes speed and simplicity for time-sensitive services.\"\nCount: TCP1 Transmission2 Control3 Protocol4 and5 UDP6 User7 Datagram8 Protocol9 are10 transport-layer11 protocols12. TCP13 is14 connection-oriented15 and16 reliable17 it18 establishes19 a20 connection21 ensures22 data23 arrives24 in25 order26 detects27 lost28 packets29 and30 retransmits31 them32. It33 also34 manages35 flow36 and37 congestion38 making39 it40 suitable41 for42 web43 browsing44 email45 file46 transfers47 and48 other49 applications50 where51 accuracy52 matters53. UDP54 is55 connectionless56 and57 lightweight58 it59 sends60 datagrams61 without62 handshaking63 order64 guarantees65 or66 retransmissions67. This68 gives69 lower70 latency71 and72 less73 overhead74 but75 applications76 must77 handle78 loss79 or80 ordering81 if82 needed83. UDP84 is85 often86 used87 for88 streaming89 gaming90 VoIP91 and92 DNS93 where94 speed95 can96 matter97 more98 than99 perfect100 reliability101. TCP102 prioritizes103 correctness104 UDP105 prioritizes106 speed107 and108 simplicity109 for110 time-sensitive111 services112. 112. Need 8. Add \"It is often chosen by real-time applications.\" after UDP often used? Need +8. \"It is often chosen by real-time applications.\" It1 is2 often3 chosen4 by5 real-time6 applications7. 7. Need 1. \"It is often chosen by many real-time applications.\" 8? It1 is2 often3 chosen4 by5 many6 real-time7 applications8. Add after streaming sentence? Count +8 =120. Let's insert:\nUDP is often used for streaming, gaming, VoIP, and DNS, where speed can matter more than perfect reliability. It is often chosen by many real-time applications. TCP prioritizes correctness; UDP prioritizes speed and simplicity for time-sensitive services.\nRecalc from UDP84: UDP84 is85 often86 used87 for88 streaming89 gaming90 VoIP91 and92 DNS93 where94 speed95 can96 matter97 more98 than99 perfect100 reliability101. It102 is103 often104 chosen105 by106 many107 real-time108 applications109. TCP110 prioritizes111 correctness112 UDP113 prioritizes114 speed115 and116 simplicity117 for118 time-sensitive119 services120. Great. Need hyphen transport-layer and connection-oriented etc counted one? In many counters yes. Need answer English about 120. We can output only text. Ensure no markdown? Fine. Maybe \"transport layer\" instead of transport-layer? If counter splits? We need be safe. User says about 120 words not exact. But if exact? Let's perhaps avoid hyphen ambiguity. Use \"transport layer\" two words? Then count +1? Original \"transport-layer\" one, \"connection-oriented\" one, \"connectionless\" one, \"real-time\" one, \"time-sensitive\" one. If hyphens split? Usually word count by spaces, hyphen one. Could not matter. We can adjust if need 120-ish. Use exact? Let's keep hyphen. Need maybe final text:\n\"TCP (Transmission Control Protocol) and UDP (User Datagram Protocol) are transport-layer protocols. TCP is connection-oriented and reliable: it establishes a connection, ensures data arrives in order, detects lost packets, and retransmits them. It also manages flow and congestion, making it suitable for web browsing, email, file transfers, and other applications where accuracy matters. UDP is connectionless and lightweight: it sends datagrams without handshaking, order guarantees, or retransmissions. This gives lower latency and less overhead, but applications must handle loss or ordering if needed. UDP is often used for streaming, gaming, VoIP, and DNS, where speed can matter more than perfect reliability. It is often chosen by many real-time applications. TCP prioritizes correctness; UDP prioritizes speed and simplicity for time-sensitive services.\"\n\nLet's recount by plain spaces: TCP (Transmission Control Protocol) -> words: TCP(1) (Transmission(2? punctuation? likely (Transmission as token? Hmm). Word count can be tricky. For prose, 120 words. We need answer in English. Fine. Could be 122 if counting parentheses? Let's not obsess. Ensure final about 120 words. The final sentence okay. No extra. Need final only. Final.\n",
+    "han_answer": 0,
+    "han_thinking": 0,
+    "other_scripts": {},
+    "tokens": 2650,
+    "tok_per_s": 69.4,
+    "examples_answer": [],
+    "examples_thinking": [],
+    "stop": "end_turn",
+    "headers": {},
+    "hangul_chars": 0,
+    "ok": true
+   },
+   {
+    "id": "en_photosynthesis",
+    "question": "Describe photosynthesis for a high-school student in one paragraph. Answer in English.",
+    "answer": "Photosynthesis is the process by which plants, algae, and some bacteria use sunlight, water, and carbon dioxide to make glucose, a sugar that stores energy, and oxygen as a by-product. It happens mainly in chloroplasts, where the green pigment chlorophyll captures light energy. This energy drives chemical reactions that convert carbon dioxide and water into glucose and oxygen, which is why photosynthesis helps provide food for living things and oxygen for animals to breathe.",
+    "thinking": "We need to answer user's simple request. Need produce final one paragraph English. Done.\n",
+    "han_answer": 0,
+    "han_thinking": 0,
+    "other_scripts": {},
+    "tokens": 114,
+    "tok_per_s": 49.6,
+    "examples_answer": [],
+    "examples_thinking": [],
+    "stop": "end_turn",
+    "headers": {},
+    "hangul_chars": 0,
+    "ok": true
+   }
+  ],
+  "code": [
+   {
+    "id": "code_fib",
+    "question": "Write a Python function fib(n) that returns the n-th Fibonacci number iteratively. Reply with only one code block.",
+    "answer": "```python\ndef fib(n):\n    a, b = 0, 1\n    for _ in range(n):\n        a, b = b, a + b\n    return a\n```",
+    "thinking": "We need answer user's request: \"Write a Python function fib(n) that returns the n-th Fibonacci number iteratively. Reply with only one code block.\" Need final only code block. Need decide indexing? Usually n-th Fibonacci could be 0-based or 1-based. Simple iterative. Maybe def fib(n): a,b=0,1; for _ in range(n): a,b=b,a+b; return a. This returns fib(0)=0, fib(1)=1. Could handle negative? Not required. Only one code block. Ensure no explanation.\n",
+    "han_answer": 0,
+    "han_thinking": 0,
+    "other_scripts": {},
+    "tokens": 163,
+    "tok_per_s": 72.8,
+    "examples_answer": [],
+    "examples_thinking": [],
+    "stop": "end_turn",
+    "headers": {},
+    "ok": true
+   },
+   {
+    "id": "code_wordcount",
+    "question": "파이썬으로 텍스트 파일의 단어 빈도를 세어 상위 10개를 출력하는 스크립트를 작성해줘. 주석은 한국어로 달아줘.",
+    "answer": "아래는 텍스트 파일에서 단어 빈도를 세고, 상위 10개를 출력하는 파이썬 스크립트입니다.  \n주석은 한국어로 작성했습니다.\n\n```python\n# 단어 빈도를 세는 파이썬 스크립트\n# 사용법:\n#   python word_count.py sample.txt\n# 또는 파일 이름이 없으면 기본값 sample.txt로 실행됩니다.\n\nimport re\nimport sys\nimport argparse\nfrom collections import Counter\n\n\ndef tokenize(text):\n    \"\"\"\n    텍스트에서 단어만 추출하는 함수입니다.\n    - 영문자, 숫자, 한글을 단어로 인식합니다.\n    - 모든 단어는 소문자로 변환합니다.\n    \"\"\"\n    # 한글, 영문, 숫자로 이루어진 단어를 추출합니다.\n    words = re.findall(r\"[가-힣a-zA-Z0-9]+\", text.lower())\n    return words\n\n\ndef count_words(text):\n    \"\"\"\n    텍스트를 단어로 나누고 단어 빈도를 계산하는 함수입니다.\n    \"\"\"\n    words = tokenize(text)\n    word_counter = Counter(words)\n    return word_counter\n\n\ndef get_top_10(word_counter):\n    \"\"\"\n    가장 많이 나온 단어 10개를 반환하는 함수입니다.\n    \"\"\"\n    # Counter의 most_common 메서드는 빈도가 높은 순서대로 반환합니다.\n    return word_counter.most_common(10)\n\n\ndef main():\n    # 커맨드라인 인자로 텍스트 파일 이름을 받기 위한 설정입니다.\n    parser = argparse.ArgumentParser(description=\"텍스트 파일의 단어 빈도를 세어 상위 10개를 출력합니다.\")\n    parser.add_argument(\n        \"filename\",\n        nargs=\"?\",\n        default=\"sample.txt\",\n        help=\"분석할 텍스트 파일 이름 (기본값: sample.txt)\",\n    )\n    args = parser.parse_args()\n\n    # 파일이 없으면 에러 메시지를 출력하고 종료합니다.\n    try:\n        with open(args.filename, \"r\", encoding=\"utf-8\") as file:\n            text = file.read()\n    except FileNotFoundError:\n        print(f\"파일을 찾을 수 없습니다: {args.filename}\")\n        sys.exit(1)\n\n    # 단어 빈도를 계산합니다.\n    word_counter = count_words(text)\n\n    # 상위 10개 단어를 가져옵니다.\n    top_10 = get_top_10(word_counter)\n\n    # 결과를 출력합니다.\n    if not top_10:\n        print(\"분석할 단어가 없습니다.\")\n        return\n\n    print(\"단어 빈도 상위 10개\")\n    print(\"-\" * 20)\n    for rank, (word, count) in enumerate(top_10, start=1):\n        print(f\"{rank:>2}. {word}: {count}회\")\n\n\nif __name__ == \"__main__\":\n    main()\n```\n\n실행 예시:\n\n```bash\npython word_count.py sample.txt\n```\n\n출력 예시:\n\n```text\n단어 빈도 상위 10개\n--------------------\n 1. python: 15회\n 2. file: 12회\n 3. word: 10회\n 4. text: 8회\n 5. count: 6회\n```",
+    "thinking": "We need answer user in Korean. Request: write Python script counting word frequencies in text file and output top 10, comments in Korean. Done. Need final with code. Could include script file example. Need consider punctuation, case-insensitive? likely helpful. Use Counter, re.findall. Need output top 10. Korean comments. Provide maybe save as word_count.py. Could mention usage: python script.txt filename.txt. Ensure robust encoding. Maybe script accepts filename argument or default sample.txt. Need maybe handle empty file. Include stopwords? Not requested. Maybe count only words using regex [\\w]+ (Unicode), lower. Output aligned. Korean comments.\n\nLet's craft final: code block with Korean comments. Also brief usage. Ensure comments are Korean. Maybe avoid overly long. Include if __name__ == '__main__'. Use argparse. Let's provide.\n",
+    "han_answer": 0,
+    "han_thinking": 0,
+    "other_scripts": {},
+    "tokens": 901,
+    "tok_per_s": 55.1,
+    "examples_answer": [],
+    "examples_thinking": [],
+    "stop": "end_turn",
+    "headers": {},
+    "ok": true
+   }
+  ],
+  "tool_call": {
+   "answer": "",
+   "calls": [
+    {
+     "type": "tool_use",
+     "id": "call_fb5992bc537f4b258b5820ea",
+     "name": "get_weather",
+     "input": {
+      "city": "서울"
+     }
+    }
+   ],
+   "ok": true,
+   "stop": "tool_use"
+  },
+  "tool_result_turn": {
+   "answer": "서울의 현재 날씨는 **맑음(맑은 날씨)** 입니다. 🌤️\n\n- **기온**: 3°C\n- **습도**: 41%\n\n날씨는 맑지만 기온이 다소 쌀쌀하니 외출 시 겉옷을 챙기시는 게 좋겠습니다.",
+   "han_answer": 0,
+   "han_thinking": 0,
+   "ok": true
+  },
+  "streaming": {
+   "answer": "『논어』의 핵심은 인과 예에 있다. 인은 사람을 사랑하고 존중하는 마음이요, 예는 그 마음을 알맞게 나타내는 규범이다. 공자는 학문과 수양, 효제와 덕, 군자의 모범, 덕치와 자기 성찰을 강조하며, 사람답게 사는 길이 올바른 인간관계와 사회 질서에 있다고 보았다.",
+   "han_answer": 0,
+   "han_thinking": 23,
+   "tokens": 3100,
+   "ok": true
+  },
+  "route": "messages"
+ },
+ "loraA": {
+  "english": [
+   {
+    "id": "en_tcp",
+    "question": "Explain the difference between TCP and UDP in about 120 words. Answer in English.",
+    "answer": "TCP and UDP are transport-layer protocols with different trade-offs. TCP is connection-oriented: it establishes a session via a three-way handshake, ensures reliable delivery, orders packets, retransmits lost data, controls flow and congestion, and provides a stable byte stream. This reliability adds overhead and latency, making TCP ideal for web browsing, email, file transfers, and remote shells. UDP is connectionless: it sends datagrams without setup and guarantees no delivery, ordering, or duplicate protection. It is faster and lighter, making it better for real-time or bursty traffic where occasional loss is acceptable, such as video streaming, gaming, DNS, and VoIP.",
+    "thinking": "We need to respond to user: \"Explain the difference between TCP and UDP in about 120 words. Answer in English.\" Simple. Need final about 120 words. Need maybe count. Draft:\n\"TCP (Transmission Control Protocol) and UDP (User Datagram Protocol) are transport-layer protocols with different trade-offs. TCP is connection-oriented: it establishes a session via a three-way handshake, ensures reliable delivery, orders packets, retransmits lost data, controls flow and congestion, and provides a stable byte stream. This reliability adds overhead and latency, making TCP ideal for web browsing, email, file transfers, and remote shells. UDP is connectionless: it sends datagrams without setup, guarantees no delivery, ordering, or duplicate protection. It is faster, lighter, and better for real-time or bursty communication where occasional loss is acceptable, such as video streaming, online gaming, DNS, and VoIP. Choose TCP when correctness matters; choose UDP when speed matters.\" Count? TCP1? Let's count rough: TCP(1) (2) UDP(3) are(4) transport-layer(5) protocols(6) with(7) different(8) trade-offs(9). TCP(10) is(11) connection-oriented(12): it(13) establishes(14) a(15) session(16) via(17) a(18) three-way(19) handshake(20), ensures(21) reliable(22) delivery(23), orders(24) packets(25), retransmits(26) lost(27) data(28), controls(29) flow(30) and(31) congestion(32), and(33) provides(34) a(35) stable(36) byte(37) stream(38). This(39) reliability(40) adds(41) overhead(42) and(43) latency(44), making(45) TCP(46) ideal(47) for(48) web(49) browsing(50), email(51), file(52) transfers(53), and(54) remote(55) shells(56). UDP(57) is(58) connectionless(59): it(60) sends(61) datagrams(62) without(63) setup(64), guarantees(65) no(66) delivery(67), ordering(68), or(69) duplicate(70) protection(71). It(72) is(73) faster(74), lighter(75), and(76) better(77) for(78) real-time(79) or(80) bursty(81) communication(82) where(83) occasional(84) loss(85) is(86) acceptable(87), such(88) as(89) video(90) streaming(91), online(92) gaming(93), DNS(94), and(95) VoIP(96). Choose(97) TCP(98) when(99) correctness(100) matters(101); choose(102) UDP(103) when(104) speed(105) matters(106). Need about 120, 106 okay but maybe about 120 closer. Add examples maybe \"especially when latency must remain low.\" Count 106, add: \"especially when latency must remain low.\" = 5 => 111. Need about 120 maybe add: \"Both can run over IP.\" 5 =116. Fine. Need maybe 120. Full final 116? Ensure no hyphen splitting issue? Count likely acceptable.\n",
+    "han_answer": 0,
+    "han_thinking": 0,
+    "other_scripts": {},
+    "tokens": 992,
+    "tok_per_s": 75.6,
+    "examples_answer": [],
+    "examples_thinking": [],
+    "stop": "end_turn",
+    "headers": {},
+    "hangul_chars": 0,
+    "ok": true
+   },
+   {
+    "id": "en_photosynthesis",
+    "question": "Describe photosynthesis for a high-school student in one paragraph. Answer in English.",
+    "answer": "Photosynthesis is the process plants, algae, and some bacteria use to make food. They absorb sunlight with chlorophyll, take in carbon dioxide from the air, and use water from the soil to produce glucose, a sugar that stores energy. During this process, oxygen is released into the atmosphere as a by-product. This reaction is important because it helps energy flow through ecosystems and provides much of the oxygen living things need to breathe.",
+    "thinking": "We need to respond to user: \"Describe photosynthesis for a high-school student in one paragraph. Answer in English. Need final one paragraph English.\n",
+    "han_answer": 0,
+    "han_thinking": 0,
+    "other_scripts": {},
+    "tokens": 121,
+    "tok_per_s": 57.0,
+    "examples_answer": [],
+    "examples_thinking": [],
+    "stop": "end_turn",
+    "headers": {},
+    "hangul_chars": 0,
+    "ok": true
+   }
+  ],
+  "code": [
+   {
+    "id": "code_fib",
+    "question": "Write a Python function fib(n) that returns the n-th Fibonacci number iteratively. Reply with only one code block.",
+    "answer": "```python\ndef fib(n):\n    a, b = 0, 1\n    for _ in range(n):\n        a, b = b, a + b\n    return a\n```",
+    "thinking": "We need answer user's request: \"Write a Python function fib(n) that returns the n-th Fibonacci number iteratively. Reply with only one code block.\" Need produce only code block, no prose. Need consider definition: n-th Fibonacci likely fib(0)=0, fib(1)=1 or maybe fib(1)=1, fib(2)=1. Function fib(n). Could implement for non-negative integer. Need only one code block. Ensure iterative. Maybe handle negative? Not specified. Could include simple.\n\nNeed final only code block. Use Python. Maybe:\ndef fib(n):\n    a, b = 0, 1\n    for _ in range(n):\n        a, b = b, a + b\n    return a\n\nThis returns fib(0)=0, fib(1)=1. Good.\n\nEnsure only code block. final:\n```python\ndef fib(n):\n    a, b = 0, 1\n    for _ in range(n):\n        a, b = b, a + b\n    return a\n```\n",
+    "han_answer": 0,
+    "han_thinking": 0,
+    "other_scripts": {},
+    "tokens": 272,
+    "tok_per_s": 72.2,
+    "examples_answer": [],
+    "examples_thinking": [],
+    "stop": "end_turn",
+    "headers": {},
+    "ok": true
+   },
+   {
+    "id": "code_wordcount",
+    "question": "파이썬으로 텍스트 파일의 단어 빈도를 세어 상위 10개를 출력하는 스크립트를 작성해줘. 주석은 한국어로 달아줘.",
+    "answer": "아래는 텍스트 파일에서 단어 빈도를 세어 상위 10개를 출력하는 Python 스크립트입니다.  \n주석은 한국어로 작성되어 있습니다.\n\n```python\n#!/usr/bin/env python3\n# -*- coding: utf-8 -*-\n\n# 텍스트 파일의 단어 빈도를 세어 상위 10개를 출력하는 스크립트\n\nimport sys\nimport re\nfrom collections import Counter\nfrom pathlib import Path\n\n\ndef extract_words(text):\n    \"\"\"\n    텍스트에서 단어만 추출하는 함수입니다.\n    영문 알파벳, 숫자, 한글만 단어로 인식합니다.\n    \"\"\"\n    # 단어는 영문자, 숫자, 한글로 구성되었다고 가정\n    # 예: \"hello, world! 안녕?\" -> \"hello\", \"world\", \"안녕\"\n    words = re.findall(r\"[A-Za-z0-9가-힣]+\", text)\n\n    # 대소문자 차이를 없애기 위해 모두 소문자로 변환합니다.\n    return [word.lower() for word in words]\n\n\ndef count_top_words(text, top_n=10):\n    \"\"\"\n    텍스트에서 단어 빈도를 세고, 가장 많이 나온 단어 top_n개를 반환합니다.\n    \"\"\"\n    words = extract_words(text)\n    counter = Counter(words)\n\n    # 빈도수 순으로 상위 n개 반환\n    return counter.most_common(top_n)\n\n\ndef main():\n    \"\"\"\n    프로그램의 시작점입니다.\n    파일 경로를 입력받아 단어 빈도 상위 10개를 출력합니다.\n    \"\"\"\n    # 파일 경로가 입력되지 않으면 사용법을 알려줍니다.\n    if len(sys.argv) != 2:\n        print(f\"사용법: python {Path(__file__).name} <텍스트 파일 경로>\")\n        print(\"예시: python word_frequency.py sample.txt\")\n        return\n\n    # 명령줄에서 전달받은 파일 경로\n    file_path = Path(sys.argv[1])\n\n    try:\n        # UTF-8 인코딩으로 텍스트 파일을 읽습니다.\n        text = file_path.read_text(encoding=\"utf-8\")\n\n    except FileNotFoundError:\n        # 파일이 존재하지 않는 경우\n        print(f\"파일을 찾을 수 없습니다: {file_path}\")\n        return\n\n    except PermissionError:\n        # 읽기 권한이 없는 경우\n        print(f\"파일을 읽을 권한이 없습니다: {file_path}\")\n        return\n\n    except Exception as e:\n        # 그 외 오류 처리\n        print(f\"파일 읽기 중 오류가 발생했습니다: {e}\")\n        return\n\n    # 단어 빈도 상위 10개를 계산합니다.\n    top_words = count_top_words(text, top_n=10)\n\n    # 결과가 없으면 알림\n    if not top_words:\n        print(\"추출된 단어가 없습니다.\")\n        return\n\n    # 결과 출력\n    print(\"단어 빈도 상위 10개\")\n    print(\"-\" * 30)\n\n    # 순위별로 단어를 출력합니다.\n    for rank, (word, count) in enumerate(top_words, start=1):\n        print(f\"{rank:>2}. {word:<20} {count:>5}\")\n\n\n# 이 파일이 직접 실행될 때만 main 함수가 실행되도록 합니다.\nif __name__ == \"__main__\":\n    main()\n```\n\n실행 예시:\n\n```bash\npython word_frequency.py sample.txt\n```\n\n출력 예시:\n\n```text\n단어 빈도 상위 10개\n------------------------------\n 1. the                   120\n 2. and                    95\n 3. hello                  42\n 4. 세계                   18\n 5. 파이썬                 15\n ...\n```",
+    "thinking": "We need answer in Korean. User requests: \"파이썬으로 텍스트 파일의 단어 빈도를 세어 상위 10개를 출력하는 스크립트를 작성해줘. 주석은 한국어로 달아줘.\" Need provide Python script with Korean comments. Need likely include usage. Final answer with code only maybe explanation. Ensure Korean comments. Could include regex to tokenize words, count, top 10. Maybe handle punctuation, lowercase, Korean? They ask word frequency. Could support English and Korean? \"단어 빈도\" maybe general. Need robust: read UTF-8 text file, extract words. If Korean words, spaces and punctuation? Could tokenize by Unicode letters/digits? For top 10. Could use collections.Counter, re.findall(r\"[0-9A-Za-z가-힣]+\", text) to include Korean. Lowercase. Output formatted. Maybe command-line argument sys.argv. Need Korean comments. Ensure script runnable. Include if __name__ == '__main__'.\n\nLet's craft final: Provide code block. Maybe mention 저장 실행. Need likely only script. Could include shebang? Not necessary. Use pathlib. Comments in Korean.\n\nPotential code:\n\n#!/usr/bin/env python3\n# -*- coding: utf-8 -*-\n\"\"\"\n텍스트 파일에서 단어를 추출해 빈도 상위 10개를 출력하는 스크립트\n\"\"\"\nimport sys\nimport re\nfrom collections import Counter\nfrom pathlib import Path\n\ndef extract_words(text):\n    # 영문 알파벳, 숫자, 한글 음절만 단어처럼 추출하고 소문자로 변환\n    words = re.findall(r\"[A-Za-z0-9가-힣]+\", text)\n    return [word.lower() for word in words]\n\ndef count_top_words(text, top_n=10):\n    words = extract_words(text)\n    counter = Counter(words)\n    return counter.most_common(top_n)\n\ndef main():\n    if len(sys.argv) != 2:\n       print(f\"사용법: python {Path(__file__).name} <텍스트 파일 경로>\")\n       return\n    file_path = Path(sys.argv[1])\n    try:\n       text = file_path.read_text(encoding=\"utf-8\")\n    except FileNotFoundError:\n       print(\"파일을 찾을 수 없습니다.\"); return\n    except Exception as e:\n       print(\"파일 읽기 오류:\", e); return\n    top_words = count_top_words(text)\n    print(\"단어 빈도 상위 10개\")\n    print(\"-\" * 30)\n    if not top_words:\n       print(\"추출된 단어가 없습니다.\")\n       return\n    for rank, (word, count) in enumerate(top_words, 1):\n       print(f\"{rank:>2}. {word:<20} {count}\")\n\nif __name__ == \"__main__\":\n   main()\n\nNeed Korean comments. Fine.\n\nCould mention 실행 예시. Ensure no problem with Windows console encoding? It's UTF-8. Maybe include encoding error handling. Good.\n\nNeed final answer: likely with script. Could add \"실행 방법\".\n\n Ensure final concise.\n",
+    "han_answer": 0,
+    "han_thinking": 0,
+    "other_scripts": {},
+    "tokens": 1512,
+    "tok_per_s": 57.5,
+    "examples_answer": [],
+    "examples_thinking": [],
+    "stop": "end_turn",
+    "headers": {},
+    "ok": true
+   }
+  ],
+  "tool_call": {
+   "answer": "",
+   "calls": [
+    {
+     "type": "tool_use",
+     "id": "call_197445ab0fe649a4a9427eca",
+     "name": "get_weather",
+     "input": {
+      "city": "서울"
+     }
+    }
+   ],
+   "ok": true,
+   "stop": "tool_use"
+  },
+  "tool_result_turn": {
+   "answer": "서울의 현재 날씨입니다:\n\n- ☀️ 날씨: **맑음**\n- 🌡️ 기온: **3°C**\n- 💧 습도: **41%**",
+   "han_answer": 0,
+   "han_thinking": 0,
+   "ok": true
+  },
+  "streaming": {
+   "answer": "논어의 핵심은 인(仁)이다. 인은 사람을 사랑하는 마음이며, 충서로 충은 성실함, 서는 남에게 싫은 것을 하지 않음이다. 공자는 인이 예로 절제되어야 군자의 인격으로 완성된다고 보았다. 효제충신과 수기치인을 근본으로 삼아 가정과 국가에서 질서를 세우고, 덕과 정명으로 백성을 교화해야 한다고 했다. 배우고 실천하며 중용을 추구하는 것이 도를 이루는 길이다.",
+   "han_answer": 1,
+   "han_thinking": 26,
+   "tokens": 3128,
+   "ok": true
+  },
+  "route": "messages"
+ }
+}
