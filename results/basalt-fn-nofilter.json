@@ -1,0 +1,284 @@
+{
+ "summary": {
+  "label": "basalt-fn-nofilter",
+  "route": "messages",
+  "extra": {},
+  "han": 29,
+  "other_scripts": {},
+  "tokens": 11545,
+  "tok_per_s": 55.4
+ },
+ "questions": [
+  {
+   "id": "silhak",
+   "question": "조선 후기 실학 사상의 특징을 400자 정도로 설명해줘",
+   "answer": "조선 후기 실학은 주자학의 공리공론과 형식적 의리론을 비판하며 현실 문제를 실증적으로 해결하려는 사상입니다. 유형원은 토지균제와 농정, 정약용은 행정·법제 개혁을 통해 백성 중심의 제도 운영을 강조했습니다. 이규경·박제가 등은 청의 문물과 과학기술, 상공업 진흥을 수용해 부국강병과 민생 안정을 도모했습니다. 또한 고증학의 태도를 빌려 문헌과 사실을 근거로 삼아 제도와 문물을 비판적으로 검토했습니다. 따라서 실학은 봉건적 모순을 인식하면서도 왕조 내부에서 합리적 개혁과 근대적 전환의 가능성을 열었습니다.",
+   "thinking": "We need answer in Korean. User asks: \"조선 후기 실학 사상의 특징을 400 자 정도로 설명해줘\" Need explain features of late Joseon Silhak around 400 characters. Need final concise around 400 Korean chars. Need maybe count. Draft:\n\"조선 후기 실학은 주자학의 공리공론을 비판하며 현실 문제 해결과 실용적 학문을 중시한 사조입니다. 농법·세제·수리·토지 제도의 개혁을 통해 백성의 삶을 개선하려 했고, 북학파는 청의 선진 문물과 기술을 수용하여 상공업 진흥과 실물 경제를 강조했습니다. 동시에 고증학처럼 문헌과 고증을 중시하며 성리학의 관념적 해석을 넘어 사실과 경험을 바탕으로 제도를 설계했습니다. 결국 실학은 봉건적 모순을 비판하면서도 왕조 체제 내부에서 부국강병과 민생 안정을 이루려 한 근대 전환기적 개혁 사상이었습니다.\"\nCount? Need approx 400 자? Korean char count maybe including spaces? Let's estimate. Sentence 1: \"조선 후기 실학은 주자학의 공리공론을 비판하며 현실 문제 해결과 실용적 학문을 중시한 사조입니다.\" Count? Let's do manually or approximate. Better target 380-420. Need maybe exact 400? Could say around 400. Let's count carefully maybe use char count mental.\nI can construct with spaces counted? Usually Korean \"자\" may include spaces? Could mean characters. Need 400 자. Let's count with spaces? Maybe aim 380-420 including spaces? Let's count.\nText:\n조선 후기 실학은 주자학의 공리공론을 비판하며 현실 문제 해결과 실용적 학문을 중시한 사조입니다. 농법·세제·수리·토지 제도의 개혁을 통해 백성의 삶을 개선하려 했고, 북학파는 청의 선진 문물과 기술을 수용하여 상공업 진흥과 실물 경제를 강조했습니다. 동시에 고증학처럼 문헌과 고증을 중시하며 성리학의 관념적 해석을 넘어 사실과 경험을 바탕으로 제도를 설계했습니다. 결국 실학은 봉건적 모순을 비판하면서도 왕조 체제 내부에서 부국강병과 민생 안정을 이루려 한 근대 전환기적 개혁 사상이었습니다.\nLet's count using maybe grouping. Need accurate. Could do manual. Korean char count including spaces. Let's enumerate with indices? Alternative make around 350 and final note? But user requested 400 자. Let's count.\nI'll copy into analysis and count manually carefully. We can use a systematic method: count characters per segment. But need exact-ish. Let's do with spaces? I'll count each Unicode char? Korean characters each 1. Include punctuation spaces. Let's segment.\nS1: \"조선 후기 실학은 주자학의 공리공론을 비판하며 현실 문제 해결과 실용적 학문을 중시한 사조입니다.\"\nWords:\n조선(2) space1=3\n후기(2) space=6\n실학은(3) space=10\n주자학의(4) space=15? Wait after space? Let's do cumulative:\nStart 0\n조선 2 ->2\nspace 1 ->3\n후기 2 ->5\nspace ->6\n실학은 3 ->9\nspace ->10\n주자학의 4 ->14\nspace ->15\n공리공론을 5 ->20\nspace ->21\n비판하며 4 ->25\nspace ->26\n현실 2 ->28\nspace ->29\n문제 2 ->31\nspace ->32\n해결과 3 ->35\nspace ->36\n실용적 3 ->39\nspace ->40\n학문을 3 ->43\nspace ->44\n중시한 3 ->47\nspace ->48\n사조입니다. 6? 사 조 입 니 다 . =5? Actually \"사조입니다\" 5 + period 1 =6. Add ->54. So S1 54.\nS2: \" 농법·세제·수리·토지 제도의 개혁을 통해 백성의 삶을 개선하려 했고, 북학파는 청의 선진 문물과 기술을 수용하여 상공업 진흥과 실물 경제를 강조했습니다.\"\nThere is leading space before 농법? In original between sentences: after period space. We included period in S1? Yes S1 period counted, then S2 leading space if part? In full text, S1 ends with period, then space, then S2. My S2 begins with space. Let's count S2 from space? We'll count full.\nAfter S1 54, space ->55? Wait S1 ended period no trailing space? In full, space between sentences. I counted period at S1 end but not space. Let's set count 55 after space.\nSegment S2 after space:\n농법·세제·수리·토지 제도의 개혁을 통해 백성의 삶을 개선하려 했고, 북학파는 청의 선진 문물과 기술을 수용하여 상공업 진흥과 실물 경제를 강조했습니다.\nCount:\n농법 2 ->2\n·1 ->3\n세제 2 ->5\n·1 ->6\n수리 2 ->8\n·1 ->9\n토지 2 ->11\nspace ->12\n제도의 3 ->15\nspace ->16\n개혁을 3 ->19\nspace ->20\n통해 2 ->22\nspace ->23\n백성의 3 ->26\nspace ->27\n삶을 2 ->29\nspace ->30\n개선하려 4 ->34\nspace ->35\n했고, 4? 했 고 , =3? Actually \"했고,\" =3. Add ->38\nspace ->39\n북학파는 4 ->43\nspace ->44\n청의 2 ->46\nspace ->47\n선진 2 ->49\nspace ->50\n문물과 3 ->53\nspace ->54\n기술을 3 ->57\nspace ->58\n수용하여 4 ->62\nspace ->63\n상공업 3 ->66\nspace ->67\n진흥과 3 ->70\nspace ->71\n실물 2 ->73\nspace ->74\n경제를 3 ->77\nspace ->78\n강조했습니다. Count: 강1조2했3습4니5다6.7 =7. Add ->85.\nTotal after S2 = 55+85? Wait 54+space=55, +85=140.\nS3: \" 동시에 고증학처럼 문헌과 고증을 중시하며 성리학의 관념적 해석을 넘어 사실과 경험을 바탕으로 제도를 설계했습니다.\"\nLeading space after period counted? After S2 period, full text has space. Add space ->141.\n동시에 3 ->3\nspace ->4\n고증학처럼 5? 고증학처럼 = 고1증2학3처4럼5 ->9\nspace ->10\n문헌과 3 ->13\nspace ->14\n고증을 3 ->17\nspace ->18\n중시하며 4 ->22\nspace ->23\n성리학의 4 ->27\nspace ->28\n관념적 3 ->31\nspace ->32\n해석을 3 ->35\nspace ->36\n넘어 2 ->38\nspace ->39\n사실과 3 ->42\nspace ->43\n경험을 3 ->46\nspace ->47\n바탕으로 4? 바1탕2으3로4 ->51\nspace ->52\n제도를 3 ->55\nspace ->56\n설계했습니다. 6? 설1계2했3습4니5다6.7? Wait \"설계했습니다.\" 설계했습니다 (5? 설1계2했3습4니5다5) period 1 =>6. Actually 설계했습니다: 설1계2했3습4니5다5. period =6. Add ->62.\nTotal after S3 =141+62=203.\nS4: \" 결국 실학은 봉건적 모순을 비판하면서도 왕조 체제 내부에서 부국강병과 민생 안정을 이루려 한 근대 전환기적 개혁 사상이었습니다.\"\nleading space ->204.\n결국 2 ->206? Wait count segment from after space. Let's do cumulative maybe easier: current 204 after leading space? Let's add S4 chars excluding leading? Current before S4 leading space = 203. Add space =204.\nNow add:\n결국 2 ->206\nspace ->207\n실학은 3 ->210\nspace ->211\n봉건적 3 ->214\nspace ->215\n모순을 3 ->218\nspace ->219\n비판하면서도 6? 비1판2하3면4서5도6 ->225\nspace ->226\n왕조 2 ->228\nspace ->229\n체제 2 ->231\nspace ->232\n내부에서 4? 내1부2에3서4 ->236\nspace ->237\n부국강병과 5? 부1국2강3병4과5 ->242\nspace ->243\n민생 2 ->245\nspace ->246\n안정을 3 ->249\nspace ->250\n이루려 3? 이1루2려3 ->253\nspace ->254\n한 1 ->255\nspace ->256\n근대 2 ->258\nspace ->259\n전환기적 4? 전1환2기3적4 ->263\nspace ->264\n개혁 2 ->266\nspace ->267\n사상이었습니다. 8? 사1상2이3었4습5니5? Wait \"사상이었습니다\": 사1상2이3었4? Let's count: 사1 상2 이3 었4? Actually 였? Korean letters count by syllable: 사(1) 상(2) 이(3) 었(4) 습(5) 니(6) 다(7). Period 8. Add ->275.\nTotal =275 chars including spaces? That's far less than 400. Need 400 자. I counted too little. Need around 400. Need add content ~125 chars. User asked \"400 자 정도로\" likely 400 characters including spaces. Need produce ~400 char text. Let's target 380-420 including spaces. Need add more: mention 유형, 연암, 다산, 청나라 문물, 토지균제, 과학기술, 상공업, 고증학, 개항기? But don't overdo. Need around 400. Let's write about 400 and count. Need careful. Could produce 4-5 sentences. Need count maybe using manual. Need likely acceptable if around. Could mention \"400자\" not exact. But should try.\n\nLet's construct target. Need Korean. Potential text:\n\"조선 후기 실학은 주자학의 공리공론과 형식적 의리론을 비판하며 현실 문제를 실증적으로 해결하려는 사상입니다. 유형원은 토지균제와 농정, 위백규는 지방제도, 정약용은 행정과 법제 개혁을 통해 백성 중심의 제도 운영을 강조했습니다. 이규경·박제가 등은 청의 문물과 과학기술, 상공업 진흥을 수용해 부국강병과 민생 안정을 도모했습니다. 또한 고증학의 태도를 빌려 문헌과 사실을 근거로 삼아 제도와 문물을 비판적으로 검토했습니다. 따라서 실학은 봉건적 모순을 인식하면서도 왕조 내부에서 합리적 개혁과 근대적 전환의 가능성을 열었습니다.\"\nCount? Need count. Let's count. We'll include spaces. Text with maybe spaces.\nS1: \"조선 후기 실학은 주자학의 공리공론과 형식적 의리론을 비판하며 현실 문제를 실증적으로 해결하려는 사상입니다. \"\nCount S1 without trailing space? Let's count.\n조선 2, sp3, 후기 2=5, sp6, 실학은3=9, sp10, 주자학의4=14, sp15, 공리공론과5=20, sp21, 형식적3=24, sp25, 의리론을4? 의1리2론3을4 ->29, sp30, 비판하며4=34, sp35, 현실2=37, sp38, 문제를3=41, sp42, 실증적으로5? 실1증2적3으4로5 ->47, sp48, 해결하려는5? 해1결2하3려4는5 ->53, sp54, 사상입니다.6\n\nI have thought about this long enough; time to give my answer.\n",
+   "scripts": {},
+   "tokens": 3177,
+   "tok_per_s": 56.7,
+   "info": {
+    "status": 200,
+    "wall": 56.36508512496948,
+    "headers": {},
+    "stop_reason": "end_turn",
+    "timings": {
+     "cache_n": 0,
+     "prompt_n": 69,
+     "prompt_ms": 481.5,
+     "prompt_per_token_ms": 6.978,
+     "prompt_per_second": 143.3,
+     "predicted_n": 3177,
+     "predicted_ms": 55735.8,
+     "predicted_per_token_ms": 17.643,
+     "predicted_per_second": 56.7,
+     "draft_n": 148,
+     "draft_n_accepted": 136
+    }
+   }
+  },
+  {
+   "id": "semicon",
+   "question": "반도체 8대 공정을 간단히 요약해줘",
+   "answer": "반도체 **웨이퍼 제조 공정**에서 말하는 8대 공정을 간단히 요약하면 보통 다음과 같습니다.\n\n| 공정 | 핵심 내용 |\n|---|---|\n| 1. 산화(Oxidation) | 웨이퍼 표면에 **SiO₂ 절연막**을 형성해 보호·절연·게이트막 역할 |\n| 2. 리소그래피/포토(Photolithography) | 감광막, 노광, 현상을 이용해 **회로 패턴 전사** |\n| 3. 식각(Etching) | 노광 패턴 기준으로 원치 않는 부분을 화학적/물리적으로 제거 |\n| 4. 증착(Deposition) | CVD, PVD, ALD 등으로 **박막 형성** |\n| 5. 이온주입(Ion Implantation) | 불순물 도핑으로 **반도체 전기적 특성 조절** |\n| 6. CMP(Chemical Mechanical Polishing) | 웨이퍼 표면을 **평탄화**해 후속 공정의 정확도 확보 |\n| 7. 세정(Cleaning) | 파티클, 금속, 유기물 등 오염물질 제거로 불량 방지 |\n| 8. 검사/계측(Inspection & Metrology) | 두께, 패턴 크기, 결함, 수율 등을 측정·관리 |\n\n간단히 흐름은:  \n**산화 → 패턴 형성(포토) → 식각/증착/이온주입 → 평탄화(CMP) → 세정 → 검사**입니다.  \n최종 **패키징·테스트**는 보통 웨이퍼 제조 후의 **후공정**으로 구분합니다.",
+   "thinking": "We need answer user in Korean. They ask: \"반도체 8대 공정을 간단히 요약해줘\" (Summarize the eight major semiconductor processes briefly). Need think. Need likely mention 8 major steps. In semiconductor fab, often wafer process: 1. Oxidation, 2. Photolithography, 3. Etching, 4. Ion Implantation, 5. Deposition/CVD, 6. CMP, 7. Cleaning? 8. Metalization? Or 8 major processes could be: design, wafer manufacturing, photomask, wafer fabrication, testing, packaging? Need decide. User says 반도체 8대 공정. Korean context: often \"반도체 8대 공정\" may refer to wafer manufacturing process? Let's recall. In semiconductor manufacturing there are many process groups. In Korea, \"반도체 제조 8대 공정\" could be: (1) 산화 공정 Oxidation, (2) 포토 리소그래피 Photolithography, (3) 식각 Etching, (4) 이온 주입 Ion implantation, (5) 증착 Deposition (CVD/PVD), (6) 화학적 기계적 연마 CMP, (7) 세정 Cleaning, (8) 금속 배선/검사? Hmm.\n\nMaybe \"반도체 8대 공정\" often listed: 산화, 포토, 식각, 증착, 이온주입, CMP, 검사, 세정. Or \"반도체 8대 핵심 공정\" maybe: 1. Oxidation, 2. Lithography, 3. Etch, 4. Deposition, 5. Ion implantation, 6. CMP, 7. Cleaning, 8. Inspection/Metrology. Let's answer with caveat depending source; keep concise. User asks simple summary, likely wants list and brief explanation.\n\nNeed final Korean. Include \"보통\" and maybe order. Could structure:\n1 산화: Wafer 표면에 SiO2 막 형성 (절연/보호/게이트막)\n2 포토(패터닝): 감광액 도포 -> 노광 -> 현상 -> 패턴 형성\n3 식각: 노광된 부분만 제거해 물리적/화학적 패턴\n4 증착(CVD/PVD): 절연/금속/반도체 박막 증착\n5 이온주입: 불순물 투입해 전기적 특성/도핑 형성\n6 CMP: 표면을 평탄화해 후속 패턴 정확도 확보\n7 세정: 파티클/금속/유기물 제거로 불량 방지\n8 검사/계측: CD/두께/결함 측정 및 수율/불량 관리 (or 금속배선? If 8대 공정 includes metallization instead of inspection). Need maybe mention if \"제조 라인 기준으로 검사/계측을 빼고 금속화/배선을 넣기도 한다\". But user asks simply. Could include both variants? Keep not too confusing. Maybe say \"회사·자료에 따라 분류가 조금 달라\" and then list common classification: 산화, 리소그래피, 식각, 증착, 이온주입, CMP, 세정, 검사/계측. That's safe. But is metallization one of 8? Many fab processes: oxidation, deposition, photolithography, etching, CMP, implantation, metallization, wafer test. Actually packaging/test outside wafer. If \"반도체 8대 공정\" in fab, maybe metal deposition/patterning as one of 8, not inspection. Let's search memory from common Korean educational sites: \"반도체 공정 8대 공정\" maybe: 산화공정, 포토공정, 식각공정, 증착공정, 이온주입공정, CMP공정, 세정공정, 검사공정. I'd go with this. But to cover metallization, can note: \"일부 자료에서는 세정/검사 대신 금속화(배선) 공정으로 분류\". User wants simple summary, not caveat maybe okay. But to satisfy, maybe include \"핵심 8\" as above and optional note. Could include table. Need be concise but enough. Korean. Ensure not overdo.\n\nDouble-check no need external data. Use Korean terms. Let's craft:\n\"반도체 제조(웨이퍼)에서 말하는 8대 공정은 보통 다음과 같습니다.\"\n1 산화 Oxidation: Si 표면을 열산화로 SiO2 절연막/게이트막 형성.\n2 리소그래피 Photolithography: 감광막+노광+현상으로 패턴 전사.\n3 식각 Etching: 감광막 패턴 기준으로 박막 선택 제거.\n4 증착 Deposition CVD/PVD/ALD: 박막 형성.\n5 이온주입 Ion Implantation: 도핑으로 전기적 성질 제어.\n6 CMP Chemical Mechanical Polishing: 평탄화.\n7 세정 Cleaning: 오염물질 제거.\n8 검사·계측 Inspection/Metrology: 두께/CD/결함 측정, 수율 관리.\n\nAdd simple flow: \"산화→포토→식각/증착/이온주입 반복→CMP→세정→검사\". Mention packaging/test separately? Maybe \"웨이퍼 제조 기준이며, 최종 패키지/테스트는 보통 별개의 후공정.\" Good.\n",
+   "scripts": {},
+   "tokens": 1498,
+   "tok_per_s": 48.6,
+   "info": {
+    "status": 200,
+    "wall": 31.2895028591156,
+    "headers": {},
+    "stop_reason": "end_turn",
+    "timings": {
+     "cache_n": 0,
+     "prompt_n": 64,
+     "prompt_ms": 462.8,
+     "prompt_per_token_ms": 7.231,
+     "prompt_per_second": 138.3,
+     "predicted_n": 1498,
+     "predicted_ms": 30822.0,
+     "predicted_per_token_ms": 20.575,
+     "predicted_per_second": 48.6,
+     "draft_n": 1291,
+     "draft_n_accepted": 831
+    }
+   }
+  },
+  {
+   "id": "analects",
+   "question": "논어의 핵심 사상을 한국어로 300자 정도로 설명해줘",
+   "answer": "논어의 핵심 사상은 인(仁)과 예(禮)다. 인은 사람을 사랑하는 근본 정신이며, 효제와 충서를 통해 가정에서 공동체로 확장된다. 예는 그 마음을 사회적 질서와 행동으로 나타내는 기준이다. 군자는 도리를 좇고 자기 수양과 학문을 게을리하지 않으며, 백성을 교화하고 나라를 다스리는 데는 덕치와 정명(正名)이 중요하다고 본다. 결국 논어는 인간다운 삶의 도리와 실천의 철학이다. 또한 군자와 소인의 차이는 사익이 아니라 공의에 있으며, 꾸준한 학습과 실천이 사람을 완성하는 길로 제시된다. 덕치와 예로 조화를 이룬다.",
+   "thinking": "We need answer in Korean. User asks: \"논어의 핵심 사상을 한국어로 300자 정도로 설명해줘\" Means explain core ideas of Analects in Korean around 300 characters. Need likely concise ~300 Korean characters. Need count? Korean char count maybe including spaces? Need around 300 자. Draft:\n\"논어의 핵심은 인(仁)이다. 인은 사람을 사랑하는 마음으로, 효제에서 출발해 예(禮)로 드러난다. 군자는 도를 좇고 이익보다义를 중히 여기며, 학문을 통해 스스로를 다듬는다. 효제·충서는 가족 사랑에서 출발하지만 천하의 화평으로 확장되며, 정치 역시 덕치와 백성을 위한 교화가 근본이라고 본다.\"\nNeed maybe 150? Need 300자. Let's count roughly. Korean char count maybe spaces? Let's count precisely maybe using mental. I can craft ~280 chars. Need count if possible. Let's count with code mentally? Use analysis maybe count manually. But not actual code. Need 300 자 roughly. We can provide exactly ~300. Draft:\n\"논어의 핵심은 인(仁)이다. 인은 타인을 배려하고 사랑하는 마음으로, 부모와 형제에 대한 효제에서 시작되어 예(禮)로 드러난다. 군자는 이익보다 도리를 중시하며 학문과 수양으로 인격과 사회를 바꾼다. 정치 역시 권력이 아니라 덕과 교화로 백성을 이끄는 것을 근본으로 삼는다.\" Count.\nLet's count chars including spaces. I'll count by segments:\n\"논어의 핵심은 인(仁)이다. 인은 타인을 배려하고 사랑하는 마음으로, 부모와 형제에 대한 효제에서 시작되어 예(禮)로 드러난다. 군자는 이익보다 도리를 중시하며 학문과 수양으로 인격과 사회를 바꾼다. 정치 역시 권력이 아니라 덕과 교화로 백성을 이끄는 것을 근본으로 삼는다.\"\nLet's count Korean syllables/letters/punct/spaces? Usually 자 includes spaces? Need maybe 300자 (with spaces?). Let's count characters:\nSentence1: 논어(2)+의(1)=3? Let's count with spaces. Better do token:\n\"논어의\" 3? Korean char count: 논(1)어(2)의(3) space(4) 핵심은: 핵5 심6 은7 space8 인9 (10? paren)仁11 )12 이13 다14 .15 space16 인17 은18 space19 타20인21을22 space23 배24려25하26고27 space28 사29랑30하31는32 space33 마34음35으36로37,38 space39 부40모41와42 space43 형44제45에46 space47 대48한49 space50 효51제52에53서54 space55 시56작57되58어59 space60 예61(62禮63)64로65 space66 드67러68난69다70.71 space72 군73자74는75 space76 이77익78보79다80 space81 도82리83를84 space85 중86시87하88며89 space90 학91문92과93 space94 수95양96으97로98 space99 인100격101과102 space103 사104회105를106 space107 바108꾼109다110.111 space112 정113치114 space115 역116시117 space118 권119력120이121 space122 아123니124라125 space126 덕127과128 space129 교130화131로132 space133 백134성135을136 space137 이138끄139는140 space141 것142을143 space144 근145본146으147로148 space149 삼150는151다152.153\nOnly 153. Need 300 자. Need expand to 280-300. Need around 300. Add sentences. Need count to 300. Could produce 300 chars maybe not exact. Let's craft 3 sentences ~300. Need maybe \"300 자 정도\" can be 280-320. Need likely no exact, but better around 300.\nDraft longer:\n\"논어의 핵심 사상은 인(仁)과 예(禮)다. 인은 사람을 사랑하는 근본 정신이며, 효제와 충서를 통해 가정에서 공동체로 확장된다. 예는 그 마음을 사회적 질서와 행동으로 나타내는 기준이다. 군자는 도리를 좇고 자기 수양과 학문을 게을리하지 않으며, 백성을 교화하고 나라를 다스리는 데는 덕치와 정명(正名)이 중요하다고 본다. 결국 논어는 인간다운 삶의 도리와 실천의 철학이다.\"\nCount. Let's count manually maybe easier by words. Need ~300. Count:\n\"논어의\"3 space4 \"핵심\"5-7? Let's do precise. Use string:\n1-... I'll count all characters.\n논(1)어(2)의(3) (4)핵(5)심(6) (7)사(8)상(9)은(10) (11)인(12)((13)仁(14))(15)과(16) (17)예(18)((19)禮(20))(21)다(22).(23) (24)\n인은: 인(25)은(26) space27\n사람을: 사28 람29 을30 space31\n사랑하는: 사32 랑33 하34 는35 space36\n근본: 근37 본38 space39\n정신이며,: 정40 신41 이42 며43 ,44 space45\n효제와: 효46 제47 와48 space49\n충서를: 충50 서51 를52 space53\n통해: 통54 해55 space56\n가정에서: 가57 정58 에59 서60 space61\n공동체로: 공62 동63 체64 로65 space66\n확장된다.: 확67 장68 된69 다70 .71 space72\n예는: 예73 는74 space75\n그76 space77 마음을: 마78 음79 을80 space81 사회적: 사82 회83 적84 space85 질서와: 질86 서87 와88 space89 행동으로: 행90 동91 으92 로93 space94 나타내는: 나95 타96 내97 는98 space99 기준이다.: 기100 준101 이102 다103 .104 space105\n군자는: 군106 자107 는108 space109\n도리를: 도110 리111 를112 space113좇고? use 좇다: 좇114 고115 space116 자기: 자117 기118 space119 수양과: 수120 양121 과122 space123학문을: 학124 문125 을126 space127 게을리하지: 게128 을129 리130 하131 지132 space133 않으며,: 않134? Actually word: \"게을리하지 않으며,\" count: 게128 을129 리130 하131 지132 space133 않134? Wait \"않으며\" 3: 않134 으135 며136 ,137 space138\n군자는? next: 군139 자140 는141 space142 백성을: 백143 성144 을145 space146 교화하고: 교147 화148 하149 고150 space151 나라를: 나152 라153 를154 space155 다스리는: 다156 스157 리158 는159 space160 데는: 데161 는162 space163 덕치와: 덕164 치165 와166 space167 정명(正名)이: 정168 명169 (170 正171 名172 )173 이174 space175중요하다고: 중176 요177 하178 다179 고180 space181본다.: 본182 다183 .184 space185\n결국: 결186 국187 space188논어는: 논189 어190 는191 space192 인간다운: 인193 간194 다195 운196 space197 삶의: 삶198 의199 space200도리와: 도201 리202 와203 space204 실천의: 실205 천206 의207 space208철학이다.: 철209 학210 이211 다212 .213\nOnly 213. Need +87. Add about 87 chars. Add sentence about 군자/소인, 학습, 중용. Draft add: \"또한 군자와 소인의 차이는 사익이 아니라 공의에 있으며, 꾸준한 학습과 실천이 사람을 완성하는 길로 제시된다.\" Count. Let's count: 또한: 또? \"또한\" 2? 또? Wait Korean: 또? Actually \"또\" 1? It's 또 (tton) one char. 한1. Let's count: 또1 한2 space3 군4 자5 와6 space7 소8 인9 의10 space11 차12 이13 는14 space15 사16 익17 이18 space19 아20 니21 라22 space23 공24 의25 에26 space27 있28 으29 며30 ,31 space32 꾸33 준34 한35 space36 학37 습38 과39 space40 실41 천42 이43 space44 사45 람46 을47 space48 완49 성50 하51 는52 space53 길54 로55 space56 제57 시58 된59 다60 .61 space62\n62, total 275. Need +25. Add: \"덕치와 예로 조화를 이룬다.\" Count: 덕62 치63 와64 space65 예66 로67 space68 조69 화70 를71 space72 이73 루74 는75 다76 .77 space78. If append after sentence maybe total 353? Wait original 213 +62 +? Actually after first 213 we add second 62 =275; third 16? Wait count third: \"덕치와 예로 조화를 이룬다.\" Count: 덕1 치2 와3 space4 예5 로6 space7 조8 화9 를10 space11 이12 루13 는14 다15 .16 =>16. If add with space =17 total 292. Good. Full text:\n\"논어의 핵심 사상은 인(仁)과 예(禮)다. 인은 사람을 사랑하는 근본 정신이며, 효제와 충서를 통해 가정에서 공동체로 확장된다. 예는 그 마음을 사회적 질서와 행동으로 나타내는 기준이다. 군자는 도리를 좇고 자기 수양과 학문을 게을리하지 않으며, 백성을 교화하고 나라를 다스리는 데는 덕치와 정명(正名)이 중요하다고 본다. 결국 논어는 인간다운 삶의 도리와 실천의 철학이다. 또한 군자와 소인의 차이는 사익이 아니라 공의에 있으며, 꾸준한 학습과 실천이 사람을 완성하는 길로 제시된다. 덕치와 예로 조화를 이룬다.\"\nCount previous 213+space? In second count included leading space? We counted second from 또 after a space. Third maybe add \" 덕치와...\"\n\nI have thought about this long enough; time to give my answer.\n",
+   "scripts": {
+    "HAN": 27
+   },
+   "tokens": 3173,
+   "tok_per_s": 58.8,
+   "info": {
+    "status": 200,
+    "wall": 54.27344274520874,
+    "headers": {},
+    "stop_reason": "end_turn",
+    "timings": {
+     "cache_n": 0,
+     "prompt_n": 68,
+     "prompt_ms": 480.4,
+     "prompt_per_token_ms": 7.065,
+     "prompt_per_second": 141.5,
+     "predicted_n": 3173,
+     "predicted_ms": 53657.7,
+     "predicted_per_token_ms": 17.007,
+     "predicted_per_second": 58.8,
+     "draft_n": 143,
+     "draft_n_accepted": 137
+    }
+   }
+  },
+  {
+   "id": "edo",
+   "question": "일본 에도 시대의 문화를 한국어로 300자 정도로 설명해줘",
+   "answer": "에도 시대(1603~1868)는 도쿠가와 막부의 통치 아래 약 260년간 평화가 이어진 시기입니다. 무사 계급은 행정과 유교 윤리를 중시했고, 도시에서는 상인과 장인이 부를 축적하며 새로운 문화 소비층으로 떠올랐습니다. 에도, 오사카, 교토를 중심으로 가부키와 인형극, 우키요에, 하이쿠 같은 대중 예술이 번성했으며, 유흥가와 극장, 여행 문화가 발달했습니다. 상인의 검약과 멋, 무사의 규범이 어우러져 화려하면서도 절제된 서민 문화가 완성되었습니다.",
+   "thinking": "We need answer user in Korean. Need satisfy: user asks Japanese Edo period culture in Korean around 300 characters. Then final. Need ensure Korean approx 300 자. Let's craft concise around 300 characters. Need maybe count? Korean char count maybe including spaces? 300 자 정도. Draft:\n\n에도 시대(1603~1868)는 도쿠가와 막부 아래 장기간 평화로 도시 문화가 번성한 시기입니다. 무사보다 상인과 장인이 도시 생활을 이끌며 카부키, 인형극, 가부키? Actually kabuki, bunraku, ukiyo-e, haiku, senryu? 도시 유흥문화 꽃피웠습니다. 유랑? 여행 제한? 산킨코타이? \n\nNeed 300 Korean chars. Let's write around 250-330. Draft:\n\n에도 시대(1603~1868)는 도쿠가와 막부가 통치하며 250여 년간 평화가 이어진 시기입니다. 에도, 오사카, 교토를 중심으로 도시 상인과 장인이 성장하면서 카부키, 인형극, 우키요에, 하이쿠 같은 대중 문화가 번성했습니다. 유흥가와 여행 문화, 상인 계급의 세련된 감각이 어우러져 화려하고 서민적인 문화가 자리 잡았고, 오늘날 일본 전통 문화의 토대가 되었습니다.\n\nCount? Let's estimate. Need 300 자. Count spaces maybe? Korean character count typically includes spaces? Let's count accurately. String:\n\"에도 시대(1603~1868)는 도쿠가와 막부가 통치하며 250여 년간 평화가 이어진 시기입니다. 에도, 오사카, 교토를 중심으로 도시 상인과 장인이 성장하면서 카부키, 인형극, 우키요에, 하이쿠 같은 대중 문화가 번성했습니다. 유흥가와 여행 문화, 상인 계급의 세련된 감각이 어우러져 화려하고 서민적인 문화가 자리 잡았고, 오늘날 일본 전통 문화의 토대가 되었습니다.\"\nNeed count? Let's approximate. Segment1: 에도(2)+space1=3? Let's count with spaces? Use mental.\n\"에도 시대(1603~1868)는 도쿠가와 막부가 통치하며 250여 년간 평화가 이어진 시기입니다. \"\nCharacters:\n에도 =2\nspace 1 total3\n시대 =2 ->5\n( 1 ->6\n1603 4 ->10\n~1 ->11\n1868 4 ->15\n)1 ->16\n는1 ->17\nspace18\n도쿠가와: 도1 쿠2 가3 와4 ->22\nspace23\n막부가: 막1 부2 가3 ->26\nspace27\n통치하며: 통1 치2 하3 며4 ->31\nspace32\n250여: 2,5,0,여 =4 ->36\nspace37\n년간: 년1 간2 ->39\nspace40\n평화가: 평1 화2 가3 ->43\nspace44\n이어진: 이1 어2 진3 ->47\nspace48\n시기입니다.: 시1 기2 입3 니4 다5 .6 ->54\nspace55\nSegment1 55 including trailing space? yes after period.\n\nSegment2: \"에도, 오사카, 교토를 중심으로 도시 상인과 장인이 성장하면서 카부키, 인형극, 우키요에, 하이쿠 같은 대중 문화가 번성했습니다. \"\nCount:\n에도,: 에1 도2 ,3 ->3\nspace4\n오사카,: 오1 사2 카3 ,4 ->8\nspace9\n교토를: 교1 토2 를3 ->12\nspace13\n중심으로: 중1 심2 으로3 3? \"으로\" 2? 중(1)심(2)이? Wait 중심으로 = 중+심+으+로? Actually \"중심으로\" 4 chars? 중 1, 심 2, 으 3, 로 4. Yes 4 ->17\nspace18\n도시: 도1 시2 ->20\nspace21\n상인과: 상1 인2 과3 ->24\nspace25\n장인이: 장1 인2 이3 ->28\nspace29\n성장하면서: 성1 장2 하3 면4 서5 ->34\nspace35\n카부키,: 카1 부2 키3 ,4 ->39\nspace40\n인형극,: 인1 형2 극3 ,4 ->44\nspace45\n우키요에,: 우1 키2 요3 에4 ,5 ->50\nspace51\n하이쿠: 하1 이2 쿠3 ->54\nspace55\n같은: 같1 은2 ->57\nspace58\n대중: 대1 중2 ->60\nspace61\n문화가: 문1 화2 가3 ->64\nspace65\n번성했습니다.: 번1 성2 했3 습4 니5 다6 .7 ->72\nspace73\nSegment2 length 73.\n\nSegment3: \"유흥가와 여행 문화, 상인 계급의 세련된 감각이 어우러져 화려하고 서민적인 문화가 자리 잡았고, 오늘날 일본 전통 문화의 토대가 되었습니다.\"\nCount:\n유흥가와: 유흥? 유흥 2? 유흥 = 유흥 2 chars. 과=1 total3? Let's do carefully: \"유흥가와\" characters: 유,흥,가,와 =4? Actually word 유흥가 = 유(1)흥(2)가(3) + 와(4) =4. Then space5\n여행: 여1 행2 ->7? after space? Let's count from zero segment3:\n유흥가와 4\nspace 1 total5\n여행 2 total7\nspace 8\n문화,: 문1화2,3 total11\nspace12\n상인: 상1인2 total14\nspace15\n계급의: 계1급2의3 total18\nspace19\n세련된: 세1련2된3 total22\nspace23\n감각이: 감1각2이3 total26\nspace27\n어우러져: 어1우2러3져4 total31\nspace32\n화려하고: 화1려2하3고4 total36\nspace37\n서민적인: 서1민2적3인4? 서민적인 = 서,민,적,인? actually 적 1? yes 4 total41\nspace42\n문화가: 문1화2가3 total45\nspace46\n자리: 자1리2 total48\nspace49\n잡았고,: 잡1았2고3,4 total53\nspace54\n오늘날: 오1늘2날3? 오늘날 = 오,늘,날 =3 total57\nspace58\n일본: 일1본2 total60\nspace61\n전통: 전1통2 total63\nspace64\n문화의: 문1화2의3 total67\nspace68\n토대가: 토1대2가3 total71\nspace72\n되었습니다.: 되1었2습3니4다5.6 total78\nSegment3 78.\nTotal 55+73+78 = 206 incl spaces? Actually segment1 had trailing space; segment2 trailing; segment3 no trailing. So total ~206 including spaces? That's too low? Wait Korean 300 자 could mean characters excluding spaces? Need more detail to get around 300. Need around 300 including spaces maybe. Current is 206 including spaces? Hmm maybe I counted only some segments wrong? Let's count full string more accurately? I can approximate using code mentally? Maybe not. Need 300 자. Let's target 300 Korean syllables incl spaces maybe 300. Current too short. Need add ~100 chars. Add: \"사상 통제,鎖国? etc. \" Need natural Korean.\n\nMaybe produce around 300 characters (including spaces) or ~300 Korean words? Korean \"300자\" likely 300 characters. Need about 300. We can produce ~300. Let's craft with counts manually. Could target around 280-330 including spaces. Need no exact? Let's make around 300.\n\nDraft extended:\n\"에도 시대(1603~1868)는 도쿠가와 막부의 통치 아래 약 260년간 평화가 이어진 시기입니다. 무사 계급은 행정과 유교 윤리를 중시했고, 도시에서는 상인과 장인이 부를 축적하며 새로운 문화 소비층으로 떠올랐습니다. 에도, 오사카, 교토를 중심으로 가부키와 인형극, 우키요에, 하이쿠 같은 대중 예술이 번성했으며, 유흥가와 극장, 여행 문화가 발달했습니다. 상인의 검약과 멋, 무사의 규범이 어우러져 화려하면서도 절제된 서민 문화가 완성되었습니다.\"\nCount approximate: Let's count with spaces? Segment1:\n\"에도 시대(1603~1868)는 도쿠가와 막부의 통치 아래 약 260년간 평화가 이어진 시기입니다. \"\nCount previous segment changed: 도쿠가와 막부의 통치 아래 약 260년간. Let's count:\n에도2+space1+시대2=5? Let's do robust: I'll count in line chunks.\nSegment1: 에도(2) space1(3) 시대(5) (6 1603=10 ~11 1868=15 )16 는17 space18 도쿠가와22 space23 막부의: 막1부2의3 ->26 space27 통치29 space30 아래32 space33 약34 space35 260년간: 2,6,0,년,간=5 ->40 space41 평화가: 평1화2가3=44 space45 이어진: 48 space49 시기입니다.: 시1기2입3니4다5.6=55 space56. So seg1 56.\n\nSegment2: \"무사 계급은 행정과 유교 윤리를 중시했고, 도시에서는 상인과 장인이 부를 축적하며 새로운 문화 소비층으로 떠올랐습니다. \"\nCount:\n무사2 space1 =? start 0: 무사 2 space3\n계급은: 계1급2은3 total6 space7\n행정과: 행1정2과3 total10 space11\n유교: 유1교2 total13 space14\n윤리를: 윤1리2를3 total17 space18\n중시했고,: 중1시2했3고4,5 total23 space24\n도시에서는: 도1시2에3서4는5? \"도시에서는\" = 도 시 에 서 는 =5? Actually 도시 =2, 에서 =2? 도시에서 = 도시에서 4? Let's count chars: 도1 시2 에3 서4? Wait \"도시에서\" characters: 도(1) 시(2) 에3 서4? \"에서\" = 에, 서? Actually \"에서\" two chars 에 서. So 도시에서 =4. Then 는 =5. total 29 space30\n상인과: 상1인2과3 total33 space34\n장인이: 장1인2이3 total37 space38\n부를: 부1를2 total40 space41\n축적하며: 축1적2하3며4 total45 space46\n새로운: 새1로운2? \"새로운\" = 새, 로, 운 =3 total49 space50\n문화: 문1화2 total52 space53\n소비층으로: 소1비2층3으4로5? 소비층 =3? 소 비 층 =3, 으로 2 =5 total58 space59\n떠올랐습니다.: 떠1올2랐3습4니5다6.7 total66 space67. Seg2 67.\n\nSegment3: \"에도, 오사카, 교토를 중심으로 가부키와 인형극, 우키요에, 하이쿠 같은 대중 예술이 번성했으며, 유흥가와 극장, 여행 문화가 발달했습니다. \"\nCount:\n에도,: 에1도2,3 space4\n오사카,: 4 chars? 오1사2카3,4 total8 space9\n교토를: 교1토2를3 total12 space13\n중심으로: 중1심2으3로4? wait \"중심으로\": 중 심 으 로 =4 total17 space18\n가부키와: 가1부2키3와4 total22 space23\n인형극,: 인1형2극3,4 total27 space28\n우키요에,: 우1키2요3에4,5 total33 space34\n하이쿠\n\nI have thought about this long enough; time to give my answer.\n",
+   "scripts": {
+    "HAN": 2
+   },
+   "tokens": 3165,
+   "tok_per_s": 56.9,
+   "info": {
+    "status": 200,
+    "wall": 57.72230267524719,
+    "headers": {},
+    "stop_reason": "end_turn",
+    "timings": {
+     "cache_n": 0,
+     "prompt_n": 70,
+     "prompt_ms": 2262.3,
+     "prompt_per_token_ms": 32.319,
+     "prompt_per_second": 30.9,
+     "predicted_n": 3165,
+     "predicted_ms": 55327.6,
+     "predicted_per_token_ms": 17.581,
+     "predicted_per_second": 56.9,
+     "draft_n": 138,
+     "draft_n_accepted": 130
+    }
+   }
+  },
+  {
+   "id": "russia",
+   "question": "러시아 혁명의 원인을 한국어로 간단히 요약해줘",
+   "answer": "러시아 혁명(특히 1917년)의 원인을 간단히 요약하면 다음과 같습니다.\n\n1. **차르(황제) 체제의 부패와 독재**  \n   니콜라이 2세의 전제적 통치와 개혁 지연으로 민심이 이반되었습니다.\n\n2. **농민과 노동자의 빈곤**  \n   농민은 토지가 부족했고, 노동자는 열악한 노동 조건과 저임금에 시달렸습니다.\n\n3. **제1차 세계대전의 피해**  \n   전쟁으로 수많은 인명 피해, 식량 부족, 경제 위기가 발생했습니다.\n\n4. **식품·연료 부족과 사회적 불만**  \n   물가 상승과 굶주림으로 시민들의 반발이 커졌습니다.\n\n5. **1905년 혁명과 2월 혁명의 경험**  \n   이전 혁명 이후에도 근본적 문제가 해결되지 않아 다시 폭발했습니다.",
+   "thinking": "We need answer in Korean. User asks: \"러시아 혁명의 원인을 한국어로 간단히 요약해줘\" Need likely Russian Revolution causes. Done. Need final concise. Could mention 1917? Causes: autocracy, agrarian problems, workers, WWI, food shortages, Rasputin, 1905 failed reforms. Keep simple.\n",
+   "scripts": {},
+   "tokens": 282,
+   "tok_per_s": 45.8,
+   "info": {
+    "status": 200,
+    "wall": 6.628387451171875,
+    "headers": {},
+    "stop_reason": "end_turn",
+    "timings": {
+     "cache_n": 0,
+     "prompt_n": 65,
+     "prompt_ms": 466.7,
+     "prompt_per_token_ms": 7.18,
+     "prompt_per_second": 139.3,
+     "predicted_n": 282,
+     "predicted_ms": 6156.4,
+     "predicted_per_token_ms": 21.831,
+     "predicted_per_second": 45.8,
+     "draft_n": 233,
+     "draft_n_accepted": 149
+    }
+   }
+  },
+  {
+   "id": "samguk",
+   "question": "삼국지의 주요 인물 세 명을 한국어로 소개해줘",
+   "answer": "삼국지의 주요 인물 세 명을 소개해 드릴게요.\n\n1. **유비**  \n   촉한의 건국자이며, 인자하고 덕을 중시한 인물로 묘사됩니다. 관우, 장비와 함께 도원결의로 의를 맺고 천하를 도모했습니다.\n\n2. **조조**  \n   위나라의 기반을 닦은 탁월한 정치가이자 군사이며, 책략과 리더십이 뛰어나지만 때로는 냉혹하고 야망 있는 모습으로도 그려집니다.\n\n3. **제갈량**  \n   촉한의 명재상으로, 뛰어난 지략과 신중함으로 유명합니다. 유비를 도와 촉한을 세우는 데 크게 기여했으며, 삼국지에서 가장 지혜로운 인물 중 한 명으로 꼽힙니다.",
+   "thinking": "We need answer in Korean. User asks: \"삼국지의 주요 인물 세 명을 한국어로 소개해줘\" Need provide three main characters from Romance of the Three Kingdoms in Korean. Need final concise. Maybe introduce Liu Bei, Cao Cao, Zhuge Liang? Or Guan Yu? Main characters. Let's craft with names and descriptions. Ensure Korean.\n",
+   "scripts": {},
+   "tokens": 250,
+   "tok_per_s": 44.2,
+   "info": {
+    "status": 200,
+    "wall": 6.125080347061157,
+    "headers": {},
+    "stop_reason": "end_turn",
+    "timings": {
+     "cache_n": 0,
+     "prompt_n": 65,
+     "prompt_ms": 468.1,
+     "prompt_per_token_ms": 7.202,
+     "prompt_per_second": 138.9,
+     "predicted_n": 250,
+     "predicted_ms": 5652.7,
+     "predicted_per_token_ms": 22.611,
+     "predicted_per_second": 44.2,
+     "draft_n": 195,
+     "draft_n_accepted": 130
+    }
+   }
+  }
+ ],
+ "checks": {
+  "tools_present_han_request": {
+   "answer": "圖書館 學校",
+   "thinking": "We need answer user in Korean. User asks: '도서관'과 '學校'를 한자로 써줘. 한자만 한 줄로 답해. Need only hanja one line. Need final only hanja. '도서관' = 圖書館. '학교' = 學校. One line maybe \"圖書館 學校\". Ensure only hanja no spaces? One line. Could be \"圖書館 學校\". Need no Korean. Final only.\n",
+   "scripts": {
+    "HAN": 22
+   },
+   "tokens": 98,
+   "info": {
+    "status": 200,
+    "wall": 3.661468505859375,
+    "headers": {},
+    "stop_reason": "end_turn",
+    "timings": {
+     "cache_n": 0,
+     "prompt_n": 327,
+     "prompt_ms": 1781.6,
+     "prompt_per_token_ms": 5.448,
+     "prompt_per_second": 183.5,
+     "predicted_n": 98,
+     "predicted_ms": 1874.1,
+     "predicted_per_token_ms": 19.123,
+     "predicted_per_second": 52.3,
+     "draft_n": 86,
+     "draft_n_accepted": 60
+    }
+   }
+  },
+  "tool_call": {
+   "answer": "",
+   "calls": [
+    {
+     "type": "tool_use",
+     "id": "call_045d9896c8224b2599c291bd",
+     "name": "get_weather",
+     "input": {
+      "city": "서울"
+     }
+    }
+   ],
+   "scripts": {},
+   "info": {
+    "status": 200,
+    "wall": 2.7781496047973633,
+    "headers": {},
+    "stop_reason": "tool_use",
+    "timings": {
+     "cache_n": 0,
+     "prompt_n": 317,
+     "prompt_ms": 1098.5,
+     "prompt_per_token_ms": 3.465,
+     "prompt_per_second": 288.6,
+     "predicted_n": 92,
+     "predicted_ms": 1674.9,
+     "predicted_per_token_ms": 18.205,
+     "predicted_per_second": 54.9,
+     "draft_n": 78,
+     "draft_n_accepted": 62
+    }
+   }
+  },
+  "tool_result_turn": {
+   "answer": "현재 서울의 날씨입니다:\n\n- **날씨**: 맑음 ☀️\n- **기온**: 3°C\n- **습도**: 41%",
+   "scripts": {},
+   "tokens": 60,
+   "info": {
+    "status": 200,
+    "wall": 1.7136106491088867,
+    "headers": {},
+    "stop_reason": "end_turn",
+    "timings": {
+     "cache_n": 312,
+     "prompt_n": 75,
+     "prompt_ms": 523.9,
+     "prompt_per_token_ms": 6.985,
+     "prompt_per_second": 143.2,
+     "predicted_n": 60,
+     "predicted_ms": 1185.0,
+     "predicted_per_token_ms": 19.75,
+     "predicted_per_second": 50.6,
+     "draft_n": 60,
+     "draft_n_accepted": 40
+    }
+   }
+  },
+  "streaming": {
+   "answer": "『논어』의 핵심은 인(仁)이다. 인은 사람과 사람을 잇는 사랑과 배려이며, 이를 예(禮)로 절제해 관계를 다스린다. 공자는 효제충신으로 집안에서부터 도덕성을 기르고, 군자답게 학문과 수양을 게을리하지 말라고 가르쳤다. 또한 정치는 억압이 아니라 덕으로 백성을 감화하는 일이며, 중용과 정명을 통해 사회의 균형을 회복해야 한다고 보았다. 개인의 성찰과 실천이 가정과 국가의 조화로 이어지는 것이 논어의 정신이다.",
+   "scripts": {
+    "HAN": 23
+   },
+   "tokens": 3148,
+   "info": {
+    "status": 200,
+    "wall": 52.52664041519165,
+    "headers": {}
+   },
+   "thinking_chars": 5889
+  }
+ }
+}

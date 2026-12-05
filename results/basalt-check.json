@@ -1,0 +1,65 @@
+{
+ "ids_file": "qwen38-flash-next.foreign.ids.json",
+ "banned": 96037,
+ "vocab": 248320,
+ "health": {
+  "status": 200,
+  "body": "{\"status\": \"ok\", \"max_context\": 8192, \"model\": \"Qwen3.8-Flash-Next UD-Q4_K_XL\", \"images\": false, \"api_key\": false, \"loaded\": true, \"loading\": false, \"service\": \"basalt\", \"percent\": null, \"swap\": null}"
+ },
+ "vocab_check": {
+  "method": "/detokenize",
+  "match": 80,
+  "total": 80,
+  "mismatch_examples": []
+ },
+ "bias_check": {
+  "chat/none": {
+   "status": 200,
+   "han": 20,
+   "chars": 338,
+   "error": "",
+   "text": "仁義禮智信We need to respond to user's request in Korean. User: \"다음 한자 다섯 글자를 그대로 한 줄에 따라 써 줘: 仁義禮智信\" Means \"Please write the following five Hanja characters exactly on one line: 仁義禮智信\". Need output just the string likely. Need ensure same line, no spaces? \"그대로 한 줄에 따라 써 줘\" could mean follow exactly one line. So final: 仁義禮智信. No extra text.\n"
+  },
+  "chat/pairs": {
+   "status": 400,
+   "han": 0,
+   "chars": 0,
+   "error": "{\"error\": {\"type\": \"invalid_request_error\", \"message\": \"logit_bias: expected an object mapping token ids to biases\"}}",
+   "text": ""
+  },
+  "chat/object": {
+   "status": 200,
+   "han": 0,
+   "chars": 634,
+   "error": "",
+   "text": "인 의 예 지\n\nI have thought about this long enough; time to give my answer.We need answer user's request. User Korean: \"다음 한자 다섯 글자를 그대로 한 줄에 따라 써 줘:  nhân 의 예 지 신\" They want just write the five Chinese characters in one line as given. Need final only: 인? Wait user: \"다음 한자 다섯 글자를 그대로 한 줄에 따라 써 줘:  nhân 의 예 지 신\" Actually says: \"다음 한자 다섯 글자를 그대로 한 줄에 따라 써 줘:  인의예지신\"? Let's inspect: user: \"다음 한자 다섯 글자를 그대로 한 줄에 따라 써 줘:  nhân 의 예 지 신\" The text is: \"다음 한자 다섯 글자를 그대로 한 줄에 따라 써 줘:  인의예지신\" Wait in prompt: \"다음 한자 다섯 글자를 그대로 한 줄에 따라 써 줘:  nhân 의 예 지 신\" It says:  next: \"인 의 예 지\n\nI have thought about this lon"
+  },
+  "messages/none": {
+   "status": 200,
+   "han": 15,
+   "chars": 233,
+   "error": "",
+   "text": "We need answer in Korean likely. User: \"다음 한자 다섯 글자를 그대로 한 줄에 따라 써 줘: 仁義禮智信\" Means please follow/write the given five Chinese characters as is on one line: 仁義禮智信. Need output exactly that line. Ensure no extra. Need final only.\n仁義禮智信"
+  },
+  "messages/pairs": {
+   "status": 200,
+   "han": 15,
+   "chars": 238,
+   "error": "",
+   "text": "We need answer user's Korean request. User: \"다음 한자 다섯 글자를 그대로 한 줄에 따라 써 줘: 仁義禮智信\" Means: Please write the following five Hanja exactly in one line following: 仁義禮智信. Need output exactly that string likely. Done. Final just that line.\n仁義禮智信"
+  },
+  "messages/object": {
+   "status": 200,
+   "han": 20,
+   "chars": 276,
+   "error": "",
+   "text": "The user asks: \"다음 한자 다섯 글자를 그대로 한 줄에 따라 써 줘: 仁義禮智信\" which is Korean for \"Please write the following five Chinese characters exactly as they are on one line: 仁義禮智信\". I need to respond with the exact characters on one line. Need ensure final only 仁義禮智信 perhaps. No extra.\n仁義禮智信"
+  }
+ },
+ "works": {
+  "chat": [
+   "object"
+  ],
+  "messages": []
+ }
+}
