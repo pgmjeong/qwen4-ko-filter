@@ -1,0 +1,85 @@
+#!/usr/bin/env python3
+"""한자 필터 프록시와 Basalt 서버를 함께 띄운다. 표준 라이브러리만 쓴다.
+
+    python run_basalt_ko.py [--listen-port 8090] [--upstream-port 8080] [--cwd BASALT폴더] -- basalt serve --config basalt_config.json
+
+- 프록시는 --listen-port 에서 받고, Basalt 서버(--upstream-port)로 넘긴다. Basalt 의 설정은 건드리지 않는다.
+  클라이언트는 프록시 포트로 접속해야 필터가 걸린다. Basalt 포트로 직접 접속하면 필터가 없다.
+- "--" 뒤는 평소에 Basalt 를 띄우던 명령이다. 생략하면 프록시만 띄운다 (Basalt 는 따로 떠 있어야 함).
+- Basalt 가 끝나면(정상 종료, 오류, Ctrl+C) 프록시도 함께 끝낸다.
+
+환경변수:
+  KO_FILTER=0            프록시 없이 Basalt 만 띄운다.
+  KO_MESSAGES_MODE=...   /v1/messages 처리 방식. 기본 inject. check_basalt.py 가 translate 를 권하면 바꾼다.
+  KO_BIAS_FORMAT=...     logit_bias 형식. 기본 pairs. check_basalt.py 가 object 를 권하면 바꾼다.
+"""
+import argparse
+import os
+import subprocess
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+
+
+def find_proxy():
+    for p in (os.path.join(HERE, "ko_filter_proxy.py"), os.path.join(os.path.dirname(HERE), "ko_filter_proxy.py")):
+        if os.path.isfile(p):
+            return p
+    sys.exit("오류: ko_filter_proxy.py 를 찾지 못했습니다 (%s 또는 그 상위 폴더)." % HERE)
+
+
+def main():
+    argv = sys.argv[1:]
+    cmd = []
+    if "--" in argv:
+        i = argv.index("--")
+        argv, cmd = argv[:i], argv[i + 1:]
+    ap = argparse.ArgumentParser(description="Basalt + 한자 필터 프록시 실행기")
+    ap.add_argument("--ids-file", default=os.path.join(HERE, "qwen38-flash-next.foreign.ids.json"))
+    ap.add_argument("--listen-host", default="127.0.0.1")
+    ap.add_argument("--listen-port", type=int, default=8090)
+    ap.add_argument("--upstream-host", default="127.0.0.1")
+    ap.add_argument("--upstream-port", type=int, default=8080)
+    ap.add_argument("--cwd", help="Basalt 명령을 실행할 폴더")
+    args = ap.parse_args(argv)
+
+    if os.environ.get("KO_FILTER", "1") == "0":
+        if not cmd:
+            sys.exit("오류: KO_FILTER=0 인데 실행할 Basalt 명령이 없습니다.")
+        print("[ko-filter] KO_FILTER=0: 한자 필터 없이 Basalt 만 띄웁니다.", flush=True)
+        return subprocess.run(cmd, cwd=args.cwd).returncode
+
+    if args.listen_port == args.upstream_port and args.listen_host == args.upstream_host:
+        sys.exit("오류: 프록시 포트와 Basalt 포트가 같습니다 (%d)." % args.listen_port)
+    if not os.path.isfile(args.ids_file):
+        sys.exit("오류: 금지 목록 파일이 없습니다: %s" % args.ids_file)
+    proxy_cmd = [sys.executable, find_proxy(), "--ids-file", args.ids_file,
+                 "--messages-mode", os.environ.get("KO_MESSAGES_MODE") or "inject",
+                 "--bias-format", os.environ.get("KO_BIAS_FORMAT") or "pairs",
+                 "--listen-host", args.listen_host, "--listen-port", str(args.listen_port),
+                 "--upstream-host", args.upstream_host, "--upstream-port", str(args.upstream_port)]
+    print("[ko-filter] 클라이언트 주소: http://%s:%d  (Basalt 서버는 포트 %d, 직접 접속하면 필터 없음)"
+          % (args.listen_host, args.listen_port, args.upstream_port), flush=True)
+    if not cmd:
+        return subprocess.run(proxy_cmd).returncode
+
+    proxy = subprocess.Popen(proxy_cmd)
+    code = 1
+    try:
+        code = subprocess.run(cmd, cwd=args.cwd).returncode
+    except KeyboardInterrupt:
+        code = 130
+    except OSError as e:
+        print("오류: Basalt 명령을 실행하지 못했습니다: %s (%s)" % (cmd[0], e), flush=True)
+    finally:
+        if proxy.poll() is None:
+            proxy.terminate()
+            try:
+                proxy.wait(timeout=5)
+            except subprocess.TimeoutExpired:
+                proxy.kill()
+    return code
+
+
+if __name__ == "__main__":
+    sys.exit(main())
