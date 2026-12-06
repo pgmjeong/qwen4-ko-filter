@@ -484,6 +484,8 @@ class Proxy(BaseHTTPRequestHandler):
     # /v1/messages 처리: translate = chat/completions 로 변환(llama.cpp), inject = 그대로 두고 logit_bias 만 붙임(Strata),
     # pass = 손대지 않고 전달(필터 없음)
     messages_mode = "translate"
+    no_bias = False        # True: logit_bias 를 붙이지 않는다 (--no-bias). Basalt 의 --parallel 처럼 logit_bias 를 못 받는 서버용
+    system_append = ""     # 비어 있지 않으면 모든 생성 요청의 시스템 프롬프트 뒤에 붙인다 (--system-append)
 
     def log_message(self, fmt, *args):
         if self.verbose:
@@ -504,6 +506,56 @@ class Proxy(BaseHTTPRequestHandler):
         head = json.dumps(obj, ensure_ascii=False).encode("utf-8")
         sep = b"" if head == b"{}" else b","
         return head[:-1] + sep + b'"logit_bias":' + self.bias_json + b"}", True
+
+    def _add_system(self, body, path):
+        """시스템 프롬프트 뒤에 system_append 를 붙인다. 없으면 새로 넣는다. (바꾼 본문, 붙였는지)
+        요청에 "ko_system": "off" (또는 false) 가 있으면 붙이지 않는다. 이 필드는 upstream 에 넘기지 않는다."""
+        text = self.system_append
+        try:
+            obj = json.loads(body)
+        except ValueError:
+            return body, False
+        if not isinstance(obj, dict):
+            return body, False
+        if "ko_system" in obj:
+            if obj.pop("ko_system") in ("off", False):
+                return json.dumps(obj, ensure_ascii=False).encode("utf-8"), False
+        if path == "/v1/messages":
+            cur = obj.get("system")
+            if isinstance(cur, list):
+                obj["system"] = cur + [{"type": "text", "text": text}]
+            elif isinstance(cur, str) and cur.strip():
+                obj["system"] = cur.rstrip() + "\n\n" + text
+            else:
+                obj["system"] = text
+        elif path == "/v1/chat/completions":
+            msgs = obj.get("messages")
+            if not isinstance(msgs, list):
+                return body, False
+            last = -1                         # 맨 앞에 이어진 system/developer 메시지 중 마지막
+            for i, m in enumerate(msgs):
+                if isinstance(m, dict) and m.get("role") in ("system", "developer"):
+                    last = i
+                else:
+                    break
+            if last < 0:
+                obj["messages"] = [{"role": "system", "content": text}] + msgs
+            else:
+                m = dict(msgs[last])
+                c = m.get("content")
+                if isinstance(c, list):
+                    m["content"] = c + [{"type": "text", "text": text}]
+                elif isinstance(c, str) and c.strip():
+                    m["content"] = c.rstrip() + "\n\n" + text
+                else:
+                    m["content"] = text
+                obj["messages"] = msgs[:last] + [m] + msgs[last + 1:]
+        elif path == "/v1/responses":
+            cur = obj.get("instructions")
+            obj["instructions"] = (cur.rstrip() + "\n\n" + text) if isinstance(cur, str) and cur.strip() else text
+        else:
+            return body, False                # /v1/completions 등: 시스템 프롬프트 자리가 없다
+        return json.dumps(obj, ensure_ascii=False).encode("utf-8"), True
 
     def _send_json(self, status, obj, extra=None):
         data = json.dumps(obj, ensure_ascii=False).encode("utf-8")
@@ -596,11 +648,14 @@ class Proxy(BaseHTTPRequestHandler):
         length = int(self.headers.get("Content-Length") or 0)
         body = self.rfile.read(length) if length else b""
         path = self.path.split("?", 1)[0].rstrip("/")
-        if self.command == "POST" and path == "/v1/messages" and body and self.messages_mode == "translate":
+        sys_added = False
+        if self.command == "POST" and path in GEN_PATHS and body and self.system_append:
+            body, sys_added = self._add_system(body, path)
+        if self.command == "POST" and path == "/v1/messages" and body and self.messages_mode == "translate" and not self.no_bias:
             if self._messages(body):
                 return
         injected = False
-        if self.command == "POST" and path in GEN_PATHS and body and not (
+        if self.command == "POST" and path in GEN_PATHS and body and not self.no_bias and not (
                 path == "/v1/messages" and self.messages_mode == "pass"):
             body, injected = self._inject(body)
 
@@ -631,6 +686,8 @@ class Proxy(BaseHTTPRequestHandler):
                     self.send_header(k, v)
             if injected:
                 self.send_header("X-Ko-Filter", "on")
+            if sys_added:
+                self.send_header("X-Ko-System", "on")
             no_body = self.command == "HEAD" or resp.status in (204, 304)
             clen = resp.getheader("Content-Length")
             if no_body:
@@ -697,12 +754,37 @@ def main():
     ap.add_argument("--no-translate", action="store_true", help="--messages-mode pass 와 같음 (이전 버전 호환)")
     ap.add_argument("--bias-format", choices=["pairs", "object"], default="pairs",
                     help="logit_bias 형식. pairs(기본): [[id,false],...] (llama.cpp, Strata). object: {\"id\":-100,...} (OpenAI 표준, Strata)")
+    ap.add_argument("--system-append", metavar="FILE",
+                    help="이 파일 내용(UTF-8)을 모든 생성 요청의 시스템 프롬프트 뒤에 붙임 (없으면 새로 넣음). "
+                         "/v1/messages, /v1/chat/completions, /v1/responses. 요청에 \"ko_system\": \"off\" 를 넣으면 그 요청은 건너뜀")
+    ap.add_argument("--no-bias", action="store_true",
+                    help="logit_bias 를 붙이지 않음. 어휘나 금지 목록이 필요 없고 /v1/messages 도 변환 없이 그대로 넘김. "
+                         "logit_bias 를 못 받는 서버(Basalt 의 --parallel)에서 --system-append 만 쓸 때")
     ap.add_argument("--verbose", action="store_true")
     args = ap.parse_args()
 
-    if sum(bool(x) for x in (args.model, args.tokenizer, args.ids_file)) != 1:
+    if args.system_append:
+        try:
+            with open(args.system_append, encoding="utf-8") as f:
+                Proxy.system_append = f.read().strip()
+        except OSError as e:
+            print("[ko-filter] 시스템 프롬프트 파일을 읽지 못했습니다: %s (%s)" % (args.system_append, e))
+            return 1
+        if not Proxy.system_append:
+            print("[ko-filter] 시스템 프롬프트 파일이 비어 있습니다: %s" % args.system_append)
+            return 1
+        print("[ko-filter] 시스템 프롬프트 뒤에 붙일 지시 %d 자 (%s)" % (len(Proxy.system_append), os.path.basename(args.system_append)))
+    ids = []
+    if args.no_bias:
+        if args.model or args.tokenizer or args.ids_file or args.export_ids or args.dump_ids:
+            ap.error("--no-bias 는 --model, --tokenizer, --ids-file, --export-ids, --dump-ids 와 함께 쓸 수 없습니다")
+        if not args.system_append:
+            ap.error("--no-bias 는 --system-append 와 함께 쓰세요 (둘 다 없으면 프록시가 하는 일이 없습니다)")
+        Proxy.no_bias = True
+        print("[ko-filter] logit_bias 없음 (--no-bias): 요청을 변환하지 않고 넘깁니다")
+    elif sum(bool(x) for x in (args.model, args.tokenizer, args.ids_file)) != 1:
         ap.error("--model, --tokenizer, --ids-file 중 하나만 지정하세요")
-    if args.ids_file:
+    elif args.ids_file:
         if args.export_ids:
             ap.error("--export-ids 는 --model 또는 --tokenizer 와 함께 쓰세요")
         try:

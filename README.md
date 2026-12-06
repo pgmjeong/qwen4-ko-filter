@@ -114,6 +114,8 @@ python ko_filter_proxy.py --model 모델.gguf --listen-port 8080 --upstream-port
 | `--messages-mode` | `translate` | `/v1/messages` 처리. `translate`: chat 형식으로 변환(llama.cpp). `inject`: 변환 없이 금지 목록만 붙임(Strata). `pass`: 그대로 전달(필터 미적용) |
 | `--bias-format` | `pairs` | `pairs`: `[[id,false],...]`. `object`: `{"id":-100,...}`(OpenAI 표준) |
 | `--dump-ids` | | 금지 토큰 수만 출력하고 종료 |
+| `--system-append` | | 이 파일 내용(UTF-8)을 모든 생성 요청의 시스템 프롬프트 뒤에 붙임. 없으면 새로 넣음. 요청에 `"ko_system": "off"`를 넣으면 그 요청은 건너뜀 |
+| `--no-bias` | | `logit_bias`를 붙이지 않고 `--system-append`만 씀. 어휘·금지 목록이 필요 없고 `/v1/messages`도 변환 없이 넘김. `logit_bias`를 못 받는 서버(Basalt `--parallel`)용 |
 
 요청 본문에 `"ko_filter": "off"`를 넣으면 그 요청만 필터 없이 넘깁니다(번역처럼 한자가 필요한 경우).
 
@@ -171,6 +173,29 @@ Basalt에는 LoRA 옵션이 없어서, `basalt/basalt_lora_merge.py`로 팩 사�
 - 윈도우에서는 병합 팩을 띄워 보지 않았습니다. 병합한 팩 파일은 이 저장소에 없습니다.
 
 병합 방법, 적용 확인, 오프라인 PC로 옮기는 방법은 [basalt/RESULTS-basalt-lora.md](basalt/RESULTS-basalt-lora.md)에 있습니다. 시험 지시서는 [HANDOFF-basalt-lora.md](HANDOFF-basalt-lora.md)입니다.
+
+#### `--parallel`에서: LoRA 병합 팩 + 시스템 프롬프트 지시
+
+Basalt를 `--parallel`로 띄우면 `logit_bias`를 쓸 수 없으므로, LoRA A 병합 팩에 한자를 쓰지 말라는 지시([basalt/sysprompt/S6.txt](basalt/sysprompt/S6.txt))를 시스템 프롬프트로 더했습니다. 프록시를 `--no-bias --system-append`로 띄우면 클라이언트의 시스템 프롬프트 뒤에 지시를 붙여 줍니다.
+
+```
+python ko_filter_proxy.py --no-bias --system-append basalt/sysprompt/S6.txt --listen-port 8090 --upstream-port 8080
+```
+
+DGX Spark, A 병합 팩, `--parallel 2`, 넓은 질문 23개 × 3회(한자가 정답인 질문 하나 제외)의 합입니다.
+
+| 조건 | 괄호 병기 한자 | 문장 속 한자 | 생각 구간 한자 | 한자 요청에 맞게 답함 |
+|---|---|---|---|---|
+| 지시 없음 | 98자 | 0자 | 169자 | 8/8 |
+| S6 지시 | 0자 | 0자 | 123자 | 8/8 |
+| 긴 클라이언트 시스템 프롬프트 뒤에 S6 (1회) | 0자 | 0자 | 13자 | 재지 않음 |
+
+- 동시 요청 2개가 직접 접속과 프록시 경유(`/v1/messages`, `/v1/chat/completions`) 모두 정상이었습니다. 스트리밍, 도구 호출도 프록시 경유로 동작했습니다.
+- "한글로만 쓰라"는 지시(S1, S2)는 영어 용어까지 줄였습니다. S6은 규칙을 한자에만 한정하고 영어 용어, 코드, 명령어는 평소대로 쓰라고 적어 이 문제를 피했습니다. 그래도 `어텐션(Attention)` 같은 한국어(영어) 병기는 거의 사라집니다(70 → 1).
+- 생각 구간의 한자는 줄기만 하고 없어지지 않습니다. 고사성어처럼 한자가 정보인 답변에서는 한자가 빠집니다.
+- 질문은 일반 한국어 질문과 짧은 코드 질문입니다. 긴 코딩 작업과 윈도우에서는 재지 않았습니다.
+
+`basalt/run_basalt_ko.py`와 `run-basalt-ko.bat`은 이 방식(`KO_MODE=system`)이 기본입니다. 금지 목록 방식은 `KO_MODE=bias`입니다. 자세한 결과는 [basalt/RESULTS-basalt-sysprompt.md](basalt/RESULTS-basalt-sysprompt.md), 시험 지시서는 [HANDOFF-basalt-sysprompt.md](HANDOFF-basalt-sysprompt.md)입니다.
 
 ### 윈도우 배치 파일에 넣는 예
 
