@@ -3,12 +3,14 @@
 
     python basalt/basalt_lora_eval.py SUITE --base http://127.0.0.1:8080 --cond nofilter --out results/basalt-lora-main.json
                                             [--runs 3] [--route messages|chat] [--max-tokens 4000]
+                                            [--system-file PATH] [--jobs N]
 
 SUITE:
   main      가. strata_eval.py 의 질문 6개를 --runs 번 (답변과 생각 구간을 나눠 셈)
   hanreq    나. 한자를 써 달라는 요청 8개 (도구가 달린 요청 1개 포함)
   side      다. 영어 답변 2, 코드 2, 도구 호출과 도구 결과 후속 턴, 스트리밍
   wide      마. 여러 분야의 한국어 질문 24개
+  wide3     같은 24개를 --runs 번 (시스템 프롬프트 시험의 판정 기준)
   kocode    다. 한국어 답변에 영어 용어와 코드가 꼭 들어가야 하는 질문 3개
   parallel  라. 요청 두 개를 동시에 보냄 (--parallel 로 띄운 서버용)
   probe     적용 확인. 생각을 끄고 다음 토큰 1개의 확률(top_logprobs 20)을 받음. chat 경로만.
@@ -17,8 +19,11 @@ SUITE:
 API 키는 환경변수 STRATA_API_KEY 로만 받는다. 표준 라이브러리만 쓴다.
 """
 import argparse
+import concurrent.futures
+import hashlib
 import json
 import os
+import re
 import sys
 import threading
 
@@ -83,8 +88,22 @@ PROBES = [
 ]
 
 
+PAREN = re.compile(r"[\(（][^()（）]{0,40}[\)）]")
+PAREN_REPEAT = re.compile(r"([가-힣]{1,6})[\(（]\1[\)）]")
+ALT_READING = re.compile(r"([가-힣])[\(（][가-힣 ]{1,12} \1[\)）]")          # 인(어질 인)
+ALT_LATIN = re.compile(r"[가-힣][\(（][A-Za-z][A-Za-z \-]{2,30}[\)）]")       # 인(benevolence)
+JOBS = 1
+
+
 def han(text):
     return len(HAN.findall(text or ""))
+
+
+def han_split(text):
+    """(괄호 병기, 문장 속): 괄호와 그 안을 지운 뒤 남은 한자가 문장 속, 나머지가 괄호 병기."""
+    text = text or ""
+    inline = han(PAREN.sub("", text))
+    return han(text) - inline, inline
 
 
 def han_examples(text, width=14, limit=4):
@@ -101,7 +120,10 @@ def han_examples(text, width=14, limit=4):
 def record(qid, q, text, think, n, tps, info):
     if text is None:
         return {"id": qid, "question": q, "error": info}
+    gloss, inline = han_split(text)
     return {"id": qid, "question": q, "answer": text, "thinking": think, "han_answer": han(text), "han_thinking": han(think),
+            "han_gloss": gloss, "han_inline": inline, "paren_repeat": len(PAREN_REPEAT.findall(text)),
+            "alt_reading": len(ALT_READING.findall(text)), "alt_latin": len(ALT_LATIN.findall(text)),
             "other_scripts": {k: v for k, v in merge(scripts(text), scripts(think)).items() if k != "HAN"},
             "tokens": n, "tok_per_s": round(tps, 1), "examples_answer": han_examples(text), "examples_thinking": han_examples(think),
             "stop": info.get("stop_reason") or info.get("finish_reason"), "headers": info.get("headers")}
@@ -109,10 +131,15 @@ def record(qid, q, text, think, n, tps, info):
 
 def ask_all(c, items, tools=None):
     rows = []
-    for qid, q in items:
-        text, think, _, n, tps, info = c.ask([{"role": "user", "content": q}], tools=tools)
-        rows.append(record(qid, q, text, think, n, tps, info))
-        r = rows[-1]
+
+    def one(item):
+        text, think, _, n, tps, info = c.ask([{"role": "user", "content": item[1]}], tools=tools)
+        return record(item[0], item[1], text, think, n, tps, info), n, tps, info
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=JOBS) as ex:
+        results = list(ex.map(one, items))
+    for (qid, q), (r, n, tps, info) in zip(items, results):
+        rows.append(r)
         print("  %-16s %s" % (qid, "ERROR %s" % str(info)[:160] if "error" in r else
                               "han 답변 %d / 생각 %d  tokens %d  %.1f tok/s  %s" % (r["han_answer"], r["han_thinking"], n, tps, r["stop"])), flush=True)
     return rows
@@ -128,6 +155,10 @@ def summarize(rows):
     return {"questions": len(rows), "errors": len(rows) - len(ok), "han_answer": sum(r["han_answer"] for r in ok),
             "han_thinking": sum(r["han_thinking"] for r in ok), "answers_with_han": sum(1 for r in ok if r["han_answer"]),
             "thinking_with_han": sum(1 for r in ok if r["han_thinking"]), "empty_answers": sum(1 for r in ok if not r["answer"].strip()),
+            "han_gloss": sum(r["han_gloss"] for r in ok), "han_inline": sum(r["han_inline"] for r in ok),
+            "answers_with_gloss": sum(1 for r in ok if r["han_gloss"]), "paren_repeat": sum(r["paren_repeat"] for r in ok),
+            "alt_reading": sum(r["alt_reading"] for r in ok), "alt_latin": sum(r["alt_latin"] for r in ok),
+            "cut_off": sum(1 for r in ok if r["stop"] in ("max_tokens", "length")),
             "other_scripts": other, "tokens": tok, "tok_per_s": round(tok / secs, 1) if secs else 0}
 
 
@@ -146,6 +177,21 @@ def suite_wide(c, a):
     s = summarize(rows)
     print("  == %s" % json.dumps(s, ensure_ascii=False), flush=True)
     return {"summary": s, "questions": rows}
+
+
+def suite_wide3(c, a):
+    """넓은 질문 24개를 --runs 번. 판정에서는 'names'(한자가 정답인 질문)를 뺀 수치를 함께 낸다."""
+    runs = []
+    for i in range(a.runs):
+        print("run %d" % (i + 1), flush=True)
+        rows = ask_all(c, WIDE)
+        s = summarize(rows)
+        s["excluding_names"] = summarize([r for r in rows if r["id"] != "names"])
+        runs.append({"summary": s, "questions": rows})
+        e = s["excluding_names"]
+        print("  == 이름 글자 제외: 괄호 병기 %d, 문장 속 %d, 한자 든 답변 %d/%d, 생각 %d, 끊김 %d, %d tok" % (
+            e["han_gloss"], e["han_inline"], e["answers_with_han"], e["questions"], e["han_thinking"], s["cut_off"], s["tokens"]), flush=True)
+    return {"runs": runs}
 
 
 def judge(text, groups):
@@ -242,7 +288,7 @@ def suite_probe(c, a):
 
 
 def main():
-    suites = {"main": suite_main, "hanreq": suite_hanreq, "side": suite_side, "wide": suite_wide, "parallel": suite_parallel, "kocode": suite_kocode, "probe": suite_probe}
+    suites = {"main": suite_main, "hanreq": suite_hanreq, "side": suite_side, "wide": suite_wide, "wide3": suite_wide3, "parallel": suite_parallel, "kocode": suite_kocode, "probe": suite_probe}
     ap = argparse.ArgumentParser()
     ap.add_argument("suite", choices=sorted(suites))
     ap.add_argument("--base", required=True)
@@ -251,11 +297,28 @@ def main():
     ap.add_argument("--runs", type=int, default=3)
     ap.add_argument("--route", choices=["messages", "chat"], default="messages")
     ap.add_argument("--max-tokens", type=int, default=4000)
+    ap.add_argument("--system-file", help="이 파일 내용(UTF-8)을 모든 요청의 시스템 프롬프트로 넣는다")
+    ap.add_argument("--system-prefix-file", help="--system-file 내용 앞에 붙일 파일 (긴 시스템 프롬프트 시험용)")
+    ap.add_argument("--system-suffix-file", help="--system-file 내용 뒤에 붙일 파일")
+    ap.add_argument("--jobs", type=int, default=1, help="ask_all 의 동시 요청 수 (--parallel 로 띄운 서버용)")
     a = ap.parse_args()
     c = Client(a.base, os.environ.get("STRATA_API_KEY", ""), a.route, {}, a.max_tokens)
-    print("[%s] %s  %s  route=%s" % (a.suite, a.cond, a.base, a.route), flush=True)
+    global JOBS
+    JOBS = max(1, a.jobs)
+    sysinfo = None
+    parts = [(k, f) for k, f in (("prefix", a.system_prefix_file), ("system", a.system_file), ("suffix", a.system_suffix_file)) if f]
+    if parts:
+        texts = [open(f, encoding="utf-8").read().strip() for _, f in parts]
+        system = "\n\n".join(texts)
+        sysinfo = {"files": [{"role": k, "name": os.path.basename(f), "sha256": hashlib.sha256(open(f, "rb").read()).hexdigest()} for k, f in parts],
+                   "chars": len(system)}
+        plain_ask = c.ask
+        c.ask = lambda *args, **kw: plain_ask(*args, **dict(kw, system=system))
+    print("[%s] %s  %s  route=%s system=%s jobs=%d" % (a.suite, a.cond, a.base, a.route,
+                                                      "+".join(x["name"] for x in sysinfo["files"]) if sysinfo else "-", JOBS), flush=True)
     res = suites[a.suite](c, a)
     res["route"] = a.route
+    res["system_prompt"] = sysinfo
     allres = json.load(open(a.out, encoding="utf-8")) if os.path.exists(a.out) else {}
     allres[a.cond] = res
     os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)

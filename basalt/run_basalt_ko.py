@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""한자 필터 프록시와 Basalt 서버를 함께 띄운다. 표준 라이브러리만 쓴다.
+"""한자 억제 프록시와 Basalt 서버를 함께 띄운다. 표준 라이브러리만 쓴다.
 
     python run_basalt_ko.py [--listen-port 8090] [--upstream-port 8080] [--cwd BASALT폴더] -- basalt serve --config basalt_config.json
 
@@ -8,10 +8,18 @@
 - "--" 뒤는 평소에 Basalt 를 띄우던 명령이다. 생략하면 프록시만 띄운다 (Basalt 는 따로 떠 있어야 함).
 - Basalt 가 끝나면(정상 종료, 오류, Ctrl+C) 프록시도 함께 끝낸다.
 
+프록시가 하는 일 (KO_MODE):
+  system (기본)  logit_bias 없이 시스템 프롬프트 뒤에 한자 억제 지시(sysprompt/S6.txt)만 붙인다.
+                 Basalt 를 --parallel 로 띄워도 된다. LoRA 병합 팩과 함께 쓰는 것을 전제로 한다.
+  bias           금지 목록(logit_bias)을 붙인다. 한자가 0 이 되지만 Basalt 를 --parallel 로 띄우면 HTTP 400.
+  both           둘 다. --parallel 에서는 쓸 수 없다.
+
 환경변수:
   KO_FILTER=0            프록시 없이 Basalt 만 띄운다.
-  KO_MESSAGES_MODE=...   /v1/messages 처리 방식. 기본 translate (Basalt 0.6.2 는 /v1/messages 의 logit_bias 를 무시함).
-  KO_BIAS_FORMAT=...     logit_bias 형식. 기본 object (Basalt 0.6.2 는 쌍 배열 형식을 400 으로 거부함).
+  KO_MODE=...            system (기본), bias, both.
+  KO_SYSTEM_FILE=...     붙일 지시 파일. 기본 sysprompt/S6.txt.
+  KO_MESSAGES_MODE=...   (bias, both) /v1/messages 처리 방식. 기본 translate (Basalt 0.6.2 는 /v1/messages 의 logit_bias 를 무시함).
+  KO_BIAS_FORMAT=...     (bias, both) logit_bias 형식. 기본 object (Basalt 0.6.2 는 쌍 배열 형식을 400 으로 거부함).
 """
 import argparse
 import os
@@ -34,8 +42,9 @@ def main():
     if "--" in argv:
         i = argv.index("--")
         argv, cmd = argv[:i], argv[i + 1:]
-    ap = argparse.ArgumentParser(description="Basalt + 한자 필터 프록시 실행기")
+    ap = argparse.ArgumentParser(description="Basalt + 한자 억제 프록시 실행기")
     ap.add_argument("--ids-file", default=os.path.join(HERE, "qwen38-flash-next.foreign.ids.json"))
+    ap.add_argument("--system-file", default=os.environ.get("KO_SYSTEM_FILE") or os.path.join(HERE, "sysprompt", "S6.txt"))
     ap.add_argument("--listen-host", default="127.0.0.1")
     ap.add_argument("--listen-port", type=int, default=8090)
     ap.add_argument("--upstream-host", default="127.0.0.1")
@@ -51,15 +60,26 @@ def main():
 
     if args.listen_port == args.upstream_port and args.listen_host == args.upstream_host:
         sys.exit("오류: 프록시 포트와 Basalt 포트가 같습니다 (%d)." % args.listen_port)
-    if not os.path.isfile(args.ids_file):
-        sys.exit("오류: 금지 목록 파일이 없습니다: %s" % args.ids_file)
-    proxy_cmd = [sys.executable, find_proxy(), "--ids-file", args.ids_file,
-                 "--messages-mode", os.environ.get("KO_MESSAGES_MODE") or "translate",
-                 "--bias-format", os.environ.get("KO_BIAS_FORMAT") or "object",
-                 "--listen-host", args.listen_host, "--listen-port", str(args.listen_port),
-                 "--upstream-host", args.upstream_host, "--upstream-port", str(args.upstream_port)]
-    print("[ko-filter] 클라이언트 주소: http://%s:%d  (Basalt 서버는 포트 %d, 직접 접속하면 필터 없음)"
-          % (args.listen_host, args.listen_port, args.upstream_port), flush=True)
+    mode = (os.environ.get("KO_MODE") or "system").lower()
+    if mode not in ("system", "bias", "both"):
+        sys.exit("오류: KO_MODE 는 system, bias, both 중 하나여야 합니다 (지금 값: %s)." % mode)
+    proxy_cmd = [sys.executable, find_proxy()]
+    if mode in ("system", "both"):
+        if not os.path.isfile(args.system_file):
+            sys.exit("오류: 지시 파일이 없습니다: %s" % args.system_file)
+        proxy_cmd += ["--system-append", args.system_file]
+    if mode == "system":
+        proxy_cmd += ["--no-bias"]
+    else:
+        if not os.path.isfile(args.ids_file):
+            sys.exit("오류: 금지 목록 파일이 없습니다: %s" % args.ids_file)
+        proxy_cmd += ["--ids-file", args.ids_file,
+                      "--messages-mode", os.environ.get("KO_MESSAGES_MODE") or "translate",
+                      "--bias-format", os.environ.get("KO_BIAS_FORMAT") or "object"]
+    proxy_cmd += ["--listen-host", args.listen_host, "--listen-port", str(args.listen_port),
+                  "--upstream-host", args.upstream_host, "--upstream-port", str(args.upstream_port)]
+    print("[ko-filter] 모드 %s. 클라이언트 주소: http://%s:%d  (Basalt 서버는 포트 %d, 직접 접속하면 적용 안 됨)"
+          % (mode, args.listen_host, args.listen_port, args.upstream_port), flush=True)
     if not cmd:
         return subprocess.run(proxy_cmd).returncode
 

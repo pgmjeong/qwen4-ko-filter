@@ -21,13 +21,23 @@
 - Basalt를 `--parallel`(병렬 슬롯)로 띄우면 서버가 `logit_bias`를 거부합니다. 이 필터는 병렬 슬롯을 끈 상태에서만 쓸 수 있습니다.
 - `/v1/messages` 요청은 프록시가 chat 형식으로 바꿔 보냅니다. 텍스트, 이미지, 도구 호출, thinking 블록은 다루지만 그 밖의 필드(`thinking` 설정 등)는 넘기지 않습니다.
 
+## 두 가지 방식
+
+| 방식 | 실행기 설정 | 한자 | `--parallel` | 필요한 것 |
+|---|---|---|---|---|
+| 지시 (기본) | `KO_MODE=system` | 답변의 괄호 병기·문장 속 한자 0자 (Spark, 넓은 질문 23개 × 3회). 생각 구간에는 남음 | 됨 | LoRA A 병합 팩, `sysprompt/S6.txt` |
+| 금지 목록 | `KO_MODE=bias` | 0자 (생각 구간 포함) | 안 됨 (HTTP 400) | 금지 목록 파일 |
+
+실행기의 기본값은 지시 방식입니다. 지시 방식은 프록시가 `logit_bias` 없이 클라이언트의 시스템 프롬프트 뒤에 `sysprompt/S6.txt`를 붙이는 것이고, 시험 결과는 [RESULTS-basalt-sysprompt.md](RESULTS-basalt-sysprompt.md), 병합 팩은 [RESULTS-basalt-lora.md](RESULTS-basalt-lora.md)에 있습니다. 응답 헤더에 `X-Ko-System: on`이 붙습니다. 이 아래의 점검(`check_basalt.py`)과 `X-Ko-Filter` 확인은 금지 목록 방식에 대한 것입니다. **금지 목록 방식을 쓰려면 bat 실행 전에 `set KO_MODE=bias`를 줍니다.**
+
 ## 파일
 
 | 파일 | 용도 |
 |---|---|
 | `ko_filter_proxy.py` | 프록시 본체 (저장소 최상위 폴더의 파일. 옮길 때 이 폴더에 함께 복사) |
 | `qwen38-flash-next.foreign.ids.json` | 금지 토큰 목록과 어휘 대조용 표본 |
-| `check_basalt.py` | 서버가 조건을 갖췄는지 점검 |
+| `sysprompt/S6.txt` | 지시 방식에서 시스템 프롬프트 뒤에 붙이는 지시 (S1 ~ S7은 시험한 판, `long-generic.txt`는 시험용 긴 프롬프트) |
+| `check_basalt.py` | 서버가 금지 목록 방식의 조건을 갖췄는지 점검 |
 | `run_basalt_ko.py` | 프록시와 Basalt를 함께 띄우는 실행기 |
 | `run-basalt-ko.bat` | 실행기를 부르는 배치 파일 (고칠 값 네 개가 위쪽에 있음) |
 
@@ -56,7 +66,7 @@
    - `2. 어휘 대조`가 전부 일치해야 합니다. 불일치가 있으면 이 금지 목록을 쓰지 마세요.
    - `3. logit_bias 적용`에서 `none`은 한자가 나오고 `pairs`나 `object`는 0자여야 합니다.
    - `4. 결론`이 `--messages-mode translate --bias-format object`를 권하면 실행기의 기본값과 같으니 그대로 쓰면 됩니다. Basalt 0.6.2에서는 `chat pairs`가 HTTP 400, `messages`의 세 줄이 모두 한자가 나오는 것이 정상입니다.
-4. **bat 수정.** `run-basalt-ko.bat` 위쪽의 `BASALT_DIR`, `BASALT_ARGS`, `BASALT_PORT`, `KO_PORT`를 이 PC에 맞게 고칩니다. 점검이 기본값(`translate`, `object`)과 다른 값을 권했으면 실행 전에 `set KO_MESSAGES_MODE=inject`나 `set KO_BIAS_FORMAT=pairs`를 줍니다. bat은 영문만 들어 있어 인코딩 걱정 없이 고칠 수 있습니다.
+4. **bat 수정.** `run-basalt-ko.bat` 위쪽의 `BASALT_DIR`, `BASALT_ARGS`, `BASALT_PORT`, `KO_PORT`를 이 PC에 맞게 고칩니다. 실행 전에 `set KO_MODE=bias`를 줍니다(기본값은 지시 방식). 점검이 기본값(`translate`, `object`)과 다른 값을 권했으면 실행 전에 `set KO_MESSAGES_MODE=inject`나 `set KO_BIAS_FORMAT=pairs`를 줍니다. bat은 영문만 들어 있어 인코딩 걱정 없이 고칠 수 있습니다.
 5. **실행과 확인.** `run-basalt-ko.bat`으로 띄우고 프록시 포트로 요청을 보냅니다. 응답 헤더에 `X-Ko-Filter: on`이 있으면 필터가 걸린 것입니다.
 
    ```
@@ -75,7 +85,7 @@
 |---|---|
 | 점검에서 `logit_bias가 적용된 조합이 없습니다` | 이 Basalt 버전은 이 방식으로 막을 수 없음. 결과 파일(`check_basalt.json`)의 오류 문구를 기록 |
 | 점검의 `chat pairs`만 HTTP 400 | 정상. Basalt는 객체 형식만 받음 |
-| 프록시 경유 요청이 HTTP 400 (`not supported with parallel slots`) | Basalt를 `--parallel` 없이 띄워야 함 |
+| 프록시 경유 요청이 HTTP 400 (`not supported with parallel slots`) | 금지 목록 방식은 `--parallel`과 함께 못 씀. `KO_MODE=system`(지시 방식)으로 바꾸거나 Basalt를 `--parallel` 없이 띄움 |
 | 점검의 다른 줄에서 HTTP 400 | 오류 문구 확인. `model` 값이 문제면 `--model 이름`으로 서버가 받는 이름을 지정 |
 | 점검에서 HTTP 401 | `BASALT_API_KEY` 환경변수 |
 | `어휘 대조: 확인 불가` | 서버에 `/detokenize`, `/tokenize`가 없거나 형식이 다름. 3번 항목 결과로 판단하되 어휘는 미확인으로 기록 |
