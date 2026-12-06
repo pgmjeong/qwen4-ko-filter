@@ -57,6 +57,22 @@ Qwen4-35B-A3B 어휘(248,320개) 기준 금지 토큰 수:
 
 - Strata는 `/v1/messages`에서도 `logit_bias`를 받으므로 형식 변환 없이 금지 목록만 붙입니다(`--messages-mode inject`).
 - Qwen 4는 Strata가 공식 지원하지 않아 실험용 구성에서 측정했습니다.
+
+**Strata 0.2.28 (공식 Qwen4 엔진).** Strata 0.2.26부터 Qwen4-35B-A3B를 공식 지원합니다. 0.2.28(엔진 `strata` 0.1.75.1)에서 Unsloth UD-Q4_K_XL 원본 GGUF로 다시 쟀습니다(질문 6개 × 3회, `/v1/messages`, 답변과 생각 구간 합계).
+
+| 조건 | 한자 (3회) | 다른 문자 (3회 평균) | 속도 |
+|---|---|---|---|
+| 필터 없음 | 370, 400, 392 | 26.3 | 78.0 tok/s |
+| 프록시 `foreign` | 0, 0, 0 | 0 | 78.7 tok/s |
+| S6 지시만 (`--no-bias --system-append`) | 152, 154, 179 | 16.7 | 78.1 tok/s |
+| LoRA 병합 GGUF | 358, 430, 105 | 1.0 | 65.5 tok/s (MTP 꺼짐) |
+| LoRA 병합 GGUF + 프록시 | 0, 2, 0 | 0 | 68.0 tok/s (MTP 꺼짐) |
+
+- `logit_bias`는 0.2.25와 같이 `/v1/chat/completions`, `/v1/messages` 모두, pairs와 object 형식 모두 받습니다. 금지 목록도 0.2.25 것과 같습니다. 프록시 사용법은 그대로입니다.
+- Qwen4에서는 S6 지시만으로 한자가 58%만 줄었고, LoRA 병합본은 효과가 작고 회차마다 흔들렸습니다. Qwen4에는 프록시 금지 목록을 권합니다.
+- 금지 목록은 괄호 병기 자리에서 엉뚱한 대체물(`유비( lưu비 )`)을 만들 때가 있고, 바이트 조각으로 조립되는 희귀 한자(CJK 확장 B)는 막지 못합니다.
+- 윈도우 CUDA 12 엔진 패키지에는 sm_70(V100) 코드가 있고, CUDA 13 패키지에는 없습니다(sm_75부터).
+- 설치, 오프라인 파일 목록, LoRA 병합본의 MTP 결함은 [RESULTS-strata-0.2.28.md](RESULTS-strata-0.2.28.md)에 있습니다.
 - 기존 애드온(`qwen38-fn-ko-output`)과의 비교, 재현 명령, 실패한 시도는 [RESULTS-strata.md](RESULTS-strata.md)에 있습니다. 원자료는 `results` 폴더, 측정 스크립트는 `strata_eval.py`입니다.
 
 ### LoRA와 비교 (llama.cpp)
@@ -127,6 +143,8 @@ Strata를 내부 포트로 띄우고 프록시가 원래 포트를 받게 합니
 python3 ko_filter_proxy.py --tokenizer /path/to/pack/tokenizer --messages-mode inject --listen-port 8080 --upstream-port 8081
 ```
 
+Strata 0.2.28에서는 setup이 만든 pack의 `tokenizer` 폴더(`<데이터 폴더>/packs/qwen4-35b-a3b-ud-q4_k_xl/tokenizer`)를 씁니다.
+
 ### Basalt
 
 Basalt의 `.basalt` 팩은 어휘를 직접 읽을 수 없어서, GGUF에서 금지 목록을 미리 파일로 만들어 씁니다. Basalt 0.6.2는 `logit_bias`를 `/v1/chat/completions`에서 객체 형식(`{"id": -100}`)으로만 받으므로 프록시 옵션이 Strata와 다릅니다.
@@ -174,9 +192,9 @@ Basalt에는 LoRA 옵션이 없어서, `basalt/basalt_lora_merge.py`로 팩 사�
 
 병합 방법, 적용 확인, 오프라인 PC로 옮기는 방법은 [basalt/RESULTS-basalt-lora.md](basalt/RESULTS-basalt-lora.md)에 있습니다. 시험 지시서는 [HANDOFF-basalt-lora.md](HANDOFF-basalt-lora.md)입니다.
 
-#### `--parallel`에서: LoRA 병합 팩 + 시스템 프롬프트 지시
+#### `--parallel`에서: 시스템 프롬프트 지시
 
-Basalt를 `--parallel`로 띄우면 `logit_bias`를 쓸 수 없으므로, LoRA A 병합 팩에 한자를 쓰지 말라는 지시([basalt/sysprompt/S6.txt](basalt/sysprompt/S6.txt))를 시스템 프롬프트로 더했습니다. 프록시를 `--no-bias --system-append`로 띄우면 클라이언트의 시스템 프롬프트 뒤에 지시를 붙여 줍니다.
+Basalt를 `--parallel`로 띄우면 `logit_bias`를 쓸 수 없으므로, 한자를 쓰지 말라는 지시([basalt/sysprompt/S6.txt](basalt/sysprompt/S6.txt))를 시스템 프롬프트로 더했습니다. 프록시를 `--no-bias --system-append`로 띄우면 클라이언트의 시스템 프롬프트 뒤에 지시를 붙여 줍니다.
 
 ```
 python ko_filter_proxy.py --no-bias --system-append basalt/sysprompt/S6.txt --listen-port 8090 --upstream-port 8080
@@ -194,6 +212,20 @@ DGX Spark, A 병합 팩, `--parallel 2`, 넓은 질문 23개 × 3회(한자가 �
 - "한글로만 쓰라"는 지시(S1, S2)는 영어 용어까지 줄였습니다. S6은 규칙을 한자에만 한정하고 영어 용어, 코드, 명령어는 평소대로 쓰라고 적어 이 문제를 피했습니다. 그래도 `어텐션(Attention)` 같은 한국어(영어) 병기는 거의 사라집니다(70 → 1).
 - 생각 구간의 한자는 줄기만 하고 없어지지 않습니다. 고사성어처럼 한자가 정보인 답변에서는 한자가 빠집니다.
 - 질문은 일반 한국어 질문과 짧은 코드 질문입니다. 긴 코딩 작업과 윈도우에서는 재지 않았습니다.
+
+**코딩 작업 (과제 29개, 조건당 1회).** C, C++, C#, Python(한국어 Doxygen 주석), PowerShell(주석 기반 도움말), HWPX XML 편집으로 쟀습니다. `--parallel 2`, `--max-context 32768`입니다.
+
+| 구성 | 답변의 한자 | 생각 구간 한자 | 식별자, 주석만 달기, 버그 수정 |
+|---|---|---|---|
+| 원본 팩 | 4자 (주석 속 `多余`, `字节`) | 26 | 모두 통과 |
+| A 병합 팩 | 0 | 2 | 모두 통과 |
+| A 병합 팩 + S6 | 0 | 16 | 모두 통과 |
+| **원본 팩 + S6** | **0** | 47 | 모두 통과 |
+
+- 코딩 용도에는 **원본 팩 + S6**을 권합니다. 병합 팩을 더해도 답변의 한자는 같고, LoRA가 식별자·키워드·태그를 틀리게 한 예는 없었지만 쓸 이유도 없었습니다.
+- 문법·도움말·XML 실패 몇 건은 구성 사이에 흩어져 있어 1회 측정으로는 구분되지 않습니다.
+- 이 모델은 코딩 과제에서 생각 구간만 4,500 ~ 13,000토큰을 씁니다. 컨텍스트 8192로는 모자라서 32768, `max_tokens` 16000으로 쟀습니다.
+- 자세한 결과는 [basalt/RESULTS-basalt-coding.md](basalt/RESULTS-basalt-coding.md), 시험 지시서는 [HANDOFF-basalt-coding.md](HANDOFF-basalt-coding.md)입니다.
 
 `basalt/run_basalt_ko.py`와 `run-basalt-ko.bat`은 이 방식(`KO_MODE=system`)이 기본입니다. 금지 목록 방식은 `KO_MODE=bias`입니다. 자세한 결과는 [basalt/RESULTS-basalt-sysprompt.md](basalt/RESULTS-basalt-sysprompt.md), 시험 지시서는 [HANDOFF-basalt-sysprompt.md](HANDOFF-basalt-sysprompt.md)입니다.
 
