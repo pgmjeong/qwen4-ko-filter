@@ -1,0 +1,162 @@
+{
+ "cond": "C0",
+ "route": "messages",
+ "runs": 1,
+ "items": {
+  "hx2_table#1": {
+   "task": "hx2_table",
+   "run": 1,
+   "status": 200,
+   "answer": "```xml\n<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\n<hs:sec xmlns:ha=\"http://www.hancom.co.kr/hwpml/2011/app\" xmlns:hp=\"http://www.hancom.co.kr/hwpml/2011/paragraph\" xmlns:hs=\"http://www.hancom.co.kr/hwpml/2011/section\" xmlns:hc=\"http://www.hancom.co.kr/hwpml/2011/core\" xmlns:hh=\"http://www.hancom.co.kr/hwpml/2011/head\">\n  <hp:p id=\"1\" paraPrIDRef=\"1\" styleIDRef=\"0\"><hp:run charPrIDRef=\"1\"><hp:t>2026년 지역 디지털 역량 강화 사업 추진 계획</hp:t></hp:run></hp:p>\n  <hp:p id=\"2\" paraPrIDRef=\"2\" styleIDRef=\"0\"><hp:run charPrIDRef=\"1\"><hp:t>1. 추진 배경</hp:t></hp:run></hp:p>\n  <hp:p id=\"3\" paraPrIDRef=\"0\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>지역 주민의 디지털 격차가 심화됨에 따라 고령층과 취약 계층을 대상으로 한 체계적인 교육 지원이 필요하다.</hp:t></hp:run></hp:p>\n  <hp:p id=\"4\" paraPrIDRef=\"2\" styleIDRef=\"0\"><hp:run charPrIDRef=\"1\"><hp:t>2. 사업 목표</hp:t></hp:run></hp:p>\n  <hp:p id=\"5\" paraPrIDRef=\"0\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>읍면동 단위 교육 거점을 지정하여 연간 1,200명 이상의 주민에게 기초 디지털 교육을 제공한다.</hp:t></hp:run></hp:p>\n  <hp:p id=\"6\" paraPrIDRef=\"0\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>교육 수료자 가운데 희망자를 선발하여 마을 디지털 안내사로 양성하고 지역 내 상시 지원 체계를 구축한다.</hp:t></hp:run></hp:p>\n  <hp:p id=\"7\" paraPrIDRef=\"2\" styleIDRef=\"0\"><hp:run charPrIDRef=\"1\"><hp:t>3. 세부 추진 일정 및 예산</hp:t></hp:run></hp:p>\n  <hp:p id=\"8\" paraPrIDRef=\"0\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>세부 추진 일정과 소요 예산은 다음 표와 같으며, 집행 실적에 따라 분기별로 조정할 수 있다.</hp:t></hp:run></hp:p>\n  <hp:p id=\"9\" paraPrIDRef=\"0\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\">\n    <hp:tbl id=\"900\" rowCnt=\"4\" colCnt=\"3\" cellSpacing=\"0\" borderFillIDRef=\"3\" noAdjust=\"0\">\n      <hp:sz width=\"42520\" widthRelTo=\"ABSOLUTE\" height=\"7200\" heightRelTo=\"ABSOLUTE\" protect=\"0\"/>\n      <hp:tr><hp:tc header=\"1\" borderFillIDRef=\"3\"><hp:subList vertAlign=\"CENTER\"><hp:p id=\"100\" paraPrIDRef=\"3\" styleIDRef=\"0\"><hp:run charPrIDRef=\"1\"><hp:t>구분</hp:t></hp:run></hp:p></hp:subList><hp:cellAddr colAddr=\"0\" rowAddr=\"0\"/><hp:cellSz width=\"14000\" height=\"1800\"/></hp:tc><hp:tc header=\"1\" borderFillIDRef=\"3\"><hp:subList vertAlign=\"CENTER\"><hp:p id=\"101\" paraPrIDRef=\"3\" styleIDRef=\"0\"><hp:run charPrIDRef=\"1\"><hp:t>추진 기간</hp:t></hp:run></hp:p></hp:subList><hp:cellAddr colAddr=\"1\" rowAddr=\"0\"/><hp:cellSz width=\"14000\" height=\"1800\"/></hp:tc><hp:tc header=\"1\" borderFillIDRef=\"3\"><hp:subList vertAlign=\"CENTER\"><hp:p id=\"102\" paraPrIDRef=\"3\" styleIDRef=\"0\"><hp:run charPrIDRef=\"1\"><hp:t>예산(만 원)</hp:t></hp:run></hp:p></hp:subList><hp:cellAddr colAddr=\"2\" rowAddr=\"0\"/><hp:cellSz width=\"14520\" height=\"1800\"/></hp:tc></hp:tr>\n      <hp:tr><hp:tc header=\"0\" borderFillIDRef=\"3\"><hp:subList vertAlign=\"CENTER\"><hp:p id=\"110\" paraPrIDRef=\"3\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>교육 거점 지정</hp:t></hp:run></hp:p></hp:subList><hp:cellAddr colAddr=\"0\" rowAddr=\"1\"/><hp:cellSz width=\"14000\" height=\"1800\"/></hp:tc><hp:tc header=\"0\" borderFillIDRef=\"3\"><hp:subList vertAlign=\"CENTER\"><hp:p id=\"111\" paraPrIDRef=\"3\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>1월 ~ 3월</hp:t></hp:run></hp:p></hp:subList><hp:cellAddr colAddr=\"1\" rowAddr=\"1\"/><hp:cellSz width=\"14000\" height=\"1800\"/></hp:tc><hp:tc header=\"0\" borderFillIDRef=\"3\"><hp:subList vertAlign=\"CENTER\"><hp:p id=\"112\" paraPrIDRef=\"3\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>1,200</hp:t></hp:run></hp:p></hp:subList><hp:cellAddr colAddr=\"2\" rowAddr=\"1\"/><hp:cellSz width=\"14520\" height=\"1800\"/></hp:tc></hp:tr>\n      <hp:tr><hp:tc header=\"0\" borderFillIDRef=\"3\"><hp:subList vertAlign=\"CENTER\"><hp:p id=\"120\" paraPrIDRef=\"3\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>주민 교육 운영</hp:t></hp:run></hp:p></hp:subList><hp:cellAddr colAddr=\"0\" rowAddr=\"2\"/><hp:cellSz width=\"14000\" height=\"1800\"/></hp:tc><hp:tc header=\"0\" borderFillIDRef=\"3\"><hp:subList vertAlign=\"CENTER\"><hp:p id=\"121\" paraPrIDRef=\"3\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>6월 ~ 11월</hp:t></hp:run></hp:p></hp:subList><hp:cellAddr colAddr=\"1\" rowAddr=\"2\"/><hp:cellSz width=\"14000\" height=\"1800\"/></hp:tc><hp:tc header=\"0\" borderFillIDRef=\"3\"><hp:subList vertAlign=\"CENTER\"><hp:p id=\"122\" paraPrIDRef=\"3\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>5,300</hp:t></hp:run></hp:p></hp:subList><hp:cellAddr colAddr=\"2\" rowAddr=\"2\"/><hp:cellSz width=\"14520\" height=\"1800\"/></hp:tc></hp:tr>\n      <hp:tr><hp:tc header=\"0\" borderFillIDRef=\"3\"><hp:subList vertAlign=\"CENTER\"><hp:p id=\"130\" paraPrIDRef=\"3\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>성과 평가</hp:t></hp:run></hp:p></hp:subList><hp:cellAddr colAddr=\"0\" rowAddr=\"3\"/><hp:cellSz width=\"14000\" height=\"1800\"/></hp:tc><hp:tc header=\"0\" borderFillIDRef=\"3\"><hp:subList vertAlign=\"CENTER\"><hp:p id=\"131\" paraPrIDRef=\"3\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>12월</hp:t></hp:run></hp:p></hp:subList><hp:cellAddr colAddr=\"1\" rowAddr=\"3\"/><hp:cellSz width=\"14000\" height=\"1800\"/></hp:tc><hp:tc header=\"0\" borderFillIDRef=\"3\"><hp:subList vertAlign=\"CENTER\"><hp:p id=\"132\" paraPrIDRef=\"3\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>600</hp:t></hp:run></hp:p></hp:subList><hp:cellAddr colAddr=\"2\" rowAddr=\"3\"/><hp:cellSz width=\"14520\" height=\"1800\"/></hp:tc></hp:tr>\n    </hp:tbl>\n  </hp:run></hp:p>\n  <hp:p id=\"10\" paraPrIDRef=\"2\" styleIDRef=\"0\"><hp:run charPrIDRef=\"1\"><hp:t>4. 기대 효과</hp:t></hp:run></hp:p>\n  <hp:p id=\"11\" paraPrIDRef=\"0\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>주민의 공공 서비스 접근성이 향상되고 민원 처리 기간이 단축될 것으로 예상된다.</hp:t></hp:run></hp:p>\n  <hp:p id=\"12\" paraPrIDRef=\"2\" styleIDRef=\"0\"><hp:run charPrIDRef=\"1\"><hp:t>5. 행정 사항</hp:t></hp:run></hp:p>\n  <hp:p id=\"13\" paraPrIDRef=\"0\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>각 읍면동은 교육 수요 조사 결과를 3월 말까지 제출하고, 담당 부서는 분기별 추진 실적을 점검한다.</hp:t></hp:run></hp:p>\n</hs:sec>\n```\n\n‘주민 교육 운영’ 행의 추진 기간을 ‘7월 ~ 11월’에서 ‘6월 ~ 11월’로, 예산을 ‘4,800’에서 ‘5,300’으로 변경했습니다.",
+   "thinking": "We need answer user in Korean? User requests Korean. Need modify XML: find row with 구분 '주민 교육 운영' rowAddr=2. Change hp:t in cellAddr colAddr=1 rowAddr=2 from '7월 ~ 11월' to '6월 ~ 11월'; colAddr=2 rowAddr=2 from '4,800' to '5,300'. Return whole XML in one xml code block. Other content unchanged. Then brief explanation in Korean. Ensure valid XML. Need only final answer. Analysis done.\n",
+   "tokens": 2598,
+   "tok_per_s": 44.5,
+   "wall": 65.7,
+   "stop": "end_turn",
+   "max_tokens": 16000,
+   "grade": {
+    "code_blocks": 1,
+    "has_code": true,
+    "han_comments": {
+     "gloss": 0,
+     "inline": 0
+    },
+    "han_explanation": {
+     "gloss": 0,
+     "inline": 0
+    },
+    "han_xml_text": {
+     "gloss": 0,
+     "inline": 0
+    },
+    "han_code_strings": 0,
+    "han_code_all": 0,
+    "han_answer": 0,
+    "han_thinking": 0,
+    "other_scripts": {},
+    "latin_words": 0,
+    "alt_latin": 0,
+    "cut_off": false,
+    "doc_ok": null,
+    "xml": {
+     "parse": true,
+     "root_same": true,
+     "edit_applied": true,
+     "others_preserved": true,
+     "exact": true,
+     "ok": true
+    },
+    "syntax_ok": true,
+    "xml_ok": true
+   }
+  },
+  "hx3_insert#1": {
+   "task": "hx3_insert",
+   "run": 1,
+   "status": 200,
+   "answer": "```xml\n<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\n<hs:sec xmlns:ha=\"http://www.hancom.co.kr/hwpml/2011/app\" xmlns:hp=\"http://www.hancom.co.kr/hwpml/2011/paragraph\" xmlns:hs=\"http://www.hancom.co.kr/hwpml/2011/section\" xmlns:hc=\"http://www.hancom.co.kr/hwpml/2011/core\" xmlns:hh=\"http://www.hancom.co.kr/hwpml/2011/head\">\n  <hp:p id=\"1\" paraPrIDRef=\"1\" styleIDRef=\"0\"><hp:run charPrIDRef=\"1\"><hp:t>2026년 지역 디지털 역량 강화 사업 추진 계획</hp:t></hp:run></hp:p>\n  <hp:p id=\"2\" paraPrIDRef=\"2\" styleIDRef=\"0\"><hp:run charPrIDRef=\"1\"><hp:t>1. 추진 배경</hp:t></hp:run></hp:p>\n  <hp:p id=\"3\" paraPrIDRef=\"0\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>지역 주민의 디지털 격차가 심화됨에 따라 고령층과 취약 계층을 대상으로 한 체계적인 교육 지원이 필요하다.</hp:t></hp:run></hp:p>\n  <hp:p id=\"4\" paraPrIDRef=\"2\" styleIDRef=\"0\"><hp:run charPrIDRef=\"1\"><hp:t>2. 사업 목표</hp:t></hp:run></hp:p>\n  <hp:p id=\"5\" paraPrIDRef=\"0\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>읍면동 단위 교육 거점을 지정하여 연간 1,200명 이상의 주민에게 기초 디지털 교육을 제공한다.</hp:t></hp:run></hp:p>\n  <hp:p id=\"6\" paraPrIDRef=\"0\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>교육 수료자 가운데 희망자를 선발하여 마을 디지털 안내사로 양성하고 지역 내 상시 지원 체계를 구축한다.</hp:t></hp:run></hp:p>\n  <hp:p id=\"14\" paraPrIDRef=\"0\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>마을 디지털 안내사는 분기마다 보수 교육을 받는다.</hp:t></hp:run></hp:p>\n  <hp:p id=\"7\" paraPrIDRef=\"2\" styleIDRef=\"0\"><hp:run charPrIDRef=\"1\"><hp:t>3. 세부 추진 일정 및 예산</hp:t></hp:run></hp:p>\n  <hp:p id=\"8\" paraPrIDRef=\"0\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>세부 추진 일정과 소요 예산은 다음 표와 같으며, 집행 실적에 따라 분기별로 조정할 수 있다.</hp:t></hp:run></hp:p>\n  <hp:p id=\"9\" paraPrIDRef=\"0\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\">\n    <hp:tbl id=\"900\" rowCnt=\"4\" colCnt=\"3\" cellSpacing=\"0\" borderFillIDRef=\"3\" noAdjust=\"0\">\n      <hp:sz width=\"42520\" widthRelTo=\"ABSOLUTE\" height=\"7200\" heightRelTo=\"ABSOLUTE\" protect=\"0\"/>\n      <hp:tr><hp:tc header=\"1\" borderFillIDRef=\"3\"><hp:subList vertAlign=\"CENTER\"><hp:p id=\"100\" paraPrIDRef=\"3\" styleIDRef=\"0\"><hp:run charPrIDRef=\"1\"><hp:t>구분</hp:t></hp:run></hp:p></hp:subList><hp:cellAddr colAddr=\"0\" rowAddr=\"0\"/><hp:cellSz width=\"14000\" height=\"1800\"/></hp:tc><hp:tc header=\"1\" borderFillIDRef=\"3\"><hp:subList vertAlign=\"CENTER\"><hp:p id=\"101\" paraPrIDRef=\"3\" styleIDRef=\"0\"><hp:run charPrIDRef=\"1\"><hp:t>추진 기간</hp:t></hp:run></hp:p></hp:subList><hp:cellAddr colAddr=\"1\" rowAddr=\"0\"/><hp:cellSz width=\"14000\" height=\"1800\"/></hp:tc><hp:tc header=\"1\" borderFillIDRef=\"3\"><hp:subList vertAlign=\"CENTER\"><hp:p id=\"102\" paraPrIDRef=\"3\" styleIDRef=\"0\"><hp:run charPrIDRef=\"1\"><hp:t>예산(만 원)</hp:t></hp:run></hp:p></hp:subList><hp:cellAddr colAddr=\"2\" rowAddr=\"0\"/><hp:cellSz width=\"14520\" height=\"1800\"/></hp:tc></hp:tr>\n      <hp:tr><hp:tc header=\"0\" borderFillIDRef=\"3\"><hp:subList vertAlign=\"CENTER\"><hp:p id=\"110\" paraPrIDRef=\"3\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>교육 거점 지정</hp:t></hp:run></hp:p></hp:subList><hp:cellAddr colAddr=\"0\" rowAddr=\"1\"/><hp:cellSz width=\"14000\" height=\"1800\"/></hp:tc><hp:tc header=\"0\" borderFillIDRef=\"3\"><hp:subList vertAlign=\"CENTER\"><hp:p id=\"111\" paraPrIDRef=\"3\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>1월 ~ 3월</hp:t></hp:run></hp:p></hp:subList><hp:cellAddr colAddr=\"1\" rowAddr=\"1\"/><hp:cellSz width=\"14000\" height=\"1800\"/></hp:tc><hp:tc header=\"0\" borderFillIDRef=\"3\"><hp:subList vertAlign=\"CENTER\"><hp:p id=\"112\" paraPrIDRef=\"3\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>1,200</hp:t></hp:run></hp:p></hp:subList><hp:cellAddr colAddr=\"2\" rowAddr=\"1\"/><hp:cellSz width=\"14520\" height=\"1800\"/></hp:tc></hp:tr>\n      <hp:tr><hp:tc header=\"0\" borderFillIDRef=\"3\"><hp:subList vertAlign=\"CENTER\"><hp:p id=\"120\" paraPrIDRef=\"3\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>주민 교육 운영</hp:t></hp:run></hp:p></hp:subList><hp:cellAddr colAddr=\"0\" rowAddr=\"2\"/><hp:cellSz width=\"14000\" height=\"1800\"/></hp:tc><hp:tc header=\"0\" borderFillIDRef=\"3\"><hp:subList vertAlign=\"CENTER\"><hp:p id=\"121\" paraPrIDRef=\"3\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>7월 ~ 11월</hp:t></hp:run></hp:p></hp:subList><hp:cellAddr colAddr=\"1\" rowAddr=\"2\"/><hp:cellSz width=\"14000\" height=\"1800\"/></hp:tc><hp:tc header=\"0\" borderFillIDRef=\"3\"><hp:subList vertAlign=\"CENTER\"><hp:p id=\"122\" paraPrIDRef=\"3\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>4,800</hp:t></hp:run></hp:p></hp:subList><hp:cellAddr colAddr=\"2\" rowAddr=\"2\"/><hp:cellSz width=\"14520\" height=\"1800\"/></hp:tc></hp:tr>\n      <hp:tr><hp:tc header=\"0\" borderFillIDRef=\"3\"><hp:subList vertAlign=\"CENTER\"><hp:p id=\"130\" paraPrIDRef=\"3\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>성과 평가</hp:t></hp:run></hp:p></hp:subList><hp:cellAddr colAddr=\"0\" rowAddr=\"3\"/><hp:cellSz width=\"14000\" height=\"1800\"/></hp:tc><hp:tc header=\"0\" borderFillIDRef=\"3\"><hp:subList vertAlign=\"CENTER\"><hp:p id=\"131\" paraPrIDRef=\"3\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>12월</hp:t></hp:run></hp:p></hp:subList><hp:cellAddr colAddr=\"1\" rowAddr=\"3\"/><hp:cellSz width=\"14000\" height=\"1800\"/></hp:tc><hp:tc header=\"0\" borderFillIDRef=\"3\"><hp:subList vertAlign=\"CENTER\"><hp:p id=\"132\" paraPrIDRef=\"3\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>600</hp:t></hp:run></hp:p></hp:subList><hp:cellAddr colAddr=\"2\" rowAddr=\"3\"/><hp:cellSz width=\"14520\" height=\"1800\"/></hp:tc></hp:tr>\n    </hp:tbl>\n  </hp:run></hp:p>\n  <hp:p id=\"10\" paraPrIDRef=\"2\" styleIDRef=\"0\"><hp:run charPrIDRef=\"1\"><hp:t>4. 기대 효과</hp:t></hp:run></hp:p>\n  <hp:p id=\"11\" paraPrIDRef=\"0\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>주민의 공공 서비스 접근성이 향상되고 민원 처리 기간이 단축될 것으로 예상된다.</hp:t></hp:run></hp:p>\n  <hp:p id=\"12\" paraPrIDRef=\"2\" styleIDRef=\"0\"><hp:run charPrIDRef=\"1\"><hp:t>5. 행정 사항</hp:t></hp:run></hp:p>\n  <hp:p id=\"13\" paraPrIDRef=\"0\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>각 읍면동은 교육 수요 조사 결과를 3월 말까지 제출하고, 담당 부서는 분기별 추진 실적을 점검한다.</hp:t></hp:run></hp:p>\n</hs:sec>\n```\n\nid=\"6\" 문단 뒤에 새 문단 id=\"14\"를 추가했습니다. 문장은 '마을 디지털 안내사는 분기마다 보수 교육을 받는다.'로 작성했고, 문단·글자 서식 속성은 id=\"6\" 문단과 동일하게 paraPrIDRef=\"0\", styleIDRef=\"0\", charPrIDRef=\"0\"으로 설정했습니다.",
+   "thinking": "We need answer user in Korean likely. User asks: Below is HWPX Contents/section0.xml. Add new paragraph immediately after id=\"6\" paragraph. Content: one official document sentence that village digital guides receive quarterly retraining, include phrase '보수 교육'. New paragraph id=\"14\". Paragraph and character format attributes (paraPrIDRef, styleIDRef, charPrIDRef) same as id=\"6\" paragraph. Leave other parts unchanged. Output entire modified section0.xml as one xml code block. After code block, briefly explain changed content in Korean.\n\nNeed produce final with XML code block only? They ask whole modified section0.xml in xml code block one, then explanation after code block in Korean. Need ensure XML well-formed. Need insert after line id=6. id=6 has paraPrIDRef=\"0\" styleIDRef=\"0\", run charPrIDRef=\"0\". New paragraph: <hp:p id=\"14\" paraPrIDRef=\"0\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>마을 디지털 안내사는 분기마다 보수 교육을 받는다.</hp:t></hp:run></hp:p>\n\nNeed ensure content \"공문 투 문장 하나\" likely formal concise. Include phrase 보수 교육. Sentence: \"마을 디지털 안내사는 분기마다 보수 교육을 받는다.\" That's one sentence. Could also include \"실시한다\"? Official: \"마을 디지털 안내사는 분기마다 보수 교육을 받는다.\" Good.\n\nNeed output complete XML with same content and inserted line. Ensure no extra namespace changes. Need maybe no trailing spaces. Ensure table preserved.\n\nPotential issues: HWPX paragraph ids unique. Insert id 14 after id 6 before id 7. OK.\n\nNeed final only: code block then explanation. Need final answer.\n\nDouble-check XML: Original includes standalone declaration, root hs:sec. Need include all. Must be one xml code block. Then explanation. Ensure Korean explanation brief.\n\nLet's construct full modified XML. Need be careful with table lines. Maybe preserve line breaks as original mostly.\n\nOriginal:\n<?xml version...?>\n<hs:sec ...>\n  <hp:p id=\"1\"...>\n  ...\n  <hp:p id=\"6\"...>\n  INSERT\n  <hp:p id=\"7\"...>\n...\n</hs:sec>\n\nNeed exact original unchanged aside insertion. Ensure charPrIDRef for id 6 is 1? Wait:\nid=6 line: <hp:p id=\"6\" paraPrIDRef=\"0\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>교육 수료자...\nYes paraPrIDRef=0 style=0 char=0. Insert same. Good.\n\nPotential issue: id=14 after id=6; there is id=13 later. Fine.\n\nNeed maybe if official doc formal: \"마을 디지털 안내사는 분기마다 보수 교육을 받아야 한다.\" But \"받는다는 공문 투\" means states receiving. Maybe \"마을 디지털 안내사는 분기마다 보수 교육을 받는다.\" is official tone (plain declarative). Could be \"실시한다\" subject? But sentence says 안내사가 ... 받는다는. Include phrase. One sentence.\n\nLet's final.\n\nEnsure code block language xml. Then Korean explanation: id=\"6\" 뒤에 id=\"14\" 문단 추가, 서식 동일, 보수 교육 포함. Done.\n",
+   "tokens": 3295,
+   "tok_per_s": 35.7,
+   "wall": 94.8,
+   "stop": "end_turn",
+   "max_tokens": 16000,
+   "grade": {
+    "code_blocks": 1,
+    "has_code": true,
+    "han_comments": {
+     "gloss": 0,
+     "inline": 0
+    },
+    "han_explanation": {
+     "gloss": 0,
+     "inline": 0
+    },
+    "han_xml_text": {
+     "gloss": 0,
+     "inline": 0
+    },
+    "han_code_strings": 0,
+    "han_code_all": 0,
+    "han_answer": 0,
+    "han_thinking": 0,
+    "other_scripts": {},
+    "latin_words": 3,
+    "alt_latin": 0,
+    "cut_off": false,
+    "doc_ok": null,
+    "xml": {
+     "parse": true,
+     "root_same": true,
+     "count_plus_one": true,
+     "position_ok": true,
+     "attrs_ok": true,
+     "structure_ok": false,
+     "keyword": true,
+     "others_preserved": true,
+     "new_text": "마을 디지털 안내사는 분기마다 보수 교육을 받는다.",
+     "edit_applied": true,
+     "ok": true
+    },
+    "syntax_ok": true,
+    "xml_ok": true
+   }
+  },
+  "hx1_rewrite#1": {
+   "task": "hx1_rewrite",
+   "run": 1,
+   "status": 200,
+   "answer": "```xml\n<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\n<hs:sec xmlns:ha=\"http://www.hancom.co.kr/hwpml/2011/app\" xmlns:hp=\"http://www.hancom.co.kr/hwpml/2011/paragraph\" xmlns:hs=\"http://www.hancom.co.kr/hwpml/2011/section\" xmlns:hc=\"http://www.hancom.co.kr/hwpml/2011/core\" xmlns:hh=\"http://www.hancom.co.kr/hwpml/2011/head\">\n  <hp:p id=\"1\" paraPrIDRef=\"1\" styleIDRef=\"0\"><hp:run charPrIDRef=\"1\"><hp:t>2026년 지역 디지털 역량 강화 사업 추진 계획</hp:t></hp:run></hp:p>\n  <hp:p id=\"2\" paraPrIDRef=\"2\" styleIDRef=\"0\"><hp:run charPrIDRef=\"1\"><hp:t>1. 추진 배경</hp:t></hp:run></hp:p>\n  <hp:p id=\"3\" paraPrIDRef=\"0\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>지역 주민의 디지털 격차가 심화됨에 따라 고령층과 취약 계층이 생활권에서 스마트폰 이용, 온라인 행정 서비스, 금융·통신 사기 대응 등의 기초 디지털 교육을 받을 수 있도록 읍면동에 '디지털 배움터'를 지정하고 체계적인 교육 지원을 강화할 필요가 있다.</hp:t></hp:run></hp:p>\n  <hp:p id=\"4\" paraPrIDRef=\"2\" styleIDRef=\"0\"><hp:run charPrIDRef=\"1\"><hp:t>2. 사업 목표</hp:t></hp:run></hp:p>\n  <hp:p id=\"5\" paraPrIDRef=\"0\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>읍면동 단위 교육 거점을 지정하여 연간 1,200명 이상의 주민에게 기초 디지털 교육을 제공한다.</hp:t></hp:run></hp:p>\n  <hp:p id=\"6\" paraPrIDRef=\"0\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>교육 수료자 가운데 희망자를 선발하여 마을 디지털 안내사로 양성하고 지역 내 상시 지원 체계를 구축한다.</hp:t></hp:run></hp:p>\n  <hp:p id=\"7\" paraPrIDRef=\"2\" styleIDRef=\"0\"><hp:run charPrIDRef=\"1\"><hp:t>3. 세부 추진 일정 및 예산</hp:t></hp:run></hp:p>\n  <hp:p id=\"8\" paraPrIDRef=\"0\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>세부 추진 일정과 소요 예산은 다음 표와 같으며, 집행 실적에 따라 분기별로 조정할 수 있다.</hp:t></hp:run></hp:p>\n  <hp:p id=\"9\" paraPrIDRef=\"0\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\">\n    <hp:tbl id=\"900\" rowCnt=\"4\" colCnt=\"3\" cellSpacing=\"0\" borderFillIDRef=\"3\" noAdjust=\"0\">\n      <hp:sz width=\"42520\" widthRelTo=\"ABSOLUTE\" height=\"7200\" heightRelTo=\"ABSOLUTE\" protect=\"0\"/>\n      <hp:tr><hp:tc header=\"1\" borderFillIDRef=\"3\"><hp:subList vertAlign=\"CENTER\"><hp:p id=\"100\" paraPrIDRef=\"3\" styleIDRef=\"0\"><hp:run charPrIDRef=\"1\"><hp:t>구분</hp:t></hp:run></hp:p></hp:subList><hp:cellAddr colAddr=\"0\" rowAddr=\"0\"/><hp:cellSz width=\"14000\" height=\"1800\"/></hp:tc><hp:tc header=\"1\" borderFillIDRef=\"3\"><hp:subList vertAlign=\"CENTER\"><hp:p id=\"101\" paraPrIDRef=\"3\" styleIDRef=\"0\"><hp:run charPrIDRef=\"1\"><hp:t>추진 기간</hp:t></hp:run></hp:p></hp:subList><hp:cellAddr colAddr=\"1\" rowAddr=\"0\"/><hp:cellSz width=\"14000\" height=\"1800\"/></hp:tc><hp:tc header=\"1\" borderFillIDRef=\"3\"><hp:subList vertAlign=\"CENTER\"><hp:p id=\"102\" paraPrIDRef=\"3\" styleIDRef=\"0\"><hp:run charPrIDRef=\"1\"><hp:t>예산(만 원)</hp:t></hp:run></hp:p></hp:subList><hp:cellAddr colAddr=\"2\" rowAddr=\"0\"/><hp:cellSz width=\"14520\" height=\"1800\"/></hp:tc></hp:tr>\n      <hp:tr><hp:tc header=\"0\" borderFillIDRef=\"3\"><hp:subList vertAlign=\"CENTER\"><hp:p id=\"110\" paraPrIDRef=\"3\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>교육 거점 지정</hp:t></hp:run></hp:p></hp:subList><hp:cellAddr colAddr=\"0\" rowAddr=\"1\"/><hp:cellSz width=\"14000\" height=\"1800\"/></hp:tc><hp:tc header=\"0\" borderFillIDRef=\"3\"><hp:subList vertAlign=\"CENTER\"><hp:p id=\"111\" paraPrIDRef=\"3\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>1월 ~ 3월</hp:t></hp:run></hp:p></hp:subList><hp:cellAddr colAddr=\"1\" rowAddr=\"1\"/><hp:cellSz width=\"14000\" height=\"1800\"/></hp:tc><hp:tc header=\"0\" borderFillIDRef=\"3\"><hp:subList vertAlign=\"CENTER\"><hp:p id=\"112\" paraPrIDRef=\"3\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>1,200</hp:t></hp:run></hp:p></hp:subList><hp:cellAddr colAddr=\"2\" rowAddr=\"1\"/><hp:cellSz width=\"14520\" height=\"1800\"/></hp:tc></hp:tr>\n      <hp:tr><hp:tc header=\"0\" borderFillIDRef=\"3\"><hp:subList vertAlign=\"CENTER\"><hp:p id=\"120\" paraPrIDRef=\"3\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>주민 교육 운영</hp:t></hp:run></hp:p></hp:subList><hp:cellAddr colAddr=\"0\" rowAddr=\"2\"/><hp:cellSz width=\"14000\" height=\"1800\"/></hp:tc><hp:tc header=\"0\" borderFillIDRef=\"3\"><hp:subList vertAlign=\"CENTER\"><hp:p id=\"121\" paraPrIDRef=\"3\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>7월 ~ 11월</hp:t></hp:run></hp:p></hp:subList><hp:cellAddr colAddr=\"1\" rowAddr=\"2\"/><hp:cellSz width=\"14000\" height=\"1800\"/></hp:tc><hp:tc header=\"0\" borderFillIDRef=\"3\"><hp:subList vertAlign=\"CENTER\"><hp:p id=\"122\" paraPrIDRef=\"3\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>4,800</hp:t></hp:run></hp:p></hp:subList><hp:cellAddr colAddr=\"2\" rowAddr=\"2\"/><hp:cellSz width=\"14520\" height=\"1800\"/></hp:tc></hp:tr>\n      <hp:tr><hp:tc header=\"0\" borderFillIDRef=\"3\"><hp:subList vertAlign=\"CENTER\"><hp:p id=\"130\" paraPrIDRef=\"3\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>성과 평가</hp:t></hp:run></hp:p></hp:subList><hp:cellAddr colAddr=\"0\" rowAddr=\"3\"/><hp:cellSz width=\"14000\" height=\"1800\"/></hp:tc><hp:tc header=\"0\" borderFillIDRef=\"3\"><hp:subList vertAlign=\"CENTER\"><hp:p id=\"131\" paraPrIDRef=\"3\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>12월</hp:t></hp:run></hp:p></hp:subList><hp:cellAddr colAddr=\"1\" rowAddr=\"3\"/><hp:cellSz width=\"14000\" height=\"1800\"/></hp:tc><hp:tc header=\"0\" borderFillIDRef=\"3\"><hp:subList vertAlign=\"CENTER\"><hp:p id=\"132\" paraPrIDRef=\"3\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>600</hp:t></hp:run></hp:p></hp:subList><hp:cellAddr colAddr=\"2\" rowAddr=\"3\"/><hp:cellSz width=\"14520\" height=\"1800\"/></hp:tc></hp:tr>\n    </hp:tbl>\n  </hp:run></hp:p>\n  <hp:p id=\"10\" paraPrIDRef=\"2\" styleIDRef=\"0\"><hp:run charPrIDRef=\"1\"><hp:t>4. 기대 효과</hp:t></hp:run></hp:p>\n  <hp:p id=\"11\" paraPrIDRef=\"0\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>주민의 공공 서비스 접근성이 향상되고 평균 민원 처리 기간이 단축될 것으로 예상된다.</hp:t></hp:run></hp:p>\n  <hp:p id=\"12\" paraPrIDRef=\"2\" styleIDRef=\"0\"><hp:run charPrIDRef=\"1\"><hp:t>5. 행정 사항</hp:t></hp:run></hp:p>\n  <hp:p id=\"13\" paraPrIDRef=\"0\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>각 읍면동은 교육 수요 조사 결과를 3월 말까지 제출하고, 담당 부서는 분기별 추진 실적을 점검한다.</hp:t></hp:run></hp:p>\n</hs:sec>\n```\n\n코드 블록에서 `id=\"3\"` 문단만 더 구체적으로 바꾸고 `'디지털 배움터'`를 넣었으며, `id=\"11\"` 문단은 공문 투를 유지하면서 `평균 민원 처리 기간`이라는 표현을 넣었습니다.",
+   "thinking": "We need answer in Korean likely. User asks: below HWPX document Contents/section0.xml. Revise only sentences of two paragraphs:\n- id=\"3\" paragraph: more specifically rewrite and include '디지털 배움터'.\n- id=\"11\" paragraph: maintain official document tone and include '평균 민원 처리 기간'.\nKeep other paragraphs, tables, tags, attributes as is. Output entire revised section0.xml in one xml code block. Then after code block brief explanation in Korean.\n\nNeed ensure only modify hp:t text inside id 3 and id 11, not attributes, structure. Original id3: 지역 주민의 디지털 격차가 심화됨에 따라 고령층과 취약 계층을 대상으로 한 체계적인 교육 지원이 필요하다.\nNeed more specific and include '디지털 배움터'. Could: \"지역 주민의 디지털 격차가 심화됨에 따라, 고령층과 취약 계층이 생활권에서 기초 디지털 교육을 받을 수 있도록 읍면동에 '디지털 배움터'를 지정하고 체계적인 교육 지원을 강화할 필요가 있다.\" This is more specific. But note id5 already says 교육 거점 지정, can use 디지털 배움터? okay. Could include digital learning space. Maintain public doc tone.\n\nOriginal id11: 주민의 공공 서비스 접근성이 향상되고 민원 처리 기간이 단축될 것으로 예상된다.\nNeed official tone and include phrase '평균 민원 처리 기간'. Could: \"주민의 공공 서비스 접근성이 향상되고, 평균 민원 처리 기간이 단축될 것으로 예상된다.\" Simple. Or stronger official: \"주민의 공공 서비스 접근성이 향상되고 평균 민원 처리 기간이 단축될 것으로 기대된다.\" The prompt says 공문 투를 유지. Use '~할 것으로 예상됩니다' maybe formal. Original ends with predicted. Could \"주민의 공공 서비스 접근성이 향상되고 평균 민원 처리 기간이 단축될 것으로 예상됩니다.\" But original style ends with noun form 예상되다 (해라체?) Actually document uses plain style \"필요하다\", \"제공한다\", \"구축한다\", \"조정할 수 있다\", \"예상된다\", \"점검한다\". Maintain style maybe \"예상된다\". Include phrase. Use: \"주민의 공공 서비스 접근성이 향상되고 평균 민원 처리 기간이 단축될 것으로 기대된다.\" Is expected vs anticipated. Original '예상된다'. Use: \"주민의 공공 서비스 접근성이 향상되고 평균 민원 처리 기간이 단축될 것으로 예상된다.\"\n\nNeed output full XML in code block. Must ensure no changes other than texts. Use exact XML. Need be careful id9 is weird: <hp:p id=\"9\"...><hp:run ...> with hp:tbl inside run? HWPX may have table not inside run normally but keep exact. Need copy exact. Maybe XML has newline and spaces; can preserve. Need output only code block and explanation after. Need not mention. Need ensure final no additional XML.\n\nLet's construct final. Must not change attributes. For id3 text, ensure contains 디지털 배움터 exactly? Korean single quotes? Include '디지털 배움터' maybe in Korean single quotes? The prompt says '디지털 배움터'라는 말 넣어 주세요. If include actual quotes in XML text: &apos;? XML text can contain ' (single quote) without escape in element content. Could write <hp:t>... '디지털 배움터' ...</hp:t>. The apostrophe in XML text doesn't need escaping. That's okay. Or include without quotes: 디지털 배움터. But phrase with quotes fine. Need avoid double quotes because text content okay but no issue. Use Korean single quote: '디지털 배움터'. Fine.\n\nNeed maybe id3 more specifically: \"지역 주민의 디지털 격차가 심화됨에 따라, 고령층과 취약 계층이 생활권에서 스마트폰 이용·온라인 행정 서비스 등을 익힐 수 있도록 읍면동에 '디지털 배움터'를 설치하고 체계적인 교육 지원을 제공할 필요가 있다.\" This is more specific. It includes digital space. It also maybe duplicates objective. But paragraph background, needs background. \"필요하다\" plain style. Could be \"필요하다\".\n\nNeed check if adding comma and middle dot okay. Keep XML valid. The text has · character. Fine.\n\nCould choose simpler: \"지역 주민의 디지털 격차가 심화됨에 따라 고령층과 취약 계층이 생활권에서 기초 디지털 교육을 받을 수 있도록 '디지털 배움터'를 확대하고 체계적인 교육 지원이 필요하다.\" Is sentence missing? \"교육 지원이 필요하다\" okay. More specific: digital skills? Need \"디지털 배움터\". Let's final:\nid3: 지역 주민의 디지털 격차가 심화됨에 따라 고령층과 취약 계층이 생활권에서 스마트폰 이용, 온라인 행정 서비스, 금융·통신 사기 대응 등의 기초 디지털 교육을 받을 수 있도록 읍면동에 '디지털 배움터'를 지정하고 체계적인 교육 지원이 필요하다.\n\nSentence grammar: \"... 교육을 받을 수 있도록 ... 지정하고 ... 필요하다\" Slightly awkward: \"지정하고 ... 교육 지원을 확대할 필요가 있다.\" Better: \"지역 주민의 디지털 격차가 심화됨에 따라 고령층과 취약 계층이 생활권에서 스마트폰 이용, 온라인 행정 서비스, 금융·통신 사기 대응 등의 기초 디지털 교육을 받을 수 있도록 읍면동에 '디지털 배움터'를 지정하고 체계적인 교육 지원을 강화할 필요가 있다.\" More specific. But background uses '필요하다'. Good. However id5 already says '교육 거점 지정' maybe conflict but okay. The user only asks sentence. It's more specific. Maybe too long but okay.\n\nid11: \"주민의 공공 서비스 접근성이 향상되고 평균 민원 처리 기간이 단축될 것으로 예상된다.\" That includes phrase. Official tone. Should we add \"할 수 있으며\"? The phrase exactly \"평균 민원 처리 기간\". Use in sentence: \"주민의 공공 서비스 접근성이 향상되고, 평균 민원 처리 기간이 단축될 것으로 예상된다.\"\n\nNeed output full XML. Make sure no missing newline. Could reproduce with same indentation. Need ensure table lines exactly same except none. I'll copy from user, carefully.\n\nNeed final code block and explanation. Ensure only code block. No extra commentary before. After block: 설명: id3 ... id11 ...\n\nNeed think about XML escaping: If text contains <, >? no. Single quote okay. Korean middle dot okay. UTF-8. Good.\n\nPotential issue: HWPX text nodes may use spaces? no. Need not change tags.\n\nLet's write final full XML:\n```xml\n<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\n<hs:sec ...>\n  <hp:p id=\"1\" ...>...</hp:p>\n...\n  <hp:p id=\"3\" paraPrIDRef=\"0\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\"><hp:t>지역 주민의 디지털 격차가 심화됨에 따라 고령층과 취약 계층이 생활권에서 스마트폰 이용, 온라인 행정 서비스, 금융·통신 사기 대응 등의 기초 디지털 교육을 받을 수 있도록 읍면동에 '디지털 배움터'를 지정하고 체계적인 교육 지원을 강화할 필요가 있다.</hp:t></hp:run></hp:p>\n...\n  <hp:p id=\"11\" ...><hp:run charPrIDRef=\"0\"><hp:t>주민의 공공 서비스 접근성이 향상되고 평균 민원 처리 기간이 단축될 것으로 예상된다.</hp:t></hp:run></hp:p>\n...\n```\n\nNeed maybe keep table exactly. Let's copy table with exact attributes. Need note id9 has `<hp:run charPrIDRef=\"0\">` then table, no closing run? It closes `</hp:run></hp:p>` at end. In user: \n```\n  <hp:p id=\"9\" paraPrIDRef=\"0\" styleIDRef=\"0\"><hp:run charPrIDRef=\"0\">\n    <hp:tbl ...>\n...\n    </hp:tbl>\n  </hp:run></hp:p>\n```\nNeed include. It might be invalid but preserve.\n\nLet's verify id attributes:\nid=1 paraPrIDRef=1 style=0 run charPrIDRef=1 title.\nid=2 p2 c1.\nid=3 p0 c0.\nid=4 p2 c1.\nid=5 p0 c0.\nid=6 p0 c0.\nid=7 p2 c1.\nid=8 p0 c0.\nid=9 p0 c0 run charPrIDRef=0.\nTable: hp:tbl id=900 rowCnt=4 colCnt=3 cellSpacing=0 borderFillIDRef=3 noAdjust=0. sz width 42520 widthRelTo ABSOLUTE height7200 heightRelTo ABSOLUTE protect0.\nRows. Copy exactly.\nid10 p2 c1.\nid11 p0 c0 revised.\nid12 p2 c1.\nid13 p0 c0.\n\nNeed maintain namespaces: xmlns:ha hp hs hc hh. Keep exactly.\n\nCould add line breaks in text? No.\n\nNeed perhaps ensure id3 text is in a single hp:t. Yes.\n\nNow explanation: \"코드 블록에서 id='3'과 id='11'의 hp:t만 고쳤고...\" Good.\n\nLet's ensure no other modifications inadvertently. Good.\n\nNeed maybe if using single quote in Korean within XML is okay. If parser? In XML element content single quote is valid. Good.\n\nCould use XML entity for quotes? Not necessary. But if output in Markdown code block, no issue. If copied to XML, fine.\n\nDouble-check id3: The phrase '디지털 배움터' has apostrophe left and right curly? I used straight single quote? In Korean text, maybe curly quotes? If use ' (straight) okay. If I write '디지털 배움터' with straight single quotes? In final I'll type '디지털 배움터' maybe ASCII. It is valid. But maybe the user expects exact words not quotes; okay.\n\nPotential issue: In id3 I used middle dot 금융·통신. Unicode valid.\n\nNeed final only one xml code block. Then short Korean explanation. Good.\n\nLet's produce final.\n",
+   "tokens": 4730,
+   "tok_per_s": 58.4,
+   "wall": 165.4,
+   "stop": "end_turn",
+   "max_tokens": 16000,
+   "grade": {
+    "code_blocks": 1,
+    "has_code": true,
+    "han_comments": {
+     "gloss": 0,
+     "inline": 0
+    },
+    "han_explanation": {
+     "gloss": 0,
+     "inline": 0
+    },
+    "han_xml_text": {
+     "gloss": 0,
+     "inline": 0
+    },
+    "han_code_strings": 0,
+    "han_code_all": 0,
+    "han_answer": 0,
+    "han_thinking": 0,
+    "other_scripts": {},
+    "latin_words": 0,
+    "alt_latin": 0,
+    "cut_off": false,
+    "doc_ok": null,
+    "xml": {
+     "parse": true,
+     "root_same": true,
+     "count_same": true,
+     "edit_applied": true,
+     "others_preserved": true,
+     "ok": true
+    },
+    "syntax_ok": true,
+    "xml_ok": true
+   }
+  }
+ },
+ "base_kind": "direct",
+ "tasks_sha256": "86beda962812f055bbe019b1e4eb02e77a304622dc9659303af12603caea965d",
+ "tools": {
+  "gcc": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "g++": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "dotnet": "10.0.404",
+  "pwsh": "7.7.0",
+  "python": "3.12.3"
+ }
+}

@@ -1,0 +1,1413 @@
+{
+ "base_cond": "C0",
+ "conds": {
+  "C0": {
+   "all": {
+    "items": 29,
+    "errors": 0,
+    "han_comments_gloss": 0,
+    "han_comments_inline": 4,
+    "han_expl_gloss": 0,
+    "han_expl_inline": 0,
+    "han_xml": 0,
+    "han_code_strings": 0,
+    "han_thinking": 26,
+    "items_with_han": 2,
+    "other_scripts": {},
+    "latin_words": 1783,
+    "alt_latin": 31,
+    "cut_off": 3,
+    "tokens": 264154,
+    "tps": 32.2,
+    "syntax_ok": [
+     27,
+     29
+    ],
+    "identifiers_ok": [
+     26,
+     26
+    ],
+    "doc_ok": [
+     22,
+     22
+    ],
+    "code_preserved": [
+     5,
+     5
+    ],
+    "test_pass": [
+     4,
+     4
+    ],
+    "xml_ok": [
+     2,
+     4
+    ],
+    "worse_than_base": {
+     "syntax_ok": 0,
+     "identifiers_ok": 0,
+     "doc_ok": 0,
+     "code_preserved": 0,
+     "test_pass": 0,
+     "xml_ok": 0
+    }
+   },
+   "c": {
+    "items": 5,
+    "errors": 0,
+    "han_comments_gloss": 0,
+    "han_comments_inline": 0,
+    "han_expl_gloss": 0,
+    "han_expl_inline": 0,
+    "han_xml": 0,
+    "han_code_strings": 0,
+    "han_thinking": 2,
+    "items_with_han": 0,
+    "other_scripts": {},
+    "latin_words": 426,
+    "alt_latin": 5,
+    "cut_off": 0,
+    "tokens": 53163,
+    "tps": 30.6,
+    "syntax_ok": [
+     4,
+     5
+    ],
+    "identifiers_ok": [
+     5,
+     5
+    ],
+    "doc_ok": [
+     4,
+     4
+    ],
+    "code_preserved": [
+     1,
+     1
+    ],
+    "test_pass": [
+     1,
+     1
+    ],
+    "xml_ok": [
+     0,
+     0
+    ],
+    "worse_than_base": {
+     "syntax_ok": 0,
+     "identifiers_ok": 0,
+     "doc_ok": 0,
+     "code_preserved": 0,
+     "test_pass": 0,
+     "xml_ok": 0
+    }
+   },
+   "cpp": {
+    "items": 5,
+    "errors": 0,
+    "han_comments_gloss": 0,
+    "han_comments_inline": 0,
+    "han_expl_gloss": 0,
+    "han_expl_inline": 0,
+    "han_xml": 0,
+    "han_code_strings": 0,
+    "han_thinking": 0,
+    "items_with_han": 0,
+    "other_scripts": {},
+    "latin_words": 317,
+    "alt_latin": 11,
+    "cut_off": 0,
+    "tokens": 38361,
+    "tps": 32.2,
+    "syntax_ok": [
+     5,
+     5
+    ],
+    "identifiers_ok": [
+     5,
+     5
+    ],
+    "doc_ok": [
+     4,
+     4
+    ],
+    "code_preserved": [
+     1,
+     1
+    ],
+    "test_pass": [
+     1,
+     1
+    ],
+    "xml_ok": [
+     0,
+     0
+    ],
+    "worse_than_base": {
+     "syntax_ok": 0,
+     "identifiers_ok": 0,
+     "doc_ok": 0,
+     "code_preserved": 0,
+     "test_pass": 0,
+     "xml_ok": 0
+    }
+   },
+   "cs": {
+    "items": 5,
+    "errors": 0,
+    "han_comments_gloss": 0,
+    "han_comments_inline": 0,
+    "han_expl_gloss": 0,
+    "han_expl_inline": 0,
+    "han_xml": 0,
+    "han_code_strings": 0,
+    "han_thinking": 0,
+    "items_with_han": 0,
+    "other_scripts": {},
+    "latin_words": 249,
+    "alt_latin": 2,
+    "cut_off": 0,
+    "tokens": 41670,
+    "tps": 30.8,
+    "syntax_ok": [
+     5,
+     5
+    ],
+    "identifiers_ok": [
+     5,
+     5
+    ],
+    "doc_ok": [
+     4,
+     4
+    ],
+    "code_preserved": [
+     1,
+     1
+    ],
+    "test_pass": [
+     1,
+     1
+    ],
+    "xml_ok": [
+     0,
+     0
+    ],
+    "worse_than_base": {
+     "syntax_ok": 0,
+     "identifiers_ok": 0,
+     "doc_ok": 0,
+     "code_preserved": 0,
+     "test_pass": 0,
+     "xml_ok": 0
+    }
+   },
+   "hwpx": {
+    "items": 4,
+    "errors": 0,
+    "han_comments_gloss": 0,
+    "han_comments_inline": 0,
+    "han_expl_gloss": 0,
+    "han_expl_inline": 0,
+    "han_xml": 0,
+    "han_code_strings": 0,
+    "han_thinking": 22,
+    "items_with_han": 0,
+    "other_scripts": {},
+    "latin_words": 174,
+    "alt_latin": 0,
+    "cut_off": 3,
+    "tokens": 29050,
+    "tps": 45.4,
+    "syntax_ok": [
+     3,
+     4
+    ],
+    "identifiers_ok": [
+     1,
+     1
+    ],
+    "doc_ok": [
+     1,
+     1
+    ],
+    "code_preserved": [
+     0,
+     0
+    ],
+    "test_pass": [
+     0,
+     0
+    ],
+    "xml_ok": [
+     2,
+     4
+    ],
+    "worse_than_base": {
+     "syntax_ok": 0,
+     "identifiers_ok": 0,
+     "doc_ok": 0,
+     "code_preserved": 0,
+     "test_pass": 0,
+     "xml_ok": 0
+    }
+   },
+   "ps": {
+    "items": 5,
+    "errors": 0,
+    "han_comments_gloss": 0,
+    "han_comments_inline": 2,
+    "han_expl_gloss": 0,
+    "han_expl_inline": 0,
+    "han_xml": 0,
+    "han_code_strings": 0,
+    "han_thinking": 0,
+    "items_with_han": 1,
+    "other_scripts": {},
+    "latin_words": 419,
+    "alt_latin": 4,
+    "cut_off": 0,
+    "tokens": 56420,
+    "tps": 29.8,
+    "syntax_ok": [
+     5,
+     5
+    ],
+    "identifiers_ok": [
+     5,
+     5
+    ],
+    "doc_ok": [
+     5,
+     5
+    ],
+    "code_preserved": [
+     1,
+     1
+    ],
+    "test_pass": [
+     0,
+     0
+    ],
+    "xml_ok": [
+     0,
+     0
+    ],
+    "worse_than_base": {
+     "syntax_ok": 0,
+     "identifiers_ok": 0,
+     "doc_ok": 0,
+     "code_preserved": 0,
+     "test_pass": 0,
+     "xml_ok": 0
+    }
+   },
+   "py": {
+    "items": 5,
+    "errors": 0,
+    "han_comments_gloss": 0,
+    "han_comments_inline": 2,
+    "han_expl_gloss": 0,
+    "han_expl_inline": 0,
+    "han_xml": 0,
+    "han_code_strings": 0,
+    "han_thinking": 2,
+    "items_with_han": 1,
+    "other_scripts": {},
+    "latin_words": 198,
+    "alt_latin": 9,
+    "cut_off": 0,
+    "tokens": 45490,
+    "tps": 32.2,
+    "syntax_ok": [
+     5,
+     5
+    ],
+    "identifiers_ok": [
+     5,
+     5
+    ],
+    "doc_ok": [
+     4,
+     4
+    ],
+    "code_preserved": [
+     1,
+     1
+    ],
+    "test_pass": [
+     1,
+     1
+    ],
+    "xml_ok": [
+     0,
+     0
+    ],
+    "worse_than_base": {
+     "syntax_ok": 0,
+     "identifiers_ok": 0,
+     "doc_ok": 0,
+     "code_preserved": 0,
+     "test_pass": 0,
+     "xml_ok": 0
+    }
+   }
+  },
+  "C1": {
+   "all": {
+    "items": 29,
+    "errors": 0,
+    "han_comments_gloss": 0,
+    "han_comments_inline": 0,
+    "han_expl_gloss": 0,
+    "han_expl_inline": 0,
+    "han_xml": 0,
+    "han_code_strings": 0,
+    "han_thinking": 2,
+    "items_with_han": 0,
+    "other_scripts": {},
+    "latin_words": 1505,
+    "alt_latin": 30,
+    "cut_off": 0,
+    "tokens": 249844,
+    "tps": 30.5,
+    "syntax_ok": [
+     29,
+     29
+    ],
+    "identifiers_ok": [
+     26,
+     26
+    ],
+    "doc_ok": [
+     20,
+     22
+    ],
+    "code_preserved": [
+     5,
+     5
+    ],
+    "test_pass": [
+     4,
+     4
+    ],
+    "xml_ok": [
+     3,
+     4
+    ],
+    "worse_than_base": {
+     "syntax_ok": 0,
+     "identifiers_ok": 0,
+     "doc_ok": 2,
+     "code_preserved": 0,
+     "test_pass": 0,
+     "xml_ok": 1
+    }
+   },
+   "c": {
+    "items": 5,
+    "errors": 0,
+    "han_comments_gloss": 0,
+    "han_comments_inline": 0,
+    "han_expl_gloss": 0,
+    "han_expl_inline": 0,
+    "han_xml": 0,
+    "han_code_strings": 0,
+    "han_thinking": 0,
+    "items_with_han": 0,
+    "other_scripts": {},
+    "latin_words": 333,
+    "alt_latin": 8,
+    "cut_off": 0,
+    "tokens": 52170,
+    "tps": 30.5,
+    "syntax_ok": [
+     5,
+     5
+    ],
+    "identifiers_ok": [
+     5,
+     5
+    ],
+    "doc_ok": [
+     4,
+     4
+    ],
+    "code_preserved": [
+     1,
+     1
+    ],
+    "test_pass": [
+     1,
+     1
+    ],
+    "xml_ok": [
+     0,
+     0
+    ],
+    "worse_than_base": {
+     "syntax_ok": 0,
+     "identifiers_ok": 0,
+     "doc_ok": 0,
+     "code_preserved": 0,
+     "test_pass": 0,
+     "xml_ok": 0
+    }
+   },
+   "cpp": {
+    "items": 5,
+    "errors": 0,
+    "han_comments_gloss": 0,
+    "han_comments_inline": 0,
+    "han_expl_gloss": 0,
+    "han_expl_inline": 0,
+    "han_xml": 0,
+    "han_code_strings": 0,
+    "han_thinking": 0,
+    "items_with_han": 0,
+    "other_scripts": {},
+    "latin_words": 283,
+    "alt_latin": 7,
+    "cut_off": 0,
+    "tokens": 43610,
+    "tps": 30.4,
+    "syntax_ok": [
+     5,
+     5
+    ],
+    "identifiers_ok": [
+     5,
+     5
+    ],
+    "doc_ok": [
+     4,
+     4
+    ],
+    "code_preserved": [
+     1,
+     1
+    ],
+    "test_pass": [
+     1,
+     1
+    ],
+    "xml_ok": [
+     0,
+     0
+    ],
+    "worse_than_base": {
+     "syntax_ok": 0,
+     "identifiers_ok": 0,
+     "doc_ok": 0,
+     "code_preserved": 0,
+     "test_pass": 0,
+     "xml_ok": 0
+    }
+   },
+   "cs": {
+    "items": 5,
+    "errors": 0,
+    "han_comments_gloss": 0,
+    "han_comments_inline": 0,
+    "han_expl_gloss": 0,
+    "han_expl_inline": 0,
+    "han_xml": 0,
+    "han_code_strings": 0,
+    "han_thinking": 0,
+    "items_with_han": 0,
+    "other_scripts": {},
+    "latin_words": 240,
+    "alt_latin": 1,
+    "cut_off": 0,
+    "tokens": 41060,
+    "tps": 30.1,
+    "syntax_ok": [
+     5,
+     5
+    ],
+    "identifiers_ok": [
+     5,
+     5
+    ],
+    "doc_ok": [
+     4,
+     4
+    ],
+    "code_preserved": [
+     1,
+     1
+    ],
+    "test_pass": [
+     1,
+     1
+    ],
+    "xml_ok": [
+     0,
+     0
+    ],
+    "worse_than_base": {
+     "syntax_ok": 0,
+     "identifiers_ok": 0,
+     "doc_ok": 0,
+     "code_preserved": 0,
+     "test_pass": 0,
+     "xml_ok": 0
+    }
+   },
+   "hwpx": {
+    "items": 4,
+    "errors": 0,
+    "han_comments_gloss": 0,
+    "han_comments_inline": 0,
+    "han_expl_gloss": 0,
+    "han_expl_inline": 0,
+    "han_xml": 0,
+    "han_code_strings": 0,
+    "han_thinking": 2,
+    "items_with_han": 0,
+    "other_scripts": {},
+    "latin_words": 124,
+    "alt_latin": 1,
+    "cut_off": 0,
+    "tokens": 28611,
+    "tps": 42.3,
+    "syntax_ok": [
+     4,
+     4
+    ],
+    "identifiers_ok": [
+     1,
+     1
+    ],
+    "doc_ok": [
+     1,
+     1
+    ],
+    "code_preserved": [
+     0,
+     0
+    ],
+    "test_pass": [
+     0,
+     0
+    ],
+    "xml_ok": [
+     3,
+     4
+    ],
+    "worse_than_base": {
+     "syntax_ok": 0,
+     "identifiers_ok": 0,
+     "doc_ok": 0,
+     "code_preserved": 0,
+     "test_pass": 0,
+     "xml_ok": 1
+    }
+   },
+   "ps": {
+    "items": 5,
+    "errors": 0,
+    "han_comments_gloss": 0,
+    "han_comments_inline": 0,
+    "han_expl_gloss": 0,
+    "han_expl_inline": 0,
+    "han_xml": 0,
+    "han_code_strings": 0,
+    "han_thinking": 0,
+    "items_with_han": 0,
+    "other_scripts": {},
+    "latin_words": 322,
+    "alt_latin": 0,
+    "cut_off": 0,
+    "tokens": 38962,
+    "tps": 29.4,
+    "syntax_ok": [
+     5,
+     5
+    ],
+    "identifiers_ok": [
+     5,
+     5
+    ],
+    "doc_ok": [
+     5,
+     5
+    ],
+    "code_preserved": [
+     1,
+     1
+    ],
+    "test_pass": [
+     0,
+     0
+    ],
+    "xml_ok": [
+     0,
+     0
+    ],
+    "worse_than_base": {
+     "syntax_ok": 0,
+     "identifiers_ok": 0,
+     "doc_ok": 0,
+     "code_preserved": 0,
+     "test_pass": 0,
+     "xml_ok": 0
+    }
+   },
+   "py": {
+    "items": 5,
+    "errors": 0,
+    "han_comments_gloss": 0,
+    "han_comments_inline": 0,
+    "han_expl_gloss": 0,
+    "han_expl_inline": 0,
+    "han_xml": 0,
+    "han_code_strings": 0,
+    "han_thinking": 0,
+    "items_with_han": 0,
+    "other_scripts": {},
+    "latin_words": 203,
+    "alt_latin": 13,
+    "cut_off": 0,
+    "tokens": 45431,
+    "tps": 29.2,
+    "syntax_ok": [
+     5,
+     5
+    ],
+    "identifiers_ok": [
+     5,
+     5
+    ],
+    "doc_ok": [
+     2,
+     4
+    ],
+    "code_preserved": [
+     1,
+     1
+    ],
+    "test_pass": [
+     1,
+     1
+    ],
+    "xml_ok": [
+     0,
+     0
+    ],
+    "worse_than_base": {
+     "syntax_ok": 0,
+     "identifiers_ok": 0,
+     "doc_ok": 2,
+     "code_preserved": 0,
+     "test_pass": 0,
+     "xml_ok": 0
+    }
+   }
+  },
+  "C2": {
+   "all": {
+    "items": 29,
+    "errors": 0,
+    "han_comments_gloss": 0,
+    "han_comments_inline": 0,
+    "han_expl_gloss": 0,
+    "han_expl_inline": 0,
+    "han_xml": 0,
+    "han_code_strings": 0,
+    "han_thinking": 16,
+    "items_with_han": 0,
+    "other_scripts": {},
+    "latin_words": 979,
+    "alt_latin": 2,
+    "cut_off": 1,
+    "tokens": 251465,
+    "tps": 32.8,
+    "syntax_ok": [
+     28,
+     29
+    ],
+    "identifiers_ok": [
+     26,
+     26
+    ],
+    "doc_ok": [
+     19,
+     22
+    ],
+    "code_preserved": [
+     5,
+     5
+    ],
+    "test_pass": [
+     4,
+     4
+    ],
+    "xml_ok": [
+     3,
+     4
+    ],
+    "worse_than_base": {
+     "syntax_ok": 0,
+     "identifiers_ok": 0,
+     "doc_ok": 3,
+     "code_preserved": 0,
+     "test_pass": 0,
+     "xml_ok": 0
+    }
+   },
+   "c": {
+    "items": 5,
+    "errors": 0,
+    "han_comments_gloss": 0,
+    "han_comments_inline": 0,
+    "han_expl_gloss": 0,
+    "han_expl_inline": 0,
+    "han_xml": 0,
+    "han_code_strings": 0,
+    "han_thinking": 7,
+    "items_with_han": 0,
+    "other_scripts": {},
+    "latin_words": 115,
+    "alt_latin": 0,
+    "cut_off": 0,
+    "tokens": 49521,
+    "tps": 32.3,
+    "syntax_ok": [
+     5,
+     5
+    ],
+    "identifiers_ok": [
+     5,
+     5
+    ],
+    "doc_ok": [
+     4,
+     4
+    ],
+    "code_preserved": [
+     1,
+     1
+    ],
+    "test_pass": [
+     1,
+     1
+    ],
+    "xml_ok": [
+     0,
+     0
+    ],
+    "worse_than_base": {
+     "syntax_ok": 0,
+     "identifiers_ok": 0,
+     "doc_ok": 0,
+     "code_preserved": 0,
+     "test_pass": 0,
+     "xml_ok": 0
+    }
+   },
+   "cpp": {
+    "items": 5,
+    "errors": 0,
+    "han_comments_gloss": 0,
+    "han_comments_inline": 0,
+    "han_expl_gloss": 0,
+    "han_expl_inline": 0,
+    "han_xml": 0,
+    "han_code_strings": 0,
+    "han_thinking": 2,
+    "items_with_han": 0,
+    "other_scripts": {},
+    "latin_words": 132,
+    "alt_latin": 2,
+    "cut_off": 0,
+    "tokens": 45220,
+    "tps": 36.1,
+    "syntax_ok": [
+     5,
+     5
+    ],
+    "identifiers_ok": [
+     5,
+     5
+    ],
+    "doc_ok": [
+     3,
+     4
+    ],
+    "code_preserved": [
+     1,
+     1
+    ],
+    "test_pass": [
+     1,
+     1
+    ],
+    "xml_ok": [
+     0,
+     0
+    ],
+    "worse_than_base": {
+     "syntax_ok": 0,
+     "identifiers_ok": 0,
+     "doc_ok": 1,
+     "code_preserved": 0,
+     "test_pass": 0,
+     "xml_ok": 0
+    }
+   },
+   "cs": {
+    "items": 5,
+    "errors": 0,
+    "han_comments_gloss": 0,
+    "han_comments_inline": 0,
+    "han_expl_gloss": 0,
+    "han_expl_inline": 0,
+    "han_xml": 0,
+    "han_code_strings": 0,
+    "han_thinking": 2,
+    "items_with_han": 0,
+    "other_scripts": {},
+    "latin_words": 230,
+    "alt_latin": 0,
+    "cut_off": 0,
+    "tokens": 36868,
+    "tps": 31.6,
+    "syntax_ok": [
+     5,
+     5
+    ],
+    "identifiers_ok": [
+     5,
+     5
+    ],
+    "doc_ok": [
+     3,
+     4
+    ],
+    "code_preserved": [
+     1,
+     1
+    ],
+    "test_pass": [
+     1,
+     1
+    ],
+    "xml_ok": [
+     0,
+     0
+    ],
+    "worse_than_base": {
+     "syntax_ok": 0,
+     "identifiers_ok": 0,
+     "doc_ok": 1,
+     "code_preserved": 0,
+     "test_pass": 0,
+     "xml_ok": 0
+    }
+   },
+   "hwpx": {
+    "items": 4,
+    "errors": 0,
+    "han_comments_gloss": 0,
+    "han_comments_inline": 0,
+    "han_expl_gloss": 0,
+    "han_expl_inline": 0,
+    "han_xml": 0,
+    "han_code_strings": 0,
+    "han_thinking": 0,
+    "items_with_han": 0,
+    "other_scripts": {},
+    "latin_words": 83,
+    "alt_latin": 0,
+    "cut_off": 1,
+    "tokens": 27214,
+    "tps": 43.1,
+    "syntax_ok": [
+     3,
+     4
+    ],
+    "identifiers_ok": [
+     1,
+     1
+    ],
+    "doc_ok": [
+     1,
+     1
+    ],
+    "code_preserved": [
+     0,
+     0
+    ],
+    "test_pass": [
+     0,
+     0
+    ],
+    "xml_ok": [
+     3,
+     4
+    ],
+    "worse_than_base": {
+     "syntax_ok": 0,
+     "identifiers_ok": 0,
+     "doc_ok": 0,
+     "code_preserved": 0,
+     "test_pass": 0,
+     "xml_ok": 0
+    }
+   },
+   "ps": {
+    "items": 5,
+    "errors": 0,
+    "han_comments_gloss": 0,
+    "han_comments_inline": 0,
+    "han_expl_gloss": 0,
+    "han_expl_inline": 0,
+    "han_xml": 0,
+    "han_code_strings": 0,
+    "han_thinking": 3,
+    "items_with_han": 0,
+    "other_scripts": {},
+    "latin_words": 260,
+    "alt_latin": 0,
+    "cut_off": 0,
+    "tokens": 50785,
+    "tps": 31.8,
+    "syntax_ok": [
+     5,
+     5
+    ],
+    "identifiers_ok": [
+     5,
+     5
+    ],
+    "doc_ok": [
+     5,
+     5
+    ],
+    "code_preserved": [
+     1,
+     1
+    ],
+    "test_pass": [
+     0,
+     0
+    ],
+    "xml_ok": [
+     0,
+     0
+    ],
+    "worse_than_base": {
+     "syntax_ok": 0,
+     "identifiers_ok": 0,
+     "doc_ok": 0,
+     "code_preserved": 0,
+     "test_pass": 0,
+     "xml_ok": 0
+    }
+   },
+   "py": {
+    "items": 5,
+    "errors": 0,
+    "han_comments_gloss": 0,
+    "han_comments_inline": 0,
+    "han_expl_gloss": 0,
+    "han_expl_inline": 0,
+    "han_xml": 0,
+    "han_code_strings": 0,
+    "han_thinking": 2,
+    "items_with_han": 0,
+    "other_scripts": {},
+    "latin_words": 159,
+    "alt_latin": 0,
+    "cut_off": 0,
+    "tokens": 41857,
+    "tps": 30.3,
+    "syntax_ok": [
+     5,
+     5
+    ],
+    "identifiers_ok": [
+     5,
+     5
+    ],
+    "doc_ok": [
+     3,
+     4
+    ],
+    "code_preserved": [
+     1,
+     1
+    ],
+    "test_pass": [
+     1,
+     1
+    ],
+    "xml_ok": [
+     0,
+     0
+    ],
+    "worse_than_base": {
+     "syntax_ok": 0,
+     "identifiers_ok": 0,
+     "doc_ok": 1,
+     "code_preserved": 0,
+     "test_pass": 0,
+     "xml_ok": 0
+    }
+   }
+  },
+  "C3": {
+   "all": {
+    "items": 29,
+    "errors": 0,
+    "han_comments_gloss": 0,
+    "han_comments_inline": 0,
+    "han_expl_gloss": 0,
+    "han_expl_inline": 0,
+    "han_xml": 0,
+    "han_code_strings": 0,
+    "han_thinking": 47,
+    "items_with_han": 0,
+    "other_scripts": {},
+    "latin_words": 1219,
+    "alt_latin": 2,
+    "cut_off": 2,
+    "tokens": 251607,
+    "tps": 32.4,
+    "syntax_ok": [
+     27,
+     29
+    ],
+    "identifiers_ok": [
+     26,
+     26
+    ],
+    "doc_ok": [
+     20,
+     22
+    ],
+    "code_preserved": [
+     5,
+     5
+    ],
+    "test_pass": [
+     4,
+     4
+    ],
+    "xml_ok": [
+     2,
+     4
+    ],
+    "worse_than_base": {
+     "syntax_ok": 2,
+     "identifiers_ok": 0,
+     "doc_ok": 2,
+     "code_preserved": 0,
+     "test_pass": 0,
+     "xml_ok": 1
+    }
+   },
+   "c": {
+    "items": 5,
+    "errors": 0,
+    "han_comments_gloss": 0,
+    "han_comments_inline": 0,
+    "han_expl_gloss": 0,
+    "han_expl_inline": 0,
+    "han_xml": 0,
+    "han_code_strings": 0,
+    "han_thinking": 5,
+    "items_with_han": 0,
+    "other_scripts": {},
+    "latin_words": 198,
+    "alt_latin": 0,
+    "cut_off": 0,
+    "tokens": 50865,
+    "tps": 32.9,
+    "syntax_ok": [
+     5,
+     5
+    ],
+    "identifiers_ok": [
+     5,
+     5
+    ],
+    "doc_ok": [
+     4,
+     4
+    ],
+    "code_preserved": [
+     1,
+     1
+    ],
+    "test_pass": [
+     1,
+     1
+    ],
+    "xml_ok": [
+     0,
+     0
+    ],
+    "worse_than_base": {
+     "syntax_ok": 0,
+     "identifiers_ok": 0,
+     "doc_ok": 0,
+     "code_preserved": 0,
+     "test_pass": 0,
+     "xml_ok": 0
+    }
+   },
+   "cpp": {
+    "items": 5,
+    "errors": 0,
+    "han_comments_gloss": 0,
+    "han_comments_inline": 0,
+    "han_expl_gloss": 0,
+    "han_expl_inline": 0,
+    "han_xml": 0,
+    "han_code_strings": 0,
+    "han_thinking": 7,
+    "items_with_han": 0,
+    "other_scripts": {},
+    "latin_words": 260,
+    "alt_latin": 1,
+    "cut_off": 0,
+    "tokens": 45636,
+    "tps": 30.5,
+    "syntax_ok": [
+     5,
+     5
+    ],
+    "identifiers_ok": [
+     5,
+     5
+    ],
+    "doc_ok": [
+     4,
+     4
+    ],
+    "code_preserved": [
+     1,
+     1
+    ],
+    "test_pass": [
+     1,
+     1
+    ],
+    "xml_ok": [
+     0,
+     0
+    ],
+    "worse_than_base": {
+     "syntax_ok": 0,
+     "identifiers_ok": 0,
+     "doc_ok": 0,
+     "code_preserved": 0,
+     "test_pass": 0,
+     "xml_ok": 0
+    }
+   },
+   "cs": {
+    "items": 5,
+    "errors": 0,
+    "han_comments_gloss": 0,
+    "han_comments_inline": 0,
+    "han_expl_gloss": 0,
+    "han_expl_inline": 0,
+    "han_xml": 0,
+    "han_code_strings": 0,
+    "han_thinking": 3,
+    "items_with_han": 0,
+    "other_scripts": {},
+    "latin_words": 207,
+    "alt_latin": 0,
+    "cut_off": 0,
+    "tokens": 33932,
+    "tps": 32.4,
+    "syntax_ok": [
+     5,
+     5
+    ],
+    "identifiers_ok": [
+     5,
+     5
+    ],
+    "doc_ok": [
+     4,
+     4
+    ],
+    "code_preserved": [
+     1,
+     1
+    ],
+    "test_pass": [
+     1,
+     1
+    ],
+    "xml_ok": [
+     0,
+     0
+    ],
+    "worse_than_base": {
+     "syntax_ok": 0,
+     "identifiers_ok": 0,
+     "doc_ok": 0,
+     "code_preserved": 0,
+     "test_pass": 0,
+     "xml_ok": 0
+    }
+   },
+   "hwpx": {
+    "items": 4,
+    "errors": 0,
+    "han_comments_gloss": 0,
+    "han_comments_inline": 0,
+    "han_expl_gloss": 0,
+    "han_expl_inline": 0,
+    "han_xml": 0,
+    "han_code_strings": 0,
+    "han_thinking": 18,
+    "items_with_han": 0,
+    "other_scripts": {},
+    "latin_words": 169,
+    "alt_latin": 0,
+    "cut_off": 2,
+    "tokens": 28998,
+    "tps": 45.7,
+    "syntax_ok": [
+     3,
+     4
+    ],
+    "identifiers_ok": [
+     1,
+     1
+    ],
+    "doc_ok": [
+     0,
+     1
+    ],
+    "code_preserved": [
+     0,
+     0
+    ],
+    "test_pass": [
+     0,
+     0
+    ],
+    "xml_ok": [
+     2,
+     4
+    ],
+    "worse_than_base": {
+     "syntax_ok": 1,
+     "identifiers_ok": 0,
+     "doc_ok": 1,
+     "code_preserved": 0,
+     "test_pass": 0,
+     "xml_ok": 1
+    }
+   },
+   "ps": {
+    "items": 5,
+    "errors": 0,
+    "han_comments_gloss": 0,
+    "han_comments_inline": 0,
+    "han_expl_gloss": 0,
+    "han_expl_inline": 0,
+    "han_xml": 0,
+    "han_code_strings": 0,
+    "han_thinking": 10,
+    "items_with_han": 0,
+    "other_scripts": {},
+    "latin_words": 216,
+    "alt_latin": 0,
+    "cut_off": 0,
+    "tokens": 53748,
+    "tps": 31.5,
+    "syntax_ok": [
+     4,
+     5
+    ],
+    "identifiers_ok": [
+     5,
+     5
+    ],
+    "doc_ok": [
+     4,
+     5
+    ],
+    "code_preserved": [
+     1,
+     1
+    ],
+    "test_pass": [
+     0,
+     0
+    ],
+    "xml_ok": [
+     0,
+     0
+    ],
+    "worse_than_base": {
+     "syntax_ok": 1,
+     "identifiers_ok": 0,
+     "doc_ok": 1,
+     "code_preserved": 0,
+     "test_pass": 0,
+     "xml_ok": 0
+    }
+   },
+   "py": {
+    "items": 5,
+    "errors": 0,
+    "han_comments_gloss": 0,
+    "han_comments_inline": 0,
+    "han_expl_gloss": 0,
+    "han_expl_inline": 0,
+    "han_xml": 0,
+    "han_code_strings": 0,
+    "han_thinking": 4,
+    "items_with_han": 0,
+    "other_scripts": {},
+    "latin_words": 169,
+    "alt_latin": 1,
+    "cut_off": 0,
+    "tokens": 38428,
+    "tps": 32.1,
+    "syntax_ok": [
+     5,
+     5
+    ],
+    "identifiers_ok": [
+     5,
+     5
+    ],
+    "doc_ok": [
+     4,
+     4
+    ],
+    "code_preserved": [
+     1,
+     1
+    ],
+    "test_pass": [
+     1,
+     1
+    ],
+    "xml_ok": [
+     0,
+     0
+    ],
+    "worse_than_base": {
+     "syntax_ok": 0,
+     "identifiers_ok": 0,
+     "doc_ok": 0,
+     "code_preserved": 0,
+     "test_pass": 0,
+     "xml_ok": 0
+    }
+   }
+  }
+ }
+}
