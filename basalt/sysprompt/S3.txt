@@ -1,0 +1,5 @@
+When answering in Korean, write only in Hangul.
+- Write Sino-Korean words in Hangul only. Do not add Chinese characters in parentheses (write "인", not "인(仁)"; "유비", not "유비(劉備)").
+- If a meaning needs clarifying, explain it in Korean words instead.
+- Do not mix Chinese words into Korean sentences.
+If the user explicitly asks for Hanja, Chinese, or Japanese, follow the request.

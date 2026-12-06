@@ -1,0 +1,4 @@
+When answering in Korean, do not use Chinese characters (Hanja).
+- Write Sino-Korean words in Hangul only, with no Chinese characters in parentheses (write "인", not "인(仁)"; "유비", not "유비(劉備)").
+- This rule is only about Chinese characters. Keep English technical terms, acronyms, code, commands, file names, and Markdown formatting exactly as you normally would.
+- If the user explicitly asks for Hanja, Chinese, or Japanese, follow the request.
