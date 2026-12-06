@@ -4,7 +4,7 @@ rem Basalt + ko-filter proxy launcher. Edit the four values below for this PC.
 rem Clients must connect to KO_PORT. BASALT_PORT must match the port Basalt listens on.
 rem   set KO_FILTER=0            run Basalt only (no filter)
 rem   set KO_MODE=system         (default) append sysprompt\S6.txt to the system prompt, no logit_bias.
-rem                              Works with --parallel. Use with the LoRA-merged pack.
+rem                              Works with --parallel (original or LoRA-merged pack).
 rem   set KO_MODE=bias           logit_bias ban list (Hanja 0). Basalt rejects it with --parallel (HTTP 400)
 rem   set KO_MODE=both           both (not with --parallel)
 rem   set KO_SYSTEM_FILE=...     instruction file (default sysprompt\S6.txt)

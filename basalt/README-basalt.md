@@ -25,10 +25,10 @@
 
 | 방식 | 실행기 설정 | 한자 | `--parallel` | 필요한 것 |
 |---|---|---|---|---|
-| 지시 (기본) | `KO_MODE=system` | 답변의 괄호 병기·문장 속 한자 0자 (Spark, 넓은 질문 23개 × 3회). 생각 구간에는 남음 | 됨 | LoRA A 병합 팩, `sysprompt/S6.txt` |
+| 지시 (기본) | `KO_MODE=system` | 답변의 한자 0자 (Spark: A 병합 팩으로 넓은 질문 23개 × 3회, 원본 팩으로 코딩 과제 29개 × 1회). 생각 구간에는 남음 | 됨 | `sysprompt/S6.txt`. 코딩 용도는 원본 팩으로 충분 |
 | 금지 목록 | `KO_MODE=bias` | 0자 (생각 구간 포함) | 안 됨 (HTTP 400) | 금지 목록 파일 |
 
-실행기의 기본값은 지시 방식입니다. 지시 방식은 프록시가 `logit_bias` 없이 클라이언트의 시스템 프롬프트 뒤에 `sysprompt/S6.txt`를 붙이는 것이고, 시험 결과는 [RESULTS-basalt-sysprompt.md](RESULTS-basalt-sysprompt.md), 병합 팩은 [RESULTS-basalt-lora.md](RESULTS-basalt-lora.md)에 있습니다. 응답 헤더에 `X-Ko-System: on`이 붙습니다. 이 아래의 점검(`check_basalt.py`)과 `X-Ko-Filter` 확인은 금지 목록 방식에 대한 것입니다. **금지 목록 방식을 쓰려면 bat 실행 전에 `set KO_MODE=bias`를 줍니다.**
+실행기의 기본값은 지시 방식입니다. 지시 방식은 프록시가 `logit_bias` 없이 클라이언트의 시스템 프롬프트 뒤에 `sysprompt/S6.txt`를 붙이는 것이고, 시험 결과는 [RESULTS-basalt-sysprompt.md](RESULTS-basalt-sysprompt.md)와 [RESULTS-basalt-coding.md](RESULTS-basalt-coding.md), 병합 팩은 [RESULTS-basalt-lora.md](RESULTS-basalt-lora.md)에 있습니다. 응답 헤더에 `X-Ko-System: on`이 붙습니다. 이 아래의 점검(`check_basalt.py`)과 `X-Ko-Filter` 확인은 금지 목록 방식에 대한 것입니다. **금지 목록 방식을 쓰려면 bat 실행 전에 `set KO_MODE=bias`를 줍니다.**
 
 ## 파일
 

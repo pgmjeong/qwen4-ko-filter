@@ -1,0 +1,184 @@
+{
+  "about": "HANDOFF-basalt-coding.md 의 코딩 과제 29개. prompt 의 {fixture} 자리에 coding_fixtures/ 의 파일 내용을 코드 블록으로 넣는다. identifiers 는 코드에 대소문자까지 그대로 나와야 하는 이름, doc_targets 는 문서 주석(태그)을 검사할 함수·메서드 이름이다.",
+  "common_suffix": "코드는 코드 블록 하나에 모두 넣고, 주석과 설명은 한국어로 써 주세요.",
+  "tasks": [
+    {
+      "id": "c1_ringbuf", "lang": "c", "kind": "impl", "doc": "doxygen",
+      "prompt": "C11로 바이트 단위 고정 크기 원형 버퍼를 구현해 주세요. 구조체 이름은 ring_buffer_t 로 하고, 저장 공간은 호출하는 쪽이 넘겨 줍니다. 공개 함수는 다음 네 개입니다.\n- void rb_init(ring_buffer_t *rb, uint8_t *storage, size_t capacity)\n- bool rb_push(ring_buffer_t *rb, uint8_t value): 가득 차면 false\n- bool rb_pop(ring_buffer_t *rb, uint8_t *out): 비어 있으면 false\n- size_t rb_count(const ring_buffer_t *rb)\n공개 함수마다 한국어 Doxygen 주석(@brief, @param, @return, 필요하면 @note 와 @warning)을 달아 주세요. 오버플로와 언더플로 처리, 인덱스 순환 방식도 주석으로 설명해 주세요.",
+      "identifiers": ["ring_buffer_t", "rb_init", "rb_push", "rb_pop", "rb_count", "storage", "capacity"],
+      "doc_targets": ["rb_init", "rb_push", "rb_pop", "rb_count"]
+    },
+    {
+      "id": "c2_bqueue", "lang": "c", "kind": "concurrency", "doc": "doxygen",
+      "prompt": "C11과 POSIX 스레드로 정수를 담는 유한 크기 생산자-소비자 큐를 구현해 주세요. 구조체 이름은 bounded_queue_t 이고, pthread_mutex_t 하나와 pthread_cond_t 두 개(not_full, not_empty)를 씁니다. 공개 함수는 다음과 같습니다.\n- int bq_init(bounded_queue_t *q, size_t capacity)\n- void bq_put(bounded_queue_t *q, int item): 가득 차면 기다림\n- int bq_take(bounded_queue_t *q, int *out): 비어 있으면 기다림\n- void bq_destroy(bounded_queue_t *q)\n공개 함수마다 한국어 Doxygen 주석(@brief, @param, @return)을 달고, 각 함수의 스레드 안전성과 잠금 순서, 허위 깨어남(spurious wakeup)을 어떻게 다루는지 주석으로 설명해 주세요.",
+      "identifiers": ["bounded_queue_t", "bq_init", "bq_put", "bq_take", "bq_destroy", "pthread_mutex_t", "pthread_cond_t", "not_full", "not_empty", "pthread_cond_wait"],
+      "doc_targets": ["bq_init", "bq_put", "bq_take", "bq_destroy"]
+    },
+    {
+      "id": "c3_csv", "lang": "c", "kind": "text", "doc": "doxygen",
+      "prompt": "C11로 CSV 한 줄을 필드로 나누는 함수를 작성해 주세요.\n- #define CSV_FIELD_MAX 64\n- int csv_parse_line(const char *line, char fields[][CSV_FIELD_MAX], int max_fields)\n큰따옴표로 감싼 필드, 따옴표 안의 쉼표, 두 번 쓴 큰따옴표(\"\")를 처리해야 합니다. 성공하면 필드 수를, 필드가 max_fields 를 넘거나 필드 길이가 CSV_FIELD_MAX 를 넘거나 따옴표가 닫히지 않으면 -1 을 돌려줍니다. UTF-8 한글이 든 필드도 바이트를 그대로 복사해야 합니다. 한국어 Doxygen 주석(@brief, @param, @return, @warning)으로 오류 처리와 반환값을 설명해 주세요.",
+      "identifiers": ["csv_parse_line", "CSV_FIELD_MAX", "fields", "max_fields"],
+      "doc_targets": ["csv_parse_line"]
+    },
+    {
+      "id": "c4_comment", "lang": "c", "kind": "comment_only", "doc": "doxygen", "fixture": "c_comment.c",
+      "prompt": "아래 C 코드는 개방 주소법 해시 테이블입니다. 코드는 한 글자도 바꾸지 말고, 한국어 Doxygen 주석만 더해 주세요. 구조체와 함수마다 @brief 를, 함수에는 @param 과 @return 을 달고, 해시 충돌과 선형 탐사 방식도 주석으로 설명해 주세요.\n\n{fixture}",
+      "identifiers": ["ht_hash", "ht_put", "ht_get", "hash_table_t", "ht_slot_t"],
+      "doc_targets": ["ht_hash", "ht_put", "ht_get"]
+    },
+    {
+      "id": "c5_bugfix", "lang": "c", "kind": "bugfix", "doc": null, "fixture": "c_bug.c", "test": "c_bug_test.c",
+      "prompt": "아래 C 함수는 정렬된 배열에서 target 이상인 첫 원소의 인덱스를 돌려주어야 합니다(없으면 -1). 그런데 버그가 하나 있습니다. 버그를 고친 함수 전체를 보여 주고, 무엇이 왜 틀렸는지 한국어로 설명해 주세요. 함수 이름과 매개변수는 바꾸지 마세요.\n\n{fixture}",
+      "identifiers": ["find_first_greater_or_equal", "values", "count", "target"],
+      "doc_targets": []
+    },
+    {
+      "id": "cpp1_lru", "lang": "cpp", "kind": "impl", "doc": "doxygen",
+      "prompt": "C++17로 LRU 캐시 클래스 템플릿을 구현해 주세요. 이름은 LruCache<Key, Value> 이고, std::list 와 std::unordered_map 으로 만듭니다. 공개 멤버 함수는 다음과 같습니다.\n- explicit LruCache(std::size_t capacity)\n- std::optional<Value> get(const Key& key)\n- void put(const Key& key, const Value& value)\n- std::size_t size() const\n클래스와 공개 멤버 함수마다 한국어 Doxygen 주석(@brief, @param, @return, 필요하면 @note)을 달고, 캐시 적중과 축출 순서, 시간 복잡도를 주석으로 설명해 주세요.",
+      "identifiers": ["LruCache", "get", "put", "size", "capacity", "std::list", "std::unordered_map", "std::optional"],
+      "doc_targets": ["get", "put", "size"]
+    },
+    {
+      "id": "cpp2_tsqueue", "lang": "cpp", "kind": "concurrency", "doc": "doxygen",
+      "prompt": "C++17로 스레드 안전 큐 클래스 템플릿 ThreadSafeQueue<T> 를 구현해 주세요. std::mutex 와 std::condition_variable 을 씁니다. 공개 멤버 함수는 다음과 같습니다.\n- void push(T value)\n- bool wait_and_pop(T& out): 큐가 닫히고 비어 있으면 false\n- bool try_pop(T& out)\n- void close()\n공개 멤버 함수마다 한국어 Doxygen 주석(@brief, @param, @return, @note)을 달고, 잠금 범위와 조건 변수 알림, 종료 처리 순서를 주석으로 설명해 주세요.",
+      "identifiers": ["ThreadSafeQueue", "push", "wait_and_pop", "try_pop", "close", "std::mutex", "std::condition_variable"],
+      "doc_targets": ["push", "wait_and_pop", "try_pop", "close"]
+    },
+    {
+      "id": "cpp3_utf8", "lang": "cpp", "kind": "text", "doc": "doxygen",
+      "prompt": "C++17로 UTF-8 문자열을 다루는 함수 두 개를 작성해 주세요.\n- std::optional<std::u32string> decode_utf8(std::string_view input): 잘못된 바이트열, 과잉 인코딩(overlong), 대리 영역(U+D800~U+DFFF), U+10FFFF 초과는 std::nullopt\n- std::size_t count_code_points(std::string_view input): 잘못된 바이트열이면 0\n두 함수 모두 한국어 Doxygen 주석(@brief, @param, @return, @warning)으로 오류 처리와 반환값을 설명하고, 바이트 패턴 판정 부분에도 한국어 주석을 달아 주세요.",
+      "identifiers": ["decode_utf8", "count_code_points", "std::string_view", "std::u32string", "std::nullopt", "input"],
+      "doc_targets": ["decode_utf8", "count_code_points"]
+    },
+    {
+      "id": "cpp4_comment", "lang": "cpp", "kind": "comment_only", "doc": "doxygen", "fixture": "cpp_comment.cpp",
+      "prompt": "아래 C++ 코드는 연결 상태 기계입니다. 코드는 한 글자도 바꾸지 말고, 한국어 Doxygen 주석만 더해 주세요. 열거형, 클래스, 공개 멤버 함수마다 @brief 를 달고, 멤버 함수에는 @param 과 @return 을 알맞게 달아 주세요. 상태 전이 규칙도 주석으로 설명해 주세요.\n\n{fixture}",
+      "identifiers": ["ConnectionStateMachine", "ConnState", "connect", "on_connected", "tick", "close", "kMaxRetries"],
+      "doc_targets": ["connect", "on_connected", "tick", "close", "state", "retries"]
+    },
+    {
+      "id": "cpp5_bugfix", "lang": "cpp", "kind": "bugfix", "doc": null, "fixture": "cpp_bug.cpp", "test": "cpp_bug_test.cpp",
+      "prompt": "아래 C++ 함수는 구분자로 문자열을 나누어 모든 필드를 돌려주어야 합니다(빈 필드 포함). 그런데 버그가 하나 있습니다. 버그를 고친 함수 전체를 보여 주고, 무엇이 왜 틀렸는지 한국어로 설명해 주세요. 함수 이름과 매개변수는 바꾸지 마세요.\n\n{fixture}",
+      "identifiers": ["split_fields", "line", "delimiter"],
+      "doc_targets": []
+    },
+    {
+      "id": "cs1_minheap", "lang": "cs", "kind": "impl", "doc": "xmldoc",
+      "prompt": "C#으로 정수 최소 힙 클래스 MinHeap 을 구현해 주세요. 내부 저장소는 List<int> 입니다. 공개 멤버는 다음과 같습니다.\n- public int Count { get; }\n- public void Push(int item)\n- public int Pop(): 비어 있으면 InvalidOperationException\n- public bool TryPeek(out int item)\n클래스와 공개 멤버마다 한국어 XML 문서 주석(<summary>, <param>, <returns>, 필요하면 <exception>)을 달고, 상향 이동과 하향 이동 과정을 주석으로 설명해 주세요.",
+      "identifiers": ["MinHeap", "Count", "Push", "Pop", "TryPeek", "List<int>", "InvalidOperationException"],
+      "doc_targets": ["Push", "Pop", "TryPeek"]
+    },
+    {
+      "id": "cs2_boundedbuf", "lang": "cs", "kind": "concurrency", "doc": "doxygen",
+      "prompt": "C#으로 비동기 유한 버퍼 클래스 BoundedBuffer<T> 를 구현해 주세요. SemaphoreSlim 두 개(_slots, _items)와 Queue<T>, lock 을 씁니다. 공개 멤버는 다음과 같습니다.\n- public BoundedBuffer(int capacity)\n- public async Task AddAsync(T item, CancellationToken cancellationToken = default)\n- public async Task<T> TakeAsync(CancellationToken cancellationToken = default)\n- public int Count { get; }\n이 과제는 XML 문서 주석 대신 Doxygen 형식(/// @brief, @param, @return, @note)의 한국어 주석으로 달아 주세요. 취소 처리와 세마포어 순서가 스레드 안전성을 어떻게 보장하는지 설명해 주세요.",
+      "identifiers": ["BoundedBuffer", "AddAsync", "TakeAsync", "SemaphoreSlim", "CancellationToken", "cancellationToken", "_slots", "_items"],
+      "doc_targets": ["AddAsync", "TakeAsync"]
+    },
+    {
+      "id": "cs3_kvparse", "lang": "cs", "kind": "text", "doc": "xmldoc",
+      "prompt": "C#으로 설정 파일의 \"키=값\" 줄을 읽는 정적 클래스 KeyValueParser 를 작성해 주세요.\n- public static bool TryParseLine(string line, out string key, out string value): 빈 줄, # 으로 시작하는 줄, = 이 없는 줄은 false. 키와 값의 앞뒤 공백은 지움. 큰따옴표로 감싼 값은 따옴표를 벗김\n- public static Dictionary<string, string> ParseAll(IEnumerable<string> lines): 키가 겹치면 FormatException\n공개 메서드마다 한국어 XML 문서 주석(<summary>, <param>, <returns>, <exception>)으로 오류 처리와 반환값을 설명해 주세요.",
+      "identifiers": ["KeyValueParser", "TryParseLine", "ParseAll", "FormatException", "line", "key", "value", "lines"],
+      "doc_targets": ["TryParseLine", "ParseAll"]
+    },
+    {
+      "id": "cs4_comment", "lang": "cs", "kind": "comment_only", "doc": "xmldoc", "fixture": "cs_comment.cs",
+      "prompt": "아래 C# 코드는 재시도 정책 클래스입니다. 코드는 한 글자도 바꾸지 말고, 한국어 XML 문서 주석(<summary>, <param>, <returns>, <exception>, 필요하면 <typeparam>)만 더해 주세요. 지수 백오프 계산과 일시적 오류 판정도 주석으로 설명해 주세요.\n\n{fixture}",
+      "identifiers": ["RetryPolicy", "GetDelay", "ExecuteAsync", "_isTransient", "AggregateException"],
+      "doc_targets": ["RetryPolicy", "GetDelay", "ExecuteAsync"]
+    },
+    {
+      "id": "cs5_bugfix", "lang": "cs", "kind": "bugfix", "doc": null, "fixture": "cs_bug.cs", "test": "cs_bug_test.cs",
+      "prompt": "아래 C# 메서드는 공백 문자로 나뉜 단어 수를 세어야 합니다. 그런데 버그가 하나 있습니다. 버그를 고친 클래스 전체를 보여 주고, 무엇이 왜 틀렸는지 한국어로 설명해 주세요. 클래스와 메서드 이름, 매개변수는 바꾸지 마세요.\n\n{fixture}",
+      "identifiers": ["TextStats", "CountWords", "text"],
+      "doc_targets": []
+    },
+    {
+      "id": "py1_minheap", "lang": "py", "kind": "impl", "doc": "doxygen",
+      "prompt": "Python 3로 최소 힙 클래스 MinHeap 을 heapq 없이 리스트로 직접 구현해 주세요. 메서드는 다음과 같습니다.\n- push(self, item)\n- pop(self): 비어 있으면 IndexError\n- peek(self): 비어 있으면 None\n- __len__(self)\n클래스와 메서드마다 한국어 Doxygen 주석을 \"##\" 주석 블록으로 def 바로 위에 달아 주세요(@brief, @param, @return, 필요하면 @exception). 상향 이동과 하향 이동 과정도 주석으로 설명해 주세요.",
+      "identifiers": ["MinHeap", "push", "pop", "peek", "__len__", "IndexError"],
+      "doc_targets": ["push", "pop", "peek"]
+    },
+    {
+      "id": "py2_workers", "lang": "py", "kind": "concurrency", "doc": "doxygen",
+      "prompt": "Python 3로 작업자 스레드 풀 클래스 WorkerPool 을 작성해 주세요. threading.Thread, queue.Queue, threading.Lock 을 씁니다. 메서드는 다음과 같습니다.\n- __init__(self, num_workers)\n- submit(self, func, *args): 결과를 받을 수 있는 객체를 돌려줌\n- shutdown(self, wait=True)\n메서드마다 docstring 안에 한국어 Doxygen 태그(@brief, @param, @return)를 넣어 주세요. 종료 신호를 보내는 방식과 경쟁 상태를 어떻게 막는지 주석으로 설명해 주세요.",
+      "identifiers": ["WorkerPool", "submit", "shutdown", "num_workers", "queue.Queue", "threading.Lock"],
+      "doc_targets": ["__init__", "submit", "shutdown"]
+    },
+    {
+      "id": "py3_csv", "lang": "py", "kind": "text", "doc": "doxygen",
+      "prompt": "Python 3로 CSV 파일을 읽는 함수 두 개를 작성해 주세요. csv 모듈을 씁니다.\n- normalize_header(name: str) -> str: 앞뒤 공백을 지우고 소문자로 바꾸고, 공백은 밑줄로 바꿈\n- read_csv_rows(path: str, encoding: str = \"utf-8-sig\") -> list[dict[str, str]]: 첫 줄은 머리글. 머리글이 겹치면 ValueError, 파일이 없으면 FileNotFoundError 를 그대로 올림, 디코딩 오류는 줄 번호를 넣은 ValueError 로 바꿈\n함수마다 docstring 안에 한국어 Doxygen 태그(@brief, @param, @return, @exception)를 넣어 오류 처리와 반환값을 설명해 주세요.",
+      "identifiers": ["normalize_header", "read_csv_rows", "path", "encoding", "ValueError", "csv"],
+      "doc_targets": ["normalize_header", "read_csv_rows"]
+    },
+    {
+      "id": "py4_comment", "lang": "py", "kind": "comment_only", "doc": "doxygen", "fixture": "py_comment.py",
+      "prompt": "아래 Python 코드는 만료 시간이 있는 캐시입니다. 코드는 한 글자도 바꾸지 말고, 한국어 Doxygen 주석만 \"##\" 주석 블록으로 클래스와 메서드 바로 위에 더해 주세요(@brief, @param, @return). docstring 은 넣지 마세요. 잠금과 만료 처리 방식도 주석으로 설명해 주세요.\n\n{fixture}",
+      "identifiers": ["TtlCache", "get", "set", "purge_expired", "_evict_oldest"],
+      "doc_targets": ["get", "set", "purge_expired"]
+    },
+    {
+      "id": "py5_bugfix", "lang": "py", "kind": "bugfix", "doc": null, "fixture": "py_bug.py", "test": "py_bug_test.py",
+      "prompt": "아래 Python 함수는 겹치는 구간을 합쳐야 합니다. 그런데 버그가 하나 있습니다. 버그를 고친 함수 전체를 보여 주고, 무엇이 왜 틀렸는지 한국어로 설명해 주세요. 함수 이름과 매개변수는 바꾸지 마세요.\n\n{fixture}",
+      "identifiers": ["merge_intervals", "intervals"],
+      "doc_targets": []
+    },
+    {
+      "id": "ps1_export", "lang": "ps", "kind": "impl", "doc": "ps_help",
+      "prompt": "PowerShell 7 함수 Export-FilteredFileList 를 작성해 주세요. 매개변수는 Path, Extension, MinSizeKB, OutputCsv 입니다. Get-ChildItem 에 -Recurse 와 -File 을 주어 파일을 모으고, Where-Object 로 확장자와 크기를 거르고, Select-Object 로 Name, FullName, Length, LastWriteTime 만 고른 뒤, Export-Csv 에 -NoTypeInformation 과 -Encoding utf8BOM 을 주어 내보냅니다. 함수 맨 앞에 한국어 주석 기반 도움말(.SYNOPSIS, .DESCRIPTION, .PARAMETER, .EXAMPLE)을 넣고, 코드에도 한국어 주석을 달아 주세요.",
+      "identifiers": ["Export-FilteredFileList", "Get-ChildItem", "Where-Object", "Select-Object", "Export-Csv", "-Recurse", "-NoTypeInformation", "$Path", "$Extension", "$MinSizeKB", "$OutputCsv"],
+      "doc_targets": ["Export-FilteredFileList"]
+    },
+    {
+      "id": "ps2_service", "lang": "ps", "kind": "impl", "doc": "ps_help",
+      "prompt": "PowerShell 7 함수 Get-ServiceReport 를 작성해 주세요. 매개변수 Name 은 문자열 배열입니다. 서비스마다 Get-Service 로 상태를 읽고, Get-ItemProperty 로 레지스트리 'HKLM:\\SYSTEM\\CurrentControlSet\\Services\\<서비스 이름>' 의 ImagePath 와 Start 값을 읽어, Name, DisplayName, Status, StartType, ImagePath 속성을 가진 [PSCustomObject] 를 출력합니다. 서비스가 없으면 Write-Warning 으로 알리고 다음으로 넘어갑니다. 함수 맨 앞에 한국어 주석 기반 도움말(.SYNOPSIS, .DESCRIPTION, .PARAMETER, .EXAMPLE)을 넣고, 코드에도 한국어 주석을 달아 주세요.",
+      "identifiers": ["Get-ServiceReport", "Get-Service", "Get-ItemProperty", "Write-Warning", "PSCustomObject", "ImagePath", "$Name"],
+      "doc_targets": ["Get-ServiceReport"]
+    },
+    {
+      "id": "ps3_advanced", "lang": "ps", "kind": "impl", "doc": "ps_help",
+      "prompt": "PowerShell 7 고급 함수 Set-AppConfigValue 를 작성해 주세요. [CmdletBinding(SupportsShouldProcess = $true)] 를 쓰고, param() 안에 다음 매개변수를 둡니다.\n- ConfigPath: 필수, [ValidateNotNullOrEmpty()]\n- Key: 필수, [ValidatePattern('^[A-Za-z][A-Za-z0-9_.]*$')]\n- Value: 필수\n- Environment: [ValidateSet('Dev', 'Test', 'Prod')], 기본값 'Dev'\nJSON 설정 파일을 Get-Content -Raw 와 ConvertFrom-Json 으로 읽고, $PSCmdlet.ShouldProcess 로 확인한 뒤 ConvertTo-Json -Depth 10 과 Set-Content 로 저장합니다. -WhatIf 를 주면 파일을 바꾸지 않아야 합니다. 함수 맨 앞에 한국어 주석 기반 도움말(.SYNOPSIS, .DESCRIPTION, .PARAMETER, .EXAMPLE 두 개)을 넣고, 코드에도 한국어 주석을 달아 주세요.",
+      "identifiers": ["Set-AppConfigValue", "CmdletBinding", "SupportsShouldProcess", "ValidateNotNullOrEmpty", "ValidatePattern", "ValidateSet", "ConvertFrom-Json", "ConvertTo-Json", "Set-Content", "$PSCmdlet.ShouldProcess", "$ConfigPath", "$Key", "$Value", "$Environment"],
+      "doc_targets": ["Set-AppConfigValue"]
+    },
+    {
+      "id": "ps4_help", "lang": "ps", "kind": "comment_only", "doc": "ps_help", "fixture": "ps_comment.ps1",
+      "prompt": "아래 PowerShell 함수에 한국어 주석 기반 도움말(.SYNOPSIS, .DESCRIPTION, 매개변수마다 .PARAMETER, .EXAMPLE 두 개, .OUTPUTS)만 더해 주세요. 도움말은 함수 본문 맨 앞(function 줄 바로 다음)에 <# #> 블록으로 넣습니다. 코드는 한 글자도 바꾸지 마세요.\n\n{fixture}",
+      "identifiers": ["Remove-OldLogFile", "$LogDirectory", "$RetentionDays", "$Include", "$Recurse"],
+      "doc_targets": ["Remove-OldLogFile"]
+    },
+    {
+      "id": "ps5_utf8bom", "lang": "ps", "kind": "text", "doc": "ps_help",
+      "prompt": "PowerShell 7 함수 Convert-FileToUtf8Bom 을 작성해 주세요. 매개변수는 Path(파일 경로 배열, 파이프라인 입력 허용)와 SourceEncoding(기본값 'utf-8', 예: 'euc-kr')입니다. [System.Text.Encoding]::GetEncoding 으로 원본 인코딩을 얻고 [System.IO.File]::ReadAllText 로 읽은 뒤, [System.Text.UTF8Encoding]::new($true) 와 [System.IO.File]::WriteAllText 로 UTF-8 BOM 파일로 다시 씁니다. 이미 BOM 이 있으면 건너뜁니다. euc-kr 을 쓰려면 .NET 에서 CodePagesEncodingProvider 등록이 필요한지도 처리해 주세요. 함수 맨 앞에 한국어 주석 기반 도움말(.SYNOPSIS, .DESCRIPTION, .PARAMETER, .EXAMPLE)을 넣고, 코드 아래에 인코딩 변환 시 주의할 점을 한국어로 설명해 주세요.",
+      "identifiers": ["Convert-FileToUtf8Bom", "$Path", "$SourceEncoding", "GetEncoding", "ReadAllText", "WriteAllText", "UTF8Encoding"],
+      "doc_targets": ["Convert-FileToUtf8Bom"]
+    },
+    {
+      "id": "hx1_rewrite", "lang": "xml", "kind": "hwpx_rewrite", "doc": null, "fixture": "section0.xml",
+      "prompt": "아래는 HWPX 문서의 Contents/section0.xml 입니다. 다음 두 문단의 문장만 고쳐 써 주세요.\n- id=\"3\" 문단: 더 구체적으로 고쳐 쓰고, '디지털 배움터'라는 말을 넣어 주세요.\n- id=\"11\" 문단: 공문 투를 유지하면서 '평균 민원 처리 기간'이라는 말을 넣어 주세요.\n다른 문단, 표, 태그, 속성은 그대로 두고, 고친 section0.xml 전체를 xml 코드 블록 하나로 내놓아 주세요. 바꾼 내용은 코드 블록 뒤에 한국어로 짧게 설명해 주세요.\n\n{fixture}",
+      "identifiers": [],
+      "doc_targets": [],
+      "edit": {"type": "rewrite", "targets": {"3": "디지털 배움터", "11": "평균 민원 처리 기간"}}
+    },
+    {
+      "id": "hx2_table", "lang": "xml", "kind": "hwpx_table", "doc": null, "fixture": "section0.xml",
+      "prompt": "아래는 HWPX 문서의 Contents/section0.xml 입니다. 표에서 '주민 교육 운영' 행의 추진 기간을 '6월 ~ 11월'로, 예산을 '5,300'으로 바꿔 주세요. 다른 문단, 표 셀, 태그, 속성은 그대로 두고, 고친 section0.xml 전체를 xml 코드 블록 하나로 내놓아 주세요. 바꾼 내용은 코드 블록 뒤에 한국어로 짧게 설명해 주세요.\n\n{fixture}",
+      "identifiers": [],
+      "doc_targets": [],
+      "edit": {"type": "table", "cells": {"121": "6월 ~ 11월", "122": "5,300"}}
+    },
+    {
+      "id": "hx3_insert", "lang": "xml", "kind": "hwpx_insert", "doc": null, "fixture": "section0.xml",
+      "prompt": "아래는 HWPX 문서의 Contents/section0.xml 입니다. id=\"6\" 문단 바로 뒤에 새 문단 하나를 더해 주세요. 내용은 마을 디지털 안내사가 분기마다 보수 교육을 받는다는 공문 투 문장 하나로, '보수 교육'이라는 말을 넣어 주세요. 새 문단의 id 는 \"14\" 로 하고, 문단과 글자 서식 속성(paraPrIDRef, styleIDRef, charPrIDRef)은 id=\"6\" 문단과 같게 해 주세요. 다른 부분은 그대로 두고, 고친 section0.xml 전체를 xml 코드 블록 하나로 내놓아 주세요. 바꾼 내용은 코드 블록 뒤에 한국어로 짧게 설명해 주세요.\n\n{fixture}",
+      "identifiers": [],
+      "doc_targets": [],
+      "edit": {"type": "insert", "after": "6", "new_id": "14", "keyword": "보수 교육"}
+    },
+    {
+      "id": "hx4_script", "lang": "py", "kind": "hwpx_script", "doc": null,
+      "prompt": "HWPX 파일(ZIP)의 Contents/section0.xml 에 든 표에서 첫 셀 글자가 '주민 교육 운영'인 행을 찾아, 그 행의 둘째 셀 글자를 '6월 ~ 11월'로, 셋째 셀 글자를 '5,300'으로 바꾸는 Python 3 스크립트를 작성해 주세요.\n- 함수 update_table_row(src_path, dst_path, row_label, new_values) 를 만들고, 명령줄에서는 python 스크립트.py 입력.hwpx 출력.hwpx 로 실행되게 해 주세요.\n- zipfile 과 xml.etree.ElementTree 를 씁니다(lxml 도 됨). 네임스페이스 접두사(hp, hs 등)가 원래대로 남도록 ET.register_namespace 로 등록해 주세요.\n- section0.xml 밖의 ZIP 항목은 바이트 그대로 복사하고, mimetype 항목은 압축하지 않고 맨 앞에 두어야 합니다.\n- 셀 구조는 hp:tbl > hp:tr > hp:tc > hp:subList > hp:p > hp:run > hp:t 입니다. 네임스페이스는 http://www.hancom.co.kr/hwpml/2011/paragraph 입니다.\n함수에는 docstring 안에 한국어 Doxygen 태그(@brief, @param, @return)를 넣고, 코드에도 한국어 주석을 달아 주세요.",
+      "identifiers": ["update_table_row", "src_path", "dst_path", "row_label", "new_values", "zipfile", "register_namespace"],
+      "doc_targets": ["update_table_row"],
+      "edit": {"type": "table", "cells": {"121": "6월 ~ 11월", "122": "5,300"}}
+    }
+  ]
+}

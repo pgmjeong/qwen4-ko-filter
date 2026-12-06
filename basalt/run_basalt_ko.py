@@ -10,7 +10,7 @@
 
 프록시가 하는 일 (KO_MODE):
   system (기본)  logit_bias 없이 시스템 프롬프트 뒤에 한자 억제 지시(sysprompt/S6.txt)만 붙인다.
-                 Basalt 를 --parallel 로 띄워도 된다. LoRA 병합 팩과 함께 쓰는 것을 전제로 한다.
+                 Basalt 를 --parallel 로 띄워도 된다. 원본 팩에서도 코딩 과제의 답변 한자가 0 이었다.
   bias           금지 목록(logit_bias)을 붙인다. 한자가 0 이 되지만 Basalt 를 --parallel 로 띄우면 HTTP 400.
   both           둘 다. --parallel 에서는 쓸 수 없다.
 
