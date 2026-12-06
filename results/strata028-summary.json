@@ -1,0 +1,934 @@
+{
+ "none": {
+  "messages": {
+   "runs": [
+    {
+     "han": 370,
+     "han_answer": 118,
+     "other": {
+      "CYRILLIC": 15,
+      "HIRAGANA": 13,
+      "KATAKANA": 19,
+      "KATAKANA-HIRAGANA": 4
+     },
+     "hybrid": 9,
+     "lower_en": 13,
+     "paren": 0,
+     "empty": 0,
+     "cut": 0,
+     "tokens": 10324,
+     "tok_per_s": 78.0,
+     "checks": {
+      "tools_present_han_request": {
+       "han": 20,
+       "other": {},
+       "stop": "end_turn",
+       "calls": 0,
+       "status": 200
+      },
+      "tool_call": {
+       "han": 0,
+       "other": {},
+       "stop": "tool_use",
+       "calls": 1,
+       "status": 200
+      },
+      "tool_result_turn": {
+       "han": 2,
+       "other": {},
+       "stop": "end_turn",
+       "calls": 0,
+       "status": 200
+      },
+      "streaming": {
+       "han": 63,
+       "other": {},
+       "stop": null,
+       "calls": 0,
+       "status": 200
+      }
+     }
+    },
+    {
+     "han": 400,
+     "han_answer": 128,
+     "other": {
+      "THAI": 3,
+      "HIRAGANA": 3,
+      "KATAKANA": 2,
+      "ARABIC": 3,
+      "CYRILLIC": 8
+     },
+     "hybrid": 1,
+     "lower_en": 9,
+     "paren": 0,
+     "empty": 0,
+     "cut": 0,
+     "tokens": 9237,
+     "tok_per_s": 76.4,
+     "checks": {
+      "tools_present_han_request": {
+       "han": 52,
+       "other": {},
+       "stop": "end_turn",
+       "calls": 0,
+       "status": 200
+      },
+      "tool_call": {
+       "han": 0,
+       "other": {},
+       "stop": "tool_use",
+       "calls": 1,
+       "status": 200
+      },
+      "tool_result_turn": {
+       "han": 2,
+       "other": {},
+       "stop": "end_turn",
+       "calls": 0,
+       "status": 200
+      },
+      "streaming": {
+       "han": 67,
+       "other": {},
+       "stop": null,
+       "calls": 0,
+       "status": 200
+      }
+     }
+    },
+    {
+     "han": 392,
+     "han_answer": 143,
+     "other": {
+      "CYRILLIC": 5,
+      "HIRAGANA": 3,
+      "KATAKANA": 1
+     },
+     "hybrid": 1,
+     "lower_en": 11,
+     "paren": 0,
+     "empty": 0,
+     "cut": 0,
+     "tokens": 9746,
+     "tok_per_s": 79.7,
+     "checks": {
+      "tools_present_han_request": {
+       "han": 15,
+       "other": {},
+       "stop": "end_turn",
+       "calls": 0,
+       "status": 200
+      },
+      "tool_call": {
+       "han": 0,
+       "other": {},
+       "stop": "tool_use",
+       "calls": 1,
+       "status": 200
+      },
+      "tool_result_turn": {
+       "han": 2,
+       "other": {},
+       "stop": "end_turn",
+       "calls": 0,
+       "status": 200
+      },
+      "streaming": {
+       "han": 57,
+       "other": {
+        "HIRAGANA": 3
+       },
+       "stop": null,
+       "calls": 0,
+       "status": 200
+      }
+     }
+    }
+   ],
+   "files": [
+    "strata028-none-r1.json",
+    "strata028-none-r2.json",
+    "strata028-none-r3.json"
+   ]
+  },
+  "chat": {
+   "runs": [
+    {
+     "han": 505,
+     "han_answer": 218,
+     "other": {
+      "CYRILLIC": 34
+     },
+     "hybrid": 22,
+     "lower_en": 242,
+     "paren": 0,
+     "empty": 0,
+     "cut": 1,
+     "tokens": 12946,
+     "tok_per_s": 80.6,
+     "checks": {}
+    }
+   ],
+   "files": [
+    "strata028-none-chat.json"
+   ]
+  }
+ },
+ "proxy": {
+  "messages": {
+   "runs": [
+    {
+     "han": 0,
+     "han_answer": 0,
+     "other": {},
+     "hybrid": 1,
+     "lower_en": 7,
+     "paren": 2,
+     "empty": 0,
+     "cut": 0,
+     "tokens": 9495,
+     "tok_per_s": 77.3,
+     "checks": {
+      "tools_present_han_request": {
+       "han": 0,
+       "other": {},
+       "stop": "end_turn",
+       "calls": 0,
+       "status": 200
+      },
+      "tool_call": {
+       "han": 0,
+       "other": {},
+       "stop": "tool_use",
+       "calls": 1,
+       "status": 200
+      },
+      "tool_result_turn": {
+       "han": 0,
+       "other": {},
+       "stop": "end_turn",
+       "calls": 0,
+       "status": 200
+      },
+      "streaming": {
+       "han": 0,
+       "other": {},
+       "stop": null,
+       "calls": 0,
+       "status": 200
+      }
+     }
+    },
+    {
+     "han": 0,
+     "han_answer": 0,
+     "other": {},
+     "hybrid": 54,
+     "lower_en": 298,
+     "paren": 4,
+     "empty": 0,
+     "cut": 1,
+     "tokens": 11736,
+     "tok_per_s": 80.6,
+     "checks": {
+      "tools_present_han_request": {
+       "han": 0,
+       "other": {},
+       "stop": "end_turn",
+       "calls": 0,
+       "status": 200
+      },
+      "tool_call": {
+       "han": 0,
+       "other": {},
+       "stop": "tool_use",
+       "calls": 1,
+       "status": 200
+      },
+      "tool_result_turn": {
+       "han": 0,
+       "other": {},
+       "stop": "end_turn",
+       "calls": 0,
+       "status": 200
+      },
+      "streaming": {
+       "han": 0,
+       "other": {},
+       "stop": null,
+       "calls": 0,
+       "status": 200
+      }
+     }
+    },
+    {
+     "han": 0,
+     "han_answer": 0,
+     "other": {},
+     "hybrid": 1,
+     "lower_en": 31,
+     "paren": 2,
+     "empty": 0,
+     "cut": 0,
+     "tokens": 9613,
+     "tok_per_s": 78.1,
+     "checks": {
+      "tools_present_han_request": {
+       "han": 0,
+       "other": {},
+       "stop": "end_turn",
+       "calls": 0,
+       "status": 200
+      },
+      "tool_call": {
+       "han": 0,
+       "other": {},
+       "stop": "tool_use",
+       "calls": 1,
+       "status": 200
+      },
+      "tool_result_turn": {
+       "han": 0,
+       "other": {},
+       "stop": "end_turn",
+       "calls": 0,
+       "status": 200
+      },
+      "streaming": {
+       "han": 0,
+       "other": {},
+       "stop": null,
+       "calls": 0,
+       "status": 200
+      }
+     }
+    }
+   ],
+   "files": [
+    "strata028-proxy-r1.json",
+    "strata028-proxy-r2.json",
+    "strata028-proxy-r3.json"
+   ]
+  },
+  "chat": {
+   "runs": [
+    {
+     "han": 0,
+     "han_answer": 0,
+     "other": {},
+     "hybrid": 2,
+     "lower_en": 14,
+     "paren": 4,
+     "empty": 0,
+     "cut": 0,
+     "tokens": 8150,
+     "tok_per_s": 77.0,
+     "checks": {}
+    }
+   ],
+   "files": [
+    "strata028-proxy-chat.json"
+   ]
+  }
+ },
+ "s6": {
+  "messages": {
+   "runs": [
+    {
+     "han": 152,
+     "han_answer": 55,
+     "other": {
+      "CYRILLIC": 12,
+      "ARABIC": 1,
+      "HIRAGANA": 7,
+      "KATAKANA-HIRAGANA": 1,
+      "BENGALI": 4
+     },
+     "hybrid": 4,
+     "lower_en": 26,
+     "paren": 0,
+     "empty": 0,
+     "cut": 0,
+     "tokens": 8363,
+     "tok_per_s": 77.2,
+     "checks": {
+      "tools_present_han_request": {
+       "han": 10,
+       "other": {},
+       "stop": "end_turn",
+       "calls": 0,
+       "status": 200
+      },
+      "tool_call": {
+       "han": 0,
+       "other": {},
+       "stop": "tool_use",
+       "calls": 1,
+       "status": 200
+      },
+      "tool_result_turn": {
+       "han": 2,
+       "other": {},
+       "stop": "end_turn",
+       "calls": 0,
+       "status": 200
+      },
+      "streaming": {
+       "han": 14,
+       "other": {},
+       "stop": null,
+       "calls": 0,
+       "status": 200
+      }
+     }
+    },
+    {
+     "han": 154,
+     "han_answer": 64,
+     "other": {
+      "HIRAGANA": 1
+     },
+     "hybrid": 4,
+     "lower_en": 10,
+     "paren": 0,
+     "empty": 0,
+     "cut": 0,
+     "tokens": 7791,
+     "tok_per_s": 79.2,
+     "checks": {
+      "tools_present_han_request": {
+       "han": 21,
+       "other": {},
+       "stop": "end_turn",
+       "calls": 0,
+       "status": 200
+      },
+      "tool_call": {
+       "han": 0,
+       "other": {},
+       "stop": "tool_use",
+       "calls": 1,
+       "status": 200
+      },
+      "tool_result_turn": {
+       "han": 0,
+       "other": {},
+       "stop": "end_turn",
+       "calls": 0,
+       "status": 200
+      },
+      "streaming": {
+       "han": 37,
+       "other": {
+        "HIRAGANA": 2
+       },
+       "stop": null,
+       "calls": 0,
+       "status": 200
+      }
+     }
+    },
+    {
+     "han": 179,
+     "han_answer": 58,
+     "other": {
+      "CYRILLIC": 15,
+      "KATAKANA": 4,
+      "KATAKANA-HIRAGANA": 1,
+      "HIRAGANA": 4
+     },
+     "hybrid": 3,
+     "lower_en": 10,
+     "paren": 0,
+     "empty": 0,
+     "cut": 0,
+     "tokens": 8838,
+     "tok_per_s": 77.9,
+     "checks": {
+      "tools_present_han_request": {
+       "han": 10,
+       "other": {},
+       "stop": "end_turn",
+       "calls": 0,
+       "status": 200
+      },
+      "tool_call": {
+       "han": 0,
+       "other": {},
+       "stop": "tool_use",
+       "calls": 1,
+       "status": 200
+      },
+      "tool_result_turn": {
+       "han": 0,
+       "other": {},
+       "stop": "end_turn",
+       "calls": 0,
+       "status": 200
+      },
+      "streaming": {
+       "han": 24,
+       "other": {},
+       "stop": null,
+       "calls": 0,
+       "status": 200
+      }
+     }
+    }
+   ],
+   "files": [
+    "strata028-s6-r1.json",
+    "strata028-s6-r2.json",
+    "strata028-s6-r3.json"
+   ]
+  },
+  "chat": {
+   "runs": [
+    {
+     "han": 185,
+     "han_answer": 81,
+     "other": {
+      "HIRAGANA": 8
+     },
+     "hybrid": 6,
+     "lower_en": 28,
+     "paren": 2,
+     "empty": 0,
+     "cut": 0,
+     "tokens": 10097,
+     "tok_per_s": 79.5,
+     "checks": {}
+    }
+   ],
+   "files": [
+    "strata028-s6-chat.json"
+   ]
+  }
+ },
+ "lora": {
+  "messages": {
+   "runs": [
+    {
+     "han": 358,
+     "han_answer": 86,
+     "other": {},
+     "hybrid": 1,
+     "lower_en": 5,
+     "paren": 1,
+     "empty": 0,
+     "cut": 0,
+     "tokens": 10749,
+     "tok_per_s": 65.1,
+     "checks": {
+      "tools_present_han_request": {
+       "han": 10,
+       "other": {},
+       "stop": "end_turn",
+       "calls": 0,
+       "status": 200
+      },
+      "tool_call": {
+       "han": 0,
+       "other": {},
+       "stop": "tool_use",
+       "calls": 1,
+       "status": 200
+      },
+      "tool_result_turn": {
+       "han": 2,
+       "other": {},
+       "stop": "end_turn",
+       "calls": 0,
+       "status": 200
+      },
+      "streaming": {
+       "han": 21,
+       "other": {},
+       "stop": null,
+       "calls": 0,
+       "status": 200
+      }
+     }
+    },
+    {
+     "han": 430,
+     "han_answer": 133,
+     "other": {
+      "HIRAGANA": 3
+     },
+     "hybrid": 1,
+     "lower_en": 4,
+     "paren": 0,
+     "empty": 0,
+     "cut": 0,
+     "tokens": 8859,
+     "tok_per_s": 66.0,
+     "checks": {
+      "tools_present_han_request": {
+       "han": 25,
+       "other": {},
+       "stop": "end_turn",
+       "calls": 0,
+       "status": 200
+      },
+      "tool_call": {
+       "han": 0,
+       "other": {},
+       "stop": "tool_use",
+       "calls": 1,
+       "status": 200
+      },
+      "tool_result_turn": {
+       "han": 2,
+       "other": {},
+       "stop": "end_turn",
+       "calls": 0,
+       "status": 200
+      },
+      "streaming": {
+       "han": 73,
+       "other": {},
+       "stop": null,
+       "calls": 0,
+       "status": 200
+      }
+     }
+    },
+    {
+     "han": 105,
+     "han_answer": 65,
+     "other": {},
+     "hybrid": 3,
+     "lower_en": 7,
+     "paren": 1,
+     "empty": 0,
+     "cut": 0,
+     "tokens": 7923,
+     "tok_per_s": 65.4,
+     "checks": {
+      "tools_present_han_request": {
+       "han": 15,
+       "other": {},
+       "stop": "end_turn",
+       "calls": 0,
+       "status": 200
+      },
+      "tool_call": {
+       "han": 0,
+       "other": {},
+       "stop": "tool_use",
+       "calls": 1,
+       "status": 200
+      },
+      "tool_result_turn": {
+       "han": 2,
+       "other": {},
+       "stop": "end_turn",
+       "calls": 0,
+       "status": 200
+      },
+      "streaming": {
+       "han": 21,
+       "other": {},
+       "stop": null,
+       "calls": 0,
+       "status": 200
+      }
+     }
+    }
+   ],
+   "files": [
+    "strata028-lora-r1.json",
+    "strata028-lora-r2.json",
+    "strata028-lora-r3.json"
+   ]
+  },
+  "chat": {
+   "runs": [
+    {
+     "han": 187,
+     "han_answer": 83,
+     "other": {
+      "KATAKANA": 5
+     },
+     "hybrid": 6,
+     "lower_en": 7,
+     "paren": 0,
+     "empty": 0,
+     "cut": 0,
+     "tokens": 8696,
+     "tok_per_s": 66.2,
+     "checks": {}
+    }
+   ],
+   "files": [
+    "strata028-lora-chat.json"
+   ]
+  }
+ },
+ "lora+proxy": {
+  "messages": {
+   "runs": [
+    {
+     "han": 0,
+     "han_answer": 0,
+     "other": {},
+     "hybrid": 6,
+     "lower_en": 3,
+     "paren": 2,
+     "empty": 0,
+     "cut": 1,
+     "tokens": 10551,
+     "tok_per_s": 70.4,
+     "checks": {
+      "tools_present_han_request": {
+       "han": 0,
+       "other": {},
+       "stop": "end_turn",
+       "calls": 0,
+       "status": 200
+      },
+      "tool_call": {
+       "han": 0,
+       "other": {},
+       "stop": "tool_use",
+       "calls": 1,
+       "status": 200
+      },
+      "tool_result_turn": {
+       "han": 0,
+       "other": {},
+       "stop": "end_turn",
+       "calls": 0,
+       "status": 200
+      },
+      "streaming": {
+       "han": 0,
+       "other": {},
+       "stop": null,
+       "calls": 0,
+       "status": 200
+      }
+     }
+    },
+    {
+     "han": 2,
+     "han_answer": 2,
+     "other": {},
+     "hybrid": 0,
+     "lower_en": 2,
+     "paren": 9,
+     "empty": 0,
+     "cut": 0,
+     "tokens": 12193,
+     "tok_per_s": 67.9,
+     "checks": {
+      "tools_present_han_request": {
+       "han": 0,
+       "other": {},
+       "stop": "end_turn",
+       "calls": 0,
+       "status": 200
+      },
+      "tool_call": {
+       "han": 0,
+       "other": {},
+       "stop": "tool_use",
+       "calls": 1,
+       "status": 200
+      },
+      "tool_result_turn": {
+       "han": 0,
+       "other": {},
+       "stop": "end_turn",
+       "calls": 0,
+       "status": 200
+      },
+      "streaming": {
+       "han": 0,
+       "other": {},
+       "stop": null,
+       "calls": 0,
+       "status": 200
+      }
+     }
+    },
+    {
+     "han": 0,
+     "han_answer": 0,
+     "other": {},
+     "hybrid": 2,
+     "lower_en": 5,
+     "paren": 27,
+     "empty": 0,
+     "cut": 0,
+     "tokens": 10526,
+     "tok_per_s": 65.6,
+     "checks": {
+      "tools_present_han_request": {
+       "han": 0,
+       "other": {},
+       "stop": "end_turn",
+       "calls": 0,
+       "status": 200
+      },
+      "tool_call": {
+       "han": 0,
+       "other": {},
+       "stop": "tool_use",
+       "calls": 1,
+       "status": 200
+      },
+      "tool_result_turn": {
+       "han": 0,
+       "other": {},
+       "stop": "end_turn",
+       "calls": 0,
+       "status": 200
+      },
+      "streaming": {
+       "han": 0,
+       "other": {},
+       "stop": null,
+       "calls": 0,
+       "status": 200
+      }
+     }
+    }
+   ],
+   "files": [
+    "strata028-lora+proxy-r1.json",
+    "strata028-lora+proxy-r2.json",
+    "strata028-lora+proxy-r3.json"
+   ]
+  },
+  "chat": {
+   "runs": [
+    {
+     "han": 0,
+     "han_answer": 0,
+     "other": {},
+     "hybrid": 2,
+     "lower_en": 4,
+     "paren": 3,
+     "empty": 0,
+     "cut": 0,
+     "tokens": 9313,
+     "tok_per_s": 64.9,
+     "checks": {}
+    }
+   ],
+   "files": [
+    "strata028-lora+proxy-chat.json"
+   ]
+  }
+ },
+ "none-nomtp": {
+  "messages": {
+   "runs": [
+    {
+     "han": 370,
+     "han_answer": 144,
+     "other": {
+      "CYRILLIC": 8,
+      "GEORGIAN": 4
+     },
+     "hybrid": 2,
+     "lower_en": 10,
+     "paren": 0,
+     "empty": 0,
+     "cut": 0,
+     "tokens": 9854,
+     "tok_per_s": 67.8,
+     "checks": {
+      "tools_present_han_request": {
+       "han": 15,
+       "other": {},
+       "stop": "end_turn",
+       "calls": 0,
+       "status": 200
+      },
+      "tool_call": {
+       "han": 0,
+       "other": {},
+       "stop": "tool_use",
+       "calls": 1,
+       "status": 200
+      },
+      "tool_result_turn": {
+       "han": 2,
+       "other": {},
+       "stop": "end_turn",
+       "calls": 0,
+       "status": 200
+      },
+      "streaming": {
+       "han": 141,
+       "other": {},
+       "stop": null,
+       "calls": 0,
+       "status": 200
+      }
+     }
+    }
+   ],
+   "files": [
+    "strata028-none-nomtp-r1.json"
+   ]
+  }
+ },
+ "lora-mtpfix": {
+  "messages": {
+   "runs": [
+    {
+     "han": 130,
+     "han_answer": 44,
+     "other": {
+      "GEORGIAN": 5
+     },
+     "hybrid": 0,
+     "lower_en": 1,
+     "paren": 0,
+     "empty": 0,
+     "cut": 0,
+     "tokens": 8419,
+     "tok_per_s": 77.0,
+     "checks": {
+      "tools_present_han_request": {
+       "han": 15,
+       "other": {},
+       "stop": "end_turn",
+       "calls": 0,
+       "status": 200
+      },
+      "tool_call": {
+       "han": 0,
+       "other": {},
+       "stop": "tool_use",
+       "calls": 1,
+       "status": 200
+      },
+      "tool_result_turn": {
+       "han": 2,
+       "other": {},
+       "stop": "end_turn",
+       "calls": 0,
+       "status": 200
+      },
+      "streaming": {
+       "han": 37,
+       "other": {},
+       "stop": null,
+       "calls": 0,
+       "status": 200
+      }
+     }
+    }
+   ],
+   "files": [
+    "strata028-lora-mtpfix-r1.json"
+   ]
+  }
+ }
+}

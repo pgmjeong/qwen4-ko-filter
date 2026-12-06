@@ -1,0 +1,26 @@
+{
+ "tensor": "output.weight",
+ "type": "Q6_K",
+ "rows": 248320,
+ "cols": 2048,
+ "rows_changed": 221793,
+ "scale": 1.0,
+ "rms_weight": 0.01762096827725791,
+ "rms_delta": 0.00568736183105466,
+ "rms_requant_error": 0.00034513553139766946,
+ "max_abs_requant_error": 0.004890446551144123,
+ "requant_error_over_delta": 0.060684644594463544,
+ "unchanged_rows_identical": true,
+ "merged_shard1": {
+  "file": "Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf (병합본 폴더)",
+  "sha256": "4123b2792524bc9943b2930ba30b86002a208ce3c1cb76a3da1d879783208ac1",
+  "note": "조각 2는 원본과 같은 파일"
+ },
+ "lora": {
+  "repo": "LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
+  "revision": "b2e700c706eccbbdcc8f861869e33ebddefb3fd8",
+  "file": "qwen4-35b-a3b-multilingual-fix.gguf",
+  "bytes": 14521952,
+  "sha256": "24b97ad970aaa15f5736aa349021e3624cbed29238d4c68760d5e5783bf80759"
+ }
+}

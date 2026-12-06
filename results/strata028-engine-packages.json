@@ -1,0 +1,382 @@
+{
+ "note": "fatbin 항목 수는 strata028_fatbin_archs.py 로 셌다. 리눅스 엔진은 cuobjdump 결과와 개수가 같았다.",
+ "packages": {
+  "strata-q4-lite-0.1.75.1-windows-x86_64-cuda-cuda12.tar.gz": {
+   "bytes": 1029183555,
+   "sha256": "59d8fa87abcdbda4cdd0793e05d4606ef7c95460de31346fe251672d38e7ed32",
+   "build": {
+    "version": "0.1.75.1",
+    "source": "packaging/build_cuda_windows.py",
+    "commit": "ecd2427a19c2",
+    "archs": [
+     60,
+     61,
+     70,
+     75,
+     80,
+     86,
+     120,
+     89
+    ],
+    "ptx": true,
+    "cuda": "12.9",
+    "vision": "gpu-cuda12",
+    "portable": true,
+    "vision_archs": "60;61;70;75;80;86;89;120"
+   },
+   "component": {
+    "schema_version": 2,
+    "id": "strata-q4-lite",
+    "name": "strata-q4-lite",
+    "version": "0.1.75.1",
+    "platform": "windows-x86_64",
+    "backend": "cuda",
+    "archs": [
+     "sm_60",
+     "sm_61",
+     "sm_70",
+     "sm_75",
+     "sm_80",
+     "sm_86",
+     "sm_120",
+     "sm_89",
+     "compute_89"
+    ],
+    "min_driver": {
+     "nvidia": "576.02"
+    },
+    "build_id": "ecd2427a19c2+cuda12.9",
+    "entrypoint": "strata.exe",
+    "shape": "q4_lite",
+    "variant": "cuda12"
+   },
+   "file_list": [
+    "BUILD.json",
+    "MSVCP140.dll",
+    "VCRUNTIME140.dll",
+    "VCRUNTIME140_1.dll",
+    "cublas64_12.dll",
+    "cublasLt64_12.dll",
+    "cudart64_12.dll",
+    "engine-component.json",
+    "licenses",
+    "strata-q4-lite.exe",
+    "strata-vision.exe",
+    "strata.exe"
+   ],
+   "fatbins": {
+    "strata-q4-lite.exe": {
+     "bytes": 501593600,
+     "fatbins": 34,
+     "entries": {
+      "ELF sm_120": 34,
+      "ELF sm_60": 34,
+      "ELF sm_61": 34,
+      "ELF sm_70": 34,
+      "ELF sm_75": 34,
+      "ELF sm_80": 34,
+      "ELF sm_86": 34,
+      "ELF sm_89": 34,
+      "PTX sm_120": 34,
+      "PTX sm_60": 34,
+      "PTX sm_61": 34,
+      "PTX sm_70": 34,
+      "PTX sm_75": 34,
+      "PTX sm_80": 34,
+      "PTX sm_86": 34,
+      "PTX sm_89": 34
+     }
+    },
+    "strata-vision.exe": {
+     "bytes": 1746944,
+     "fatbins": 1,
+     "entries": {
+      "ELF sm_120": 1,
+      "ELF sm_60": 1,
+      "ELF sm_61": 1,
+      "ELF sm_70": 1,
+      "ELF sm_75": 1,
+      "ELF sm_80": 1,
+      "ELF sm_86": 1,
+      "ELF sm_89": 1,
+      "PTX sm_89": 1
+     }
+    },
+    "strata.exe": {
+     "bytes": 497470976,
+     "fatbins": 79,
+     "entries": {
+      "ELF sm_120": 79,
+      "ELF sm_60": 79,
+      "ELF sm_61": 79,
+      "ELF sm_70": 79,
+      "ELF sm_75": 79,
+      "ELF sm_80": 79,
+      "ELF sm_86": 79,
+      "ELF sm_89": 79,
+      "PTX sm_89": 79
+     }
+    },
+    "MSVCP140.dll": {
+     "bytes": 557496,
+     "fatbins": 0,
+     "entries": {}
+    },
+    "VCRUNTIME140.dll": {
+     "bytes": 124272,
+     "fatbins": 0,
+     "entries": {}
+    },
+    "VCRUNTIME140_1.dll": {
+     "bytes": 49592,
+     "fatbins": 0,
+     "entries": {}
+    },
+    "cublas64_12.dll": {
+     "bytes": 102518272,
+     "fatbins": 198,
+     "entries": {
+      "ELF sm_100": 193,
+      "ELF sm_120": 194,
+      "ELF sm_50": 190,
+      "ELF sm_60": 191,
+      "ELF sm_61": 116,
+      "ELF sm_70": 192,
+      "ELF sm_75": 12,
+      "ELF sm_80": 193,
+      "ELF sm_86": 116,
+      "ELF sm_90": 193,
+      "PTX sm_120": 190
+     }
+    },
+    "cublasLt64_12.dll": {
+     "bytes": 668669952,
+     "fatbins": 3484,
+     "entries": {
+      "ELF sm_100": 1842,
+      "ELF sm_103": 75,
+      "ELF sm_120": 1447,
+      "ELF sm_121": 3,
+      "ELF sm_50": 90,
+      "ELF sm_60": 91,
+      "ELF sm_61": 82,
+      "ELF sm_70": 144,
+      "ELF sm_75": 116,
+      "ELF sm_80": 477,
+      "ELF sm_86": 100,
+      "ELF sm_89": 247,
+      "ELF sm_90": 1592,
+      "PTX sm_120": 129,
+      "PTX sm_52": 1
+     }
+    },
+    "cudart64_12.dll": {
+     "bytes": 583680,
+     "fatbins": 0,
+     "entries": {}
+    }
+   }
+  },
+  "strata-q4-lite-0.1.75.1-windows-x86_64-cuda-cuda13.tar.gz": {
+   "bytes": 613451733,
+   "sha256": "09c07620d847c1baa2b82956fbd83fad15fd3d1831e06f42c0945c7934c5ab10",
+   "build": {
+    "version": "0.1.75.1",
+    "source": "packaging/build_cuda_windows.py",
+    "commit": "ecd2427a19c2",
+    "archs": [
+     75,
+     86,
+     89,
+     120
+    ],
+    "ptx": true,
+    "cuda": "13.0",
+    "vision": "gpu-cuda13",
+    "portable": true,
+    "vision_archs": "75;86;89;120"
+   },
+   "component": {
+    "schema_version": 2,
+    "id": "strata-q4-lite",
+    "name": "strata-q4-lite",
+    "version": "0.1.75.1",
+    "platform": "windows-x86_64",
+    "backend": "cuda",
+    "archs": [
+     "sm_75",
+     "sm_86",
+     "sm_89",
+     "sm_120",
+     "compute_120"
+    ],
+    "min_driver": {
+     "nvidia": "580.65"
+    },
+    "build_id": "ecd2427a19c2+cuda13.0",
+    "entrypoint": "strata.exe",
+    "shape": "q4_lite",
+    "variant": "cuda13"
+   },
+   "file_list": [
+    "BUILD.json",
+    "MSVCP140.dll",
+    "VCRUNTIME140.dll",
+    "VCRUNTIME140_1.dll",
+    "cublas64_13.dll",
+    "cublasLt64_13.dll",
+    "engine-component.json",
+    "licenses",
+    "strata-q4-lite.exe",
+    "strata-vision.exe",
+    "strata.exe"
+   ],
+   "fatbins": {
+    "strata-q4-lite.exe": {
+     "bytes": 204927488,
+     "fatbins": 34,
+     "entries": {
+      "ELF sm_120": 34,
+      "ELF sm_75": 34,
+      "ELF sm_86": 34,
+      "ELF sm_89": 34,
+      "PTX sm_120": 34,
+      "PTX sm_75": 34,
+      "PTX sm_86": 34,
+      "PTX sm_89": 34
+     }
+    },
+    "strata-vision.exe": {
+     "bytes": 1271808,
+     "fatbins": 1,
+     "entries": {
+      "ELF sm_120": 1,
+      "ELF sm_75": 1,
+      "ELF sm_86": 1,
+      "ELF sm_89": 1,
+      "PTX sm_120": 1
+     }
+    },
+    "strata.exe": {
+     "bytes": 222637568,
+     "fatbins": 81,
+     "entries": {
+      "ELF sm_120": 81,
+      "ELF sm_75": 77,
+      "ELF sm_86": 77,
+      "ELF sm_89": 77,
+      "PTX sm_120": 77
+     }
+    },
+    "MSVCP140.dll": {
+     "bytes": 557496,
+     "fatbins": 0,
+     "entries": {}
+    },
+    "VCRUNTIME140.dll": {
+     "bytes": 124272,
+     "fatbins": 0,
+     "entries": {}
+    },
+    "VCRUNTIME140_1.dll": {
+     "bytes": 49592,
+     "fatbins": 0,
+     "entries": {}
+    },
+    "cublas64_13.dll": {
+     "bytes": 51776624,
+     "fatbins": 193,
+     "entries": {
+      "ELF sm_100": 191,
+      "ELF sm_120": 192,
+      "ELF sm_75": 190,
+      "ELF sm_80": 191,
+      "ELF sm_86": 114,
+      "ELF sm_90": 191,
+      "PTX sm_120": 188
+     }
+    },
+    "cublasLt64_13.dll": {
+     "bytes": 478140016,
+     "fatbins": 3158,
+     "entries": {
+      "ELF sm_100": 1538,
+      "ELF sm_103": 75,
+      "ELF sm_120": 1607,
+      "ELF sm_121": 4,
+      "ELF sm_75": 166,
+      "ELF sm_80": 477,
+      "ELF sm_86": 100,
+      "ELF sm_89": 247,
+      "ELF sm_90": 1592,
+      "PTX sm_120": 287,
+      "PTX sm_75": 1
+     }
+    }
+   }
+  },
+  "strata-q4-lite-0.1.75.1-linux-aarch64-cuda-cuda13.tar.gz": {
+   "bytes": 612015755,
+   "sha256": "57c1c7feefaa930e06b3bfd9e9aab5d4b88514db6fc7cf529835d6b17e7b528a",
+   "build": {
+    "version": "0.1.75.1",
+    "source": "engine/spark/build_engine.sh",
+    "platform": "linux-aarch64",
+    "archs": "121",
+    "ptx": true,
+    "cuda": "13.0",
+    "portable": true,
+    "vision_archs": "121"
+   },
+   "component": {
+    "schema_version": 2,
+    "id": "strata-q4-lite",
+    "name": "strata-q4-lite",
+    "version": "0.1.75.1",
+    "platform": "linux-aarch64",
+    "backend": "cuda",
+    "archs": [
+     "sm_121",
+     "compute_121"
+    ],
+    "min_driver": {
+     "nvidia": "580.65"
+    },
+    "build_id": "release-0.1.75.1-cuda13-13.0-aarch64-ecd2427a19c2",
+    "entrypoint": "strata",
+    "shape": "q4_lite",
+    "variant": "cuda13"
+   },
+   "file_list": [
+    "BUILD.json",
+    "SYSTEM-LIBS.txt",
+    "engine-component.json",
+    "libcublas.so.13",
+    "libcublasLt.so.13",
+    "libcudart.so.13",
+    "licenses",
+    "strata",
+    "strata-q4-lite",
+    "strata-vision"
+   ],
+   "fatbins": {
+    "strata": {
+     "bytes": 70234032,
+     "fatbins": 61,
+     "entries": {
+      "ELF sm_121": 61,
+      "PTX sm_121": 57
+     }
+    },
+    "strata-q4-lite": {
+     "bytes": 57862720,
+     "fatbins": 34,
+     "entries": {
+      "ELF sm_121": 34,
+      "PTX sm_121": 34
+     }
+    }
+   }
+  }
+ }
+}

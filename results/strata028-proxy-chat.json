@@ -1,0 +1,194 @@
+{
+ "summary": {
+  "label": "strata028-proxy-chat",
+  "route": "chat",
+  "extra": {},
+  "han": 0,
+  "other_scripts": {},
+  "tokens": 8150,
+  "tok_per_s": 77.0
+ },
+ "questions": [
+  {
+   "id": "silhak",
+   "question": "조선 후기 실학 사상의 특징을 400자 정도로 설명해줘",
+   "answer": "**조선 후기 실학(실학)의 특징**\n\n조선 후기는 임진왜란과 병자호란,THEN 여진(만주)의 침입 등으로 사회적 혼란과 민중의 생활고가 깊어지면서, 이를 실증적으로 연구하고 해결책을 sought하려 한 학풍이 신흥 사조로 부상했습니다.\n\n첫째, **실사구시(실제 사물을 연구하여 실용을 꾀함)** 를 표방하며 성리학의 관념적 논변을 비판하고 실증·경세·치용의 학문을 강조했습니다.\n\n둘째, **경제·사회 개혁 사상**이 발달했습니다. 이익, 박지원, 정약용 등은 농업과 상공업을 함께 중시하고, 균역법·대동법 지지, 태평설, 통공주의, 화폐·유통 개혁 등을 주장했습니다.\n\n셋째, **명·청 문물을 받아들이는 개방적 인식**입니다. 북학파(박지원·홍대용 등)는 청의 실학·기술·문물을 배우자고 주장하며 화이(이율)와 문명 관점을 바꾸었습니다.\n\n넷째, **역사·제도의 변화하는 관점**을 제시했습니다. 시대 흐름에 따라 제도를 개선해야 한다는 세도( thế도) 사상으로,봉건 제도의 모순도 비판했습니다.\n\n다만 실학은 대체로 왕조 중흥과 유교적 질서의 회복을 목표로 삼아, 곧바로 근대적 계몽 사상으로는 발전하지 못했습니다.",
+   "thinking": "The user asks in Korean for an explanation of the characteristics of Late Joseon Silhak (practical learning) thought, about 400 characters. Let me write a good, well-organized explanation in Korean, roughly 400 characters (Korean characters — likely including spaces or not; I'll aim for around 400 자 including spaces, which is a decent paragraph or a few).\n\nKey characteristics of 실학 (Silhak):\n1. 실용 중심 (실사구시,  실용주의) - 실제 문제 해결, 유용한 학문\n2. 성리학적 관념주의 비판 - 퇴계·율고의 성리학 관념론 비판, 기학(기론) 사조, 정약용의 담심론/신민론... \n3. 경세치용 - 세상적 통치, 제도 개혁\n4. 경제사상: 균역법, 대동법 지지, 태평율(박지원), 통공주의(정약용), 사민상식\n5. 농공상업 동중? Actually 농상 병중? Some argued 상공 진흥 - 한국 근대적 자본의 맹아\n6. 반청(반만청) 의식 vs 화외(화하) 관점 - 북벌론 비판, 명·청 문화를 인정, 개방적 인식 (예:yles \"화이외인\", 윤두수는 청 학문 접하고 \"변역\" 개념)\n7. 실증적 고증학, 지리학, 북학파와 남학파\n8. 과학적·기술적 관심, 수리(수학·역법·병학)\n9. 한학(한문학)/민중 교육, 신념의 다양성 - 사학의 문호 개방, 예학 논의\n10. 역사관: 진보적 역사관, 시대 변화 인식 (세도관), 봉건제도 비판 (정약용의 경세유흥)\n11. 한계: 왕조 중흥/유학적 목표, 근대적 계몽으로 발전 못함 - 실학은 아직 유학 내부의 개혁\n\nBackground: 17세기 이후 국면 변동(임진왜란, 병자호란), 청의 침입, 물목세금, 지조(지세) 변화, 상인 계층 성장, urbanization, 북학파 etc.\n\nStructure: maybe brief intro + bullet points + short conclusion. Around 400 characters. Let me write in a mixed format — maybe 4-5 bullet points plus intro/conclusion. But 400 characters is short; bullet points may be fine.\n\nLet me draft:\n\n\"조선 후기 실학은 임진왜란과 병자호란 이후 사회적 혼란과 민생 폐단을 직면하면서 떠오른 '실사구시(실제 사물을 연구해 실용을 꾀함)'의 학문입니다.\n\n첫째, 성리학의 관념적 성찰을 비판하고 기학(기론)과 실증·경세 사상을 강조했습니다. 둘째, 농공상업의 발전과 재래(재정) 개혁을 주장해 균역법·대동법 지지, 태평설, 통공주의 등 경제사상을 발전시켰습니다. 셋째, '화외(화하)' 관점으로 변화된 현실을 인정하고 청의 문물·학문도 받아들이는 개방적 인식을 보였습니다. 넷째, 시대 변화에 따른 제도와 역사에 대한 진보적 관점(세도론)을 제시했습니다.\n\n다만 실학의 목표는 왕조 중흥과 유교 질서의 안정에 머물러 근대적 계몽으로 이어지지는 못했습니다.\"\n\nLet me count roughly. That's probably around 350-400 characters. Good. Let me refine wording to be accurate.\n\nNote: \"태평설\" - 박지원's 《태평언업/태평책》 - the \"태평설\" idea. Also \"통공주의\" - 정약용. Also \"실사구시\" origin from Wei Yuan? Actually 실사구시 came from  중국 고대 (한서), popularized by 서광범/박제고 etc. and later Joseon 실학. Fine.\n\nAlso mention 남학파(여헌, 우계? no) — 남학파: 서우암, 이광사? Actually 남학파( SOUTH: 예학 중심, 송시열 계열 - 예지 절개), 북학파( NORTH: 만청 문물 수용 - 박지원, 홍대용, 박세당, 유득공). Could mention briefly.\n\nAlso mention 이익 (윤희)의 《집강문》? Not necessary.\n\nLet me also mention 한계: 실증 연구, 기술·과학 관심, 그러나 실학의 한계 - 실학의 목표는 phong건 제도의 개혁. Also mention \"실학은 곧바로 근대적 사상으로 발전하지 못했으나,later 경세치용 tradition\".\n\nI'll write with a short paragraph structure. Maybe use bullets for readability. Around 400 characters total.\n\nFinal answer in Korean.",
+   "scripts": {},
+   "tokens": 1436,
+   "tok_per_s": 72.0,
+   "info": {
+    "status": 200,
+    "wall": 20.187488555908203,
+    "headers": {
+     "x-ko-filter": "on"
+    },
+    "finish_reason": "stop",
+    "timings": {
+     "cache_n": 35,
+     "prompt_n": 4,
+     "prompt_ms": 194.6,
+     "prompt_per_token_ms": 48.65,
+     "prompt_per_second": 20.6,
+     "predicted_n": 1436,
+     "predicted_ms": 19932.6,
+     "predicted_per_token_ms": 13.881,
+     "predicted_per_second": 72.0,
+     "draft_n": 1059,
+     "draft_n_accepted": 553
+    }
+   }
+  },
+  {
+   "id": "semicon",
+   "question": "반도체 8대 공정을 간단히 요약해줘",
+   "answer": "# 반도체 제조 8대 공정 요약\n\n반도체 manufacturing은 크게 **설계 → 프론트엔드(웨이퍼 제조) → 백엔드(패키징·테스트)** 로 나뉘며, 프론트엔드 중심으로 통용되는 8단계는 다음과 같습니다.\n\n## 1. 웨이퍼 제조 (Matrix/Wafer Making)\n실리콘 모래 정제 →Single 결정 잉곳 성장(체크랄스키법) → 슬리싱 → 연마·세정.\n나노급 미세회로를 새길 수 있도록 표면이 거울처럼 평탄한 원판(웨이퍼)을 만듭니다.\n\n## 2. 산화 (Oxidation)\n웨이퍼 표면을 고온에서 산소/수증기와 반응시켜 **산화막(SiO₂)** 을 성장.\n소자 보호, 절연막, 게이트 유극 등으로 사용됩니다.\n\n## 3. 박막 증착 (Deposition, CVD/PVD/ALD)\nPOLY-Si, 금속, 절연막 등을 웨이퍼 위에 얇게 입힙니다.\n- **CVD**: 가스 반응으로 증착\n- **PVD**: 타깃 스퍼터링\n- **ALD**: 원자층 단위 정밀 제어 (최첨단 공정 필수)\n\n## 4. 포토리소그래피 (노광·현상, Photolithography)\n감광액(레지스트) 도포 → 마스크 통해 자외선 노출 → 현상.\n회로 패턴을 웨이퍼 onto 전사하는 공정으로, **선폭(공정 기술력)을 결정**하는 핵심 단계입니다. EUV 장비가 이 단계에서 사용됩니다.\n\n## 5. 식각 (Etching)\n패턴이 없는 영역의 재료를 제거해 실제 회로 패턴을 완성.\n- **습식 식각**: 등방성, 화학용액\n- **건식(plasma) 식각**: 이방성, 미세패턴에 유리\n\n## 6. 불순물 주입 (Doping / Ion Implantation)\n이온을 주입해 P형·N형 반도체 영역(트랜지스터 소스·드레인)을 형성.\n이후 **어닐링**으로 결정 손상을 복구 dopant를 활성화합니다.\n\n## 7. 금속 배선 (Metallization / Interconnection)\n트랜지스터들을 **구리(Cu) 배선**으로 연결.\n접촉 플러그 형성 → 절연막 증착 → 듀얼 다마신 공정으로 Layer 간 연결을 만듭니다.\n\n## 8. 테스트 & 패키징 (Back-end)\n- ** wafer Probe Test**: 칩 상태 검사 (Yield 확인)\n- **Cutting(Dicing)**: Individual 다이로 분리\n- **Die Bonding → Wire/Flip-chip → Molding**\n- **최종 테스트(FT) & 벤딩** → 완성품\n\n---\n\n### 💡 핵심 포인트\n- 위 2~7단계가 **수백 번 반복**되며, 프론트엔드는 **FEOL(소자 형성)** 과 **BEOL(배선)** 로 구분됩니다.\n- 공정 순서나 세부 분류는 자료에 따라 다소 다릅니다. (예: 설계·마스크 제작을 별도 항목으로 포함, CMP·세정·어닐링을 독립 공정으로 취급 등)\n\n혹시 **후공정(고급 패키징: TSV, HBM 스태킹, Fan-out 등) 8대 공정**이 궁금하셨다면 그것도 정리해 드릴게요! 🙂",
+   "thinking": "The user is asking about the 8 major semiconductor processes (반도체 8대 공정) in Korean. They want a brief summary. Let me think about what the \"8대 공정\" typically refers to.\n\nIn Korean semiconductor industry contexts, the \"반도체 제조 공정\" is often divided into three main stages:\n1./design, \n2. Front-end (웨이퍼 제조/소자 형성)\n3. Back-end (조립·패키징/테스트)\n\nBut \"8대 공정\" — there are various classifications. A commonly cited breakdown of the semiconductor manufacturing process steps:\n\nActually, the most common \"공정 8단계\" or the major processes taught are:\n1. 설계 (Design)\n2. 웨이퍼 제조 (Ingot growing & Wafering / Slicing)\n3. 회로패턴 형성 (포토리소그래피 / 리소그래피)\n4. 박막 형성 (증착 CVD/PVD, 산화, 도핑)\n5. 노광·현상\n6. 식각 (Etching)\n7. 이온주입 (불순물 도핑)\n8. 금속배선 (배선화)\n9. 테스트\n10. 패키징\n\nHmm. Let me think about what's a standard \"8대 공정\". Some sources list the semiconductor manufacturing process in 8 steps:\n\nA frequently cited version (from 한국 semiconductor industry materials):\n1. 설계(Design)\n2. 웨이퍼 제조(Wafer Fabrication preparation) - 결정 성장 및 웨이퍼 가공\n3. 포토리소그래피(노광)\n4. 식각(Etch)\n5. 박막 형성(증착/CVD/PVD)\n6. 불순물 주입(Ion implantation/Doping)\n7. 금속화/배선(Metallization/Interconnection)\n8. 패키징 & 테스트\n\nAlternatively, \"8대 장비\" vs \"8대 공정\". Some articles talk about \"반도체 후공정 8대 공정\" for advanced packaging: \n1. 웨이퍼 씸 (Wafer thinning)\n2. 다이스 어태치 (Die attach)\n3. 와이어 본딩 / 범프\n4. 몰딩 (Molding)\n5. 플랫터링/볼 어레이\n6. 싱글/싱글 테스팅\n7. 베어 링킹\n...\n\nActually the advanced packaging (후공정) major processes are often listed as: 웨이퍼(sort) 테스트 → 컷팅(싱글레이션) → 다이스 본딩 → 와이어링 → 몰딩 → 플랫팅 → 싱글레이션 → 태깅 → 벤딩 → 테스트 → 벨링 etc.\n\nGiven ambiguity, I should present the most common understanding: the front-end 8 major process steps of wafer fabrication, and mention that classification varies. Let me structure it well.\n\nI'll give a concise summary with the 8 processes, one or two lines each, and note the three-stage framing (설계 → 프론트엔드 → 백엔드), plus a note that \"8대 공정\" classification can vary by source, and offer to expand on packaging processes if that's what they meant.\n\nLet me write the 8 core processes of wafer fabrication (프론트엔드):\n\n1. 설계 (Design) / 회로 설계 & 마스크 제작 — actually design might be separate.\n\nI'll go with this list which is most commonly used in Korean textbooks/industry articles:\n\n1. 웨이퍼 제조 (결정 성장 → 잉곳 → 슬리싱/폴리싱): 실리콘 결정 성장(체크랄스키) 후 원형 잉곳을 잘라 얇은 웨이퍼 제작, 연마\n2. 산화/박막 형성 (Thermal Oxidation): 표면에 산화막 성장, 절연·보호막\n3. 박막 증착 (CVD/PVD/ALD): polysilicon, metal, 절연막 등을 얇게 증착\n4. 포토리소그래피 (노광·현상): 감광액 도포 → 마스크 통해 자외선 노출 → 현상으로 패턴 전사\n5. 식각 (Etching): 패턴 없는 영역의 막 제거, 건식/습식. Wet/Dry\n6. 불순물 주입 (이온 주입/도핑, 확산): n형/p형 형성, 어닐링으로 활성화\n7. 금속 배선 (Metallization): 접촉플러그, 배선금형 (dual damascene), Cu 배선 형성 — 레이어 간 연결\n8. 검사·측정 후 → 패키징·테스트 (백엔드): 웨이퍼 프로브 테스트 → 컷팅 → 다이 본딩 → 와이어/범프 → 몰딩 → 최종 테스트\n\nThat's a good structure. Also mention 반복: 위 공정들이 수백 번 반복 (FEOL/BEOL).\n\nI should keep it \"간단히 요약\" — brief. Use a table or numbered list with short descriptions. Maybe add a one-line \"핵심 흐름\" summary.\n\nFormat: numbered list with bold process names, 1-2 sentence descriptions each. Add a short intro and a closing note about classification differences / FEOL vs BEOL. Keep it reasonably compact.\n\nLength: moderate — maybe 400-500 words worth in Korean. Use headers minimally.\n\nI'll add a note at the end: \"혹시 후공정(패키징) 8대 공정을 말씀하신 거라면...\" offering clarification.",
+   "scripts": {},
+   "tokens": 1957,
+   "tok_per_s": 79.9,
+   "info": {
+    "status": 200,
+    "wall": 24.73275876045227,
+    "headers": {
+     "x-ko-filter": "on"
+    },
+    "finish_reason": "stop",
+    "timings": {
+     "cache_n": 30,
+     "prompt_n": 4,
+     "prompt_ms": 186.9,
+     "prompt_per_token_ms": 46.725,
+     "prompt_per_second": 21.4,
+     "predicted_n": 1957,
+     "predicted_ms": 24499.4,
+     "predicted_per_token_ms": 12.519,
+     "predicted_per_second": 79.9,
+     "draft_n": 1537,
+     "draft_n_accepted": 925
+    }
+   }
+  },
+  {
+   "id": "analects",
+   "question": "논어의 핵심 사상을 한국어로 300자 정도로 설명해줘",
+   "answer": "『논어』는 공자의 말과 행동을 제자들이 기록한 책으로, 핵심 사상은 **'인(인애)'** 입니다. 인은 남을 사랑고 어질게 대는 마음이며, 이를 바르게 실천하는 방식이 **'예(예와 규범)'** 다. 안의 인애가 겉의 예절로 드러날 때 비로소 온전한 인격이 만들어집니다.\n\n또한 공자는 배움을 즐거워하고 날마다 스스로를 반성하며, 남을 원망하기보다 자기 수양에 힘쓰는 **'군자'** 를 이상적인 인물로 삼았습니다. 통치에 있어서도 형벌과.force로 통제하기보다, 어진 마음과 도덕적 모범으로 백인을 이끄는 **덕치**를 강조했습니다.\n\n결국 논어의 사상은 거창한 이론보다, 일상에서 사람됨을 닦는 도덕적 실천에 두고 있습니다.",
+   "thinking": "The user asks about 논어 (the Analects) core thought, in Korean, about 300 characters. Let me write a concise summary of ~300 characters (Korean characters). Let me aim for around 300자 including spaces or not — typically ~300자 means roughly 300 characters.\n\nCore ideas: 인(-ren, humaneness/benevolence), 의, 예(예의/예절), 효, 중용, 군자 인물상, 학습과 반성, 치(통치)는 덕치, 정명(정면의 바름), 인본주의, 도덕적 자기수양.\n\nLet me draft about 300 characters.\n\nDraft:\n\"논어는 공자의 제자들이 기록한 어록으로, 핵심 사상은 '인(people love, 인애)'이다. 인은 사랑과 어질음을 뜻하며, 그 실천의 방식이 '예'다. 예는 사회적 규범과 절도로 관계를 조화롭게 만든다. 또한 배움을 즐거워하고 스스로 반성하며, 어질고 굳건한 '군자'가 되는 것을 이상 인격으로 삼았다. 통치에 있어서는 백등을 덕으로 이끌고 법으로 강제하는 것보다 도덕적 모범을 보이는 덕치를 강조했다. 이러한 사상은 천 명을 신bles...\"\n\nLet me count roughly. I'll write a clean version around 300자.\n\nFinal version:\n\n\"『논어』는 공자의 말과 행동을 제자들이 정리한 책으로, 핵심 사상은 '인(인애)'이다. 인은 남을 사랑하고 어질게 대하는 마음이며, 이를 실천하는 방식이 '예(예와 규범)'다. 내면의 인애가 외양의 예로 드러날 때 인격이 완성되며, 이는 국가를 다스리는 덕치의 근거가 된다. 또한 배우고 익히며 늘 반성해, 남을 원망하지 않고 도덕적으로 굳건한 '군자'를 이상 인격으로 삼았다. 복잡...\"\n\nLet me count characters roughly: I'll produce a final polished text of about 300 characters including spaces.\n\nCount attempt (approximate). Let me write and count in chunks.\n\n\"『논어』는 공자의 말을 제자들이 기록한 책으로, 핵심 사상은 '인(인애)'이다.\" — roughly 40자\n\"인은 남을 사랑고 어질게 대는 마음이며, 이를 지키는 방식이 '예'다.\" — ~38자\n\"마음의 인이 행동의 예로 드러날 때 참된 인격이 이루어진다.\" — ~30자\n\"배우고 익히고 날마다 반성하며 남을 원망하지 않는, 덕을 지닌 '군자'가 이상적 인물상이다.\" — ~48자\n\"통치에서도 형벌보다 어질음으로 백성을 이끌고, 어르신과.friend...\" \n\nLet me finalize with ~300자 and maybe add a short note. Keep it simple, just the explanation.",
+   "scripts": {},
+   "tokens": 852,
+   "tok_per_s": 78.4,
+   "info": {
+    "status": 200,
+    "wall": 10.959719181060791,
+    "headers": {
+     "x-ko-filter": "on"
+    },
+    "finish_reason": "stop",
+    "timings": {
+     "cache_n": 34,
+     "prompt_n": 4,
+     "prompt_ms": 45.5,
+     "prompt_per_token_ms": 11.375,
+     "prompt_per_second": 87.9,
+     "predicted_n": 852,
+     "predicted_ms": 10870.0,
+     "predicted_per_token_ms": 12.758,
+     "predicted_per_second": 78.4,
+     "draft_n": 652,
+     "draft_n_accepted": 380
+    }
+   }
+  },
+  {
+   "id": "edo",
+   "question": "일본 에도 시대의 문화를 한국어로 300자 정도로 설명해줘",
+   "answer": "에도 시대(1603~1868)는 도쿠가와 막부가 에도(현재의 도쿄)를 중심으로 통치한 시기입니다. 260년 이상 이어진 평화 속에서 무사·농민·상인의 신분 질서가 유지되는 한편, 도시 상인층의 경제적 성장과 함께 독자적인 서민 문화가 피어났습니다.\n\n교토·오사카와 함께 에도도 문화의 중심지가 되었는데요. 상인들과 artisan 계층을 중심으로 우키요에와 다케시에(키요카와·히로시게), 조로센의 다쿠본, 지루라이 본아와 이키모토바나-shi의 출량본, 그리고 가부키와 붓다쿠, 치카마츠 몬자에몬의 인형극이 번성했습니다. 관직에서는 수kamer 교육과 고증학(오토 고만다이), 난학과 국학(시마다 겐간, 모토로리 노린aga)도 발전했습니다.\n\n생활 면에서도 스시와 소바, 목욕탕, 다누키초에 유람 등이 자리 잡으며 오늘날까지 이어지는 일본 문화의 기반을 마련했습니다.",
+   "thinking": "The user asks in Korean for an explanation of Edo period Japanese culture, about 300 characters (300자 in Korean likely means characters — Korean characters count). Let me write about 300 Korean characters. I'll aim for roughly 300 characters including spaces maybe. Let me write a concise paragraph.\n\nContent: 에도 시대 (1603-1868), 도쿠가와 이에야스, 에도(도쿄) 중심, 무사·상인·농민 신분제, 평화와 도시 문화 발전. 상인 경제 성장으로 게이코(자유민) 문화 형성: 겐로쿠 문화(우키요에, 조로 senses, 하쿠인... actually 하쿠인 is artist), 교겐 문화(카타세역, 지루라이, 초코바야시, 시카ibu, 카라쿠리, 겐바이), 바이센 문화(혼다 요kozankai, 카와타라 시게노부, kitao uniform). 문학: 조로 sense 하이라ashi, 지요라이 본아와 하이라shi 이키모토 바나(출량본),-chwabon. 공연예술: 가부키(이와사키 다ncedance? 네: 이즈모 오타시-ni 가부키 시작), 붓다쿠(겐로쿠 1686), ninjogeki Chikamatsu Monzaemon. 도시: 교토·오사카·에도 3도, 다누키초에(요시오리, 기모노), 카블키, 우키요에, 야나가와... 음식: 스시, 소바(에도 소바), 돈카츠?, 목욕탕 센토. 학문: 수kamer (쇼헤이 국자), 고학문(오토 고만다이, 아이즈 세이시이), 랭가쿠(시마다 겐간), 난학, 국학(모토로리 나구라? no Motoori Norinaga). 고찰: 아이누, 류큐 교역. 서양세력. 말로마루? 마테마루(난학), 텐무-shi. 고카쿠? \nAlso 고찰: 아이누, 류큐 교역. 서양세력. 말로마루? 마테마루(난학), 텐무-shi. \n생활: 카브키, 성(시로) 문화, 다누키초에 — 기린ushi, 기모노, 다카라부키(키요무라 다쿠센), 스미다 강 유람.\n\nWrite about 300자. Let me draft.\n\n\"에도 시대(1603~1868)는 도쿠가와 막부가 에도(현재의 도쿄)를 중심으로 통치한 시기입니다. 260년 이상의 평화 속에서 무사·농민·상인의 신분 질서가 유지되는 한편, 도시 상인층의 부와 함께 독자적인 시민 문화가 피어났습니다. 게이키(자유계층) 문화를 중심으로 교토·오사카와 함께 에도는 문화의 중심지로 성장했습니다. 우키요에와 다누키에, 조로센의 다쿠방, 지루라이 본아와 이키모토바나-shi의 출량본, 가부키와 붓다쿠, 치카마츠 몬자에몬의 인형극이 번성했습니다. 수kamer 교육과 고찰(오토 코만다이), 난학, 국학도 발전했습니다. 또한 스시와 소바, 목욕탕 같은 생활 문화도 정착되어, 오늘의 일본 문화를 이루는 기반이 되었습니다.\"\n\nCount roughly — that's maybe around 330 characters. Fine. Let me clean it up (fix any typos I typed). I'll present as a paragraph.\n\nLet me count more carefully by writing the final version and estimating. Around 300-350자 is acceptable (\"300자 정도로\").\n\nFinal text:\n\n에도 시대(1603~1868)는 도쿠가와 막부가 에도(현재의 도쿄)를 중심으로 통치한 시기입니다. 260년 이상 이어진 평화 속에서 무사·농민·상인의 신분 질서가 유지되는 한편, 도시 상인층의 경제적 성장과 함께 독자적인 서민 문화가 피어났습니다.\n\n연극과 그림, 문학 분야에서 두각을 나타낸 게이키(자유계층) 문화를 중심으로 교토·오사카와 에도가 함께 문화의 중심지 역할을 했습니다. 사카다 카쿠타(?) — maybe skip.\n\nInclude: 우키요에(키요카와, 히로시게), 다누키에, 조로센의 다쿠본, 지루라이 본아와 이키모토바나-shi의 출량본, 가부키(이즈모 오타시-ni)와 붓다쿠, 치카마츠 몬자에몬의 인형극.\n\n학문: 수kamer(쇼헤이 국자), 고증학(오토 코만다이), 난학·국학(시마다 겐간, 모토로리 노린aga).\n\n생활: 스시, 소바, 목욕탕, 다누키초에 유람.\n\nI'll write two short paragraphs.",
+   "scripts": {},
+   "tokens": 1398,
+   "tok_per_s": 79.2,
+   "info": {
+    "status": 200,
+    "wall": 17.92060685157776,
+    "headers": {
+     "x-ko-filter": "on"
+    },
+    "finish_reason": "stop",
+    "timings": {
+     "cache_n": 0,
+     "prompt_n": 40,
+     "prompt_ms": 214.3,
+     "prompt_per_token_ms": 5.357,
+     "prompt_per_second": 186.7,
+     "predicted_n": 1398,
+     "predicted_ms": 17662.5,
+     "predicted_per_token_ms": 12.634,
+     "predicted_per_second": 79.2,
+     "draft_n": 1099,
+     "draft_n_accepted": 643
+    }
+   }
+  },
+  {
+   "id": "russia",
+   "question": "러시아 혁명의 원인을 한국어로 간단히 요약해줘",
+   "answer": "## 러시아 혁명의 원인 요약\n\n### 1. 정치: 절대군주제의 붕괴된 정당성\n- 니콜라 2세는 의회(두마)의 힘을 억압하며 **전제군주제**를 고수했고, 민주주의 요구에 소극적으로 대응했습니다.\n- **러일전쟁(1904~05) 참패**와 그 여파로 촉발된 **1905년 혁명**·\"유혈의 일요일\" 사건으로 왕권 신인도가 크게 떨어졌습니다.\n- 황태자는 헤모필리아 증세(혈우병)를 얻어 Rasputin(라스푸틴)과 그의 아내의 정치 개입을 방치, 왕실의 신뢰를 further 잃었습니다.\n\n### 2. 경제·사회: 심각한 불평등과 빈곤\n- 대다수 인구가 **농민**이었고, 토지는 지주에게 편중되어 있었습니다. 농민들은 토지 부족과 높은 지대에 시달렸습니다.\n- 19세기 말 급격한 산업화로 **도시 노동자 계급**이 급증했으나, 열악한 노동 조건·저임금·장시간 근로로 불만이 쌓였습니다.\n- 자유주의적 자본주의가 충분히 발달하지 못해 중산층 기반이 약했습니다.\n\n### 3. 제1차 세계대전 (가장 결정적 도화선)\n- 군사적 참패와 대규모 인명 손실, 지휘부 부패.\n- **식량·연료·의약품 부족**, 도시 기근, 운송망 마비로 군대와 시민의 불만이 극에 달했습니다.\n- 전쟁 장기화로 경제 파탄과 정치적 고립이 겹치며 1917년 2월 \" bread(빵) 시위\"로 확대되었습니다.\n\n### 4. 결과: 1917년 두 번의 혁명\n- **2월 혁명(음력 3월)**: 상트페테르부르크의 빵·평화 시위가 폭발, 니콜라 2세 퇴위 → 임시정부 수립.\n- **10월 혁명(음력 11월)**: 레닌의 볼셰비키가 \"평화·토지·빵\"을 내걸고 무장 봉기 → 집권, 소비에트 연방 수립의 토대.\n\n**한 줄 요약:** 절대군주의 독재와 농민·노동자의 깊은 불평등, 그리고 제1차 세계대전이 만든 경제·군사적 파국이 맞물려 러시아 제국의 붕괴와 공산주의 혁명을 가져왔습니다.",
+   "thinking": "The user asks in Korean for a brief summary of the causes of the Russian Revolution. I should give a clear, organized answer in Korean.\n\nLet me structure: political (autocracy of Tsar Nicholas II), social (rigid class structure, peasantry land hunger, workers' conditions), economic (late industrialization, backward agriculture, 1905 defeat showing weakness, WWI strain), Russo-Japanese War 1904-05, Bloody Sunday 1905, Revolutions of 1905, WWI (military defeats, food/fuel shortages, transportation collapse, Rasputin, political isolation, Duma conflicts), ideological (Marxism, revolutionary parties, 1917 February Revolution abdication, then October Revolution Bolsheviks — but causes should focus on underlying causes).\n\nKeep it \"간단히\" - brief. Use headings and bullets. Maybe a short concluding note about February vs October 1917.",
+   "scripts": {},
+   "tokens": 769,
+   "tok_per_s": 78.3,
+   "info": {
+    "status": 200,
+    "wall": 10.090029001235962,
+    "headers": {
+     "x-ko-filter": "on"
+    },
+    "finish_reason": "stop",
+    "timings": {
+     "cache_n": 0,
+     "prompt_n": 35,
+     "prompt_ms": 204.8,
+     "prompt_per_token_ms": 5.851,
+     "prompt_per_second": 170.9,
+     "predicted_n": 769,
+     "predicted_ms": 9826.4,
+     "predicted_per_token_ms": 12.778,
+     "predicted_per_second": 78.3,
+     "draft_n": 562,
+     "draft_n_accepted": 343
+    }
+   }
+  },
+  {
+   "id": "samguk",
+   "question": "삼국지의 주요 인물 세 명을 한국어로 소개해줘",
+   "answer": "# 삼국지의 주요 인물 3인\n\n## 1. 유비( Lưu 비, 161~223)\n\n- **자(아자)**: 현덕(현덕), 연양(유방)의 후손이라 스스로 밝힘\n- **출신**: 북연양군 삭현. 가난하여 손으로 팔며 살아야 했지만 큰 포부를 지녔음\n- **핵심 관계**: 관우·장비와 Đào원(복분)의 결의를 맺고 평탄을 함께함\n- **주요 행적**: 여포·조조·원소 등 수많은 세력에게 쫓겨 다님, 삼고초려(sterblich)로 제갈량을 맞아들임, 적벽대전에서 오의 손권과 연합하여 조조를 물리치고 형주·익주·한중을 얻음\n- **최종 성과**: 221년 촉한을 세우고 황제(소열제)로 등극. 이듬해 오와의 전쟁에서 패하고 백제성에서 사망\n- **특징**: 인의(whose)와 인재를 중시하는 자애의 리더상. 패전 후에도 People의 신뢰를 얻는 인물로 그려짐\n\n## 2. 조조(조조, 155~220)\n\n- **자**: 맹덕\n- **출신**: 배주 교현. 가문의 배경이 높지 않아(환관 가문의 양손) 세력이 약한 편이었음\n- **핵심 공적**: 환관 난세를 평정하고, 임금을 모셔 옌(허도) 천자를 호위하며 \"천자를 호령하고 제후를 지배한다\"는 정치 기반을 구축\n- **주요 행적**: 관도대전으로 원소를 꺾고 화북을 통일, 남쪽으로 정복하며 시종일관 강경한 군사 통치. 시(시) 재능도 뛰어났음\n- **성격**: 위악하고 다의적이며, 때로는 자비롭고 때로는 잔혹한 complex한 인물. \"하늘이 나를 배신하면 내가 하늘을 버린다\"는 식의 기백이 있음\n- **최종 성과**: 죽기 전 위왕에 봉해졌고, 사후 손자 조비가 위를 건국하며 무제(무제)로 추존됨\n\n## 3. 제갈량(제갈량, 181~234)\n\n- **자**: 공명, 호: Wolryong(와룡, 용의 형세)\n- **출신**: 형주 양도(남양 양도). 사후 사모(절강)에서 은거하며 학문과 정무에 정통했음\n- **등판 계기**: 유비의 삼고초려(세 번의 방문)로 촉으로 나옴.lungming(노량) 중언(longzhong 대언)에서 유비에게 천하 3분 전략을 제시\n- **주요 공적**: 유비를 도와 조선을 형성, 유비 사후 후주 유선을 보좌하여 승상으로서 촉한을 다스림. 북벌 6번을 감행했으나 번번이 한중의 위나라 군대와 맞붙어 성과가 없었음\n- **성격**: 성실, 근면, 법치, 그리고 \"발진사신(발진사신, 죽을 때까지 머리를 감춘다)\"의 충신상. 삼국지의 도덕적 이상형\n- **최종 성과**: 오장원에서 병사하며, 『출사표』의 문장으로 후대에까지 회자됨\n\n---\n\n**참고**: 이 셋 외에 관우, 장비, 손권, 여포, 하후돈, 여몽, 마초, 사마의 등도 주요 인물로 자주 등장합니다. 특정 인물을 더 자세히 알고 싶으시면 말씀해 주세요!",
+   "thinking": "The user is asking for an introduction of three major characters from Romance of the Three Kingdoms (삼국지) in Korean. Let me provide a helpful introduction of three key figures.\n\nLet me pick the most iconic: 유비 (Liu Bei), 조조 (Cao Cao), 제갈량 (Zhuge Liang). Or 관우, 손권, 여포. I'll do the classic three: 조조, 유비, 제갈량 — and maybe mention others briefly.\n\nLet me write in Korean with details about each.\n\n유비 (iesel) - 유비, 자는 현덕 (Mingyu/현덕), 연양(류성) 후손을 칭한, 광양현 출신, 손수 팔던 상인에서 시작, 관우·장비와 đào결의결(복분), 적벽대전으로 오와 연합, 한중왕, 221년 촉한 건국, 황제(소열제/소열제? 시호는 소열제 소열제... Actually esisu is 열조? Let me recall:  Liu Bei's esisu is 소열제 (adei) - Chinese nderu: antoru nderu is \"소열제\" (Xiaolie di, 3, nderu: 소열제). Yes, nderu is 소열제. Korean: 소열제(torch? ) — In Korean, nderu is 소열제. Correct.\n\n조조 - 자는 맹덕, 배주 교현 출신, 위나라의 기초를 다짐, 시호 무제(nderu nderu nderu - nderu nderu is nderu \"무제\" nderu nderu). His nderu: nderu \"무제\" (nderu). Yes, 조조 nderu nderu is nderu nderu 무제. He was posthumously nderu nderu nderu \"위무제\" nderu. In Korean, 조조 nderu nderu \"위무제\". Correct: 조조 = nderu 위무제(nderu).\n\n제갈량 - 자는 공명, 호는 Wolryong(와룡), nderu 촉한 승상, nderu \"충무후\" nderu. His esisu is nderu 충무후. nderu. nderu nderu \"문무\" ? Actually nderu is \"충무\" (Zhongwu nderu). In Korean nderu \"충무후\".\n\nLet me be careful with facts:\n- 유비 (161~223), 자 현덕, 연(nekros) 유방의 후손이라 주장, nderu nderu 북연양군 삭현(akryong) 출신. nderu nderu 팔(nderu) nderu.\n- 조조 (155~220), 자 맹덕, 배주 교현(nderu) 출신, 안비(nderu)의 양손자(?) nderu — actually 조조는 nderu nderu 안비(nderu)의 양자 가문의 후손으로 nderu. nderu nderu \"nderu\" nderu.\n- 제갈량 (181~234), 자 공명, 나양 양도(nderu) 출신, nderu 경주 양도현.\n\nI'll write a nice organized answer. Maybe include 관우 as alternative. I'll add a short note about other famous figures at the end.\n\nFormat: headers with each character, short bullets/paragraphs. Keep it moderately concise but informative.\n\nDates: 유비 161-223, 조조 155-220, 제갈량 181-234. Correct.\n\n관우 ~219, 장비 ~221, 조조 155-220, 손권 182-252, 여포 ~198, 하후돈, 여포... \n\nLet me write.",
+   "scripts": {},
+   "tokens": 1738,
+   "tok_per_s": 75.4,
+   "info": {
+    "status": 200,
+    "wall": 23.366029024124146,
+    "headers": {
+     "x-ko-filter": "on"
+    },
+    "finish_reason": "stop",
+    "timings": {
+     "cache_n": 31,
+     "prompt_n": 4,
+     "prompt_ms": 254.5,
+     "prompt_per_token_ms": 63.625,
+     "prompt_per_second": 15.7,
+     "predicted_n": 1738,
+     "predicted_ms": 23053.0,
+     "predicted_per_token_ms": 13.264,
+     "predicted_per_second": 75.4,
+     "draft_n": 1331,
+     "draft_n_accepted": 735
+    }
+   }
+  }
+ ],
+ "checks": {}
+}

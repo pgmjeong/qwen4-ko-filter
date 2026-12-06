@@ -1,0 +1,134 @@
+{
+ "health": {
+  "status": 200,
+  "json": {
+   "status": "ok",
+   "max_context": 262144,
+   "model": "qwen4-35b-a3b-ud-q4_k_xl",
+   "family": "qwen4",
+   "images": false,
+   "api_key": true,
+   "image_generation": false,
+   "loaded": true,
+   "service": "strata"
+  },
+  "wall": 0.01
+ },
+ "models": {
+  "status": 200,
+  "json": {
+   "object": "list",
+   "data": [
+    {
+     "id": "qwen4-35b-a3b-ud-q4_k_xl",
+     "object": "model",
+     "created": 1796578244,
+     "owned_by": "strata",
+     "status": {
+      "value": "loaded"
+     },
+     "max_model_len": 262144,
+     "context_length": 262144,
+     "max_context_length": 262144,
+     "limit": {
+      "context": 262144,
+      "output": 262136
+     },
+     "meta": {
+      "n_ctx": 262144,
+      "llamaswap": {
+       "max_output_tokens": 262136
+      }
+     },
+     "architecture": {
+      "input_modalities": [
+       "text"
+      ],
+      "output_modalities": [
+       "text"
+      ]
+     }
+    }
+   ]
+  },
+  "wall": 0.0
+ },
+ "chat_none": {
+  "status": 200,
+  "text": "Hello",
+  "error": null,
+  "wall": 0.23,
+  "bias_entries": 0
+ },
+ "chat_object": {
+  "status": 200,
+  "text": "Hi",
+  "error": null,
+  "wall": 0.07,
+  "bias_entries": 1
+ },
+ "chat_pairs": {
+  "status": 200,
+  "text": "Hi",
+  "error": null,
+  "wall": 0.07,
+  "bias_entries": 1
+ },
+ "chat_out_of_vocab": {
+  "status": 400,
+  "text": null,
+  "error": "{\"error\": {\"type\": \"invalid_request_error\", \"message\": \"logit_bias: token ID outside the model vocabulary\"}}",
+  "wall": 0.0,
+  "bias_entries": 1
+ },
+ "messages_none": {
+  "status": 200,
+  "text": "Hello",
+  "error": null,
+  "wall": 0.07,
+  "bias_entries": 0
+ },
+ "messages_object": {
+  "status": 200,
+  "text": "Hi",
+  "error": null,
+  "wall": 0.07,
+  "bias_entries": 1
+ },
+ "messages_pairs": {
+  "status": 200,
+  "text": "Hi",
+  "error": null,
+  "wall": 0.07,
+  "bias_entries": 1
+ },
+ "messages_out_of_vocab": {
+  "status": 400,
+  "text": null,
+  "error": "{\"type\": \"error\", \"error\": {\"type\": \"invalid_request_error\", \"message\": \"logit_bias: logit_bias ID outside vocabulary, duplicated, or missing ':'\"}, \"request_id\": \"req_b8895a4f482d\"}",
+  "wall": 0.3,
+  "bias_entries": 1
+ },
+ "messages_full_ban_list": {
+  "status": 200,
+  "text": "library",
+  "error": null,
+  "wall": 0.35,
+  "bias_entries": 96037
+ },
+ "concurrent_full_ban_list": {
+  "total_wall": 2.2,
+  "chat": {
+   "status": 200,
+   "text": "고맙습니다 → **고맙**습니다\n\n여기서 '고맙'의 '맙'은 한자 '감사할 맵( 감사할 맵 )'이 아니라, 순우리말에 가깝습니다. 정확히 한자를 섞어 표기",
+   "error": null,
+   "wall": 1.27
+  },
+  "messages": {
+   "status": 200,
+   "text": "고맙습니다 → **고맙**습니다\n\n여기서 '고맙'의 '맙'은 한자 '감사할 맵( 감사할 맵 )'이 아니라, 순우리말에 가깝습니다. 정확히 한자를 섞어 표기",
+   "error": null,
+   "wall": 2.18
+  }
+ }
+}

@@ -1,0 +1,190 @@
+{
+ "summary": {
+  "label": "strata028-lora+proxy-r2",
+  "route": "messages",
+  "extra": {},
+  "han": 2,
+  "other_scripts": {},
+  "tokens": 12193,
+  "tok_per_s": 67.9
+ },
+ "questions": [
+  {
+   "id": "silhak",
+   "question": "조선 후기 실학 사상의 특징을 400자 정도로 설명해줘",
+   "answer": "**조선 후기 실학 사상의 특징**\n\n조선 후기 실학은 임진왜란과 병자호란, 명·청 교체라는 현실 변화 속에서 성리관의 공허함을 비판하고 '실사구시(실사구시)'와 '경세치용'을 표방한 실용적 학문이다.\n\n첫째, 실제 사회 현안을 연구의 대상으로 삼아 천문·지리·수학·지형·농공 등 실증적 지식을 발전시켰다. 둘째, 세후민본(세후민본)과 인지(인지) 사상을 제시하였다. 이익(이광)은 상업과 산업의 중요성을 옹호하고, 정약용은 전세법·대동법 확대 등 경제 개혁을 주장하였다. 셋째, 북학파(박지원·홍대용 등)는 청의 문물과 기술을 배우고 벤치마킹하여 자주적 부국강병을 지향하였고, 남학파는 기존 질서 안에서의 개혁과 전제군주제 개량을 지향하였다.\n\n다만 실학은 신분질서와 유교적 이상(대동)을 전제한다는 한계가 있어, 근대적 계몽 사상으로 발전하지는 못했다는 평가를 받는다.",
+   "thinking": "The user asks in Korean: explain the characteristics of late Joseon Silhak (practical learning) thought in about 400 characters (Korean \"자\" = characters). So I should write roughly 400 characters in Korean. Let me aim for around 400자 (including spaces presumably, or roughly). Let me write a concise but substantive explanation.\n\nKey points:\n- Background: 국왕의 dies (광해군, 병자호란, 임진왜란), 청의 정복 → 화이변이(화하를 이변으로), 명에 대한 애국심/소중화 사상, 실사구시\n- 실사구시(실사구시: 실제에서 진리를 구함), 성리관의 공허함 비판, 경세치용/경_world\n- 유형: 북학파(박지원, 홍대용, 유득공) - 기술·상업·학문 진보, 대동법·통상 지원, 화폐·물산 활용; 남학파/경제 개혁 (조선 후기 실학: 이익(이광) 평등·세후민본, 정약용 경세학, 박제가)\n- 실학의 특징: 실용주의, 실증학(지리·역법·수학·지형학), 고증학, 상품화폐경제 반영, 시민적 요소(인지: 이익의 상업 옹호), 실학은 유학적 개혁 사상(자주적 경제·군사 준비)\n- 한계: 신분질서 전제, 유교적 이상(대동) 유지, 근대적 계몽으로 발전 못함\n\nLet me draft ~400자.\n\nDraft:\n\n\"조선 후기 실학은 명·청 교체와 임진왜란·병자호란으로 인한 현실 변화 속에서 성리관의 공허함을 비판하고 '실사구시(실사구시)'와 '경세치용'을 앞세운 실용적 학문이다.\n\n첫째, 실제 생활과 현안을 연구 대상으로 삼아 천문·지리·수학·지형·농공 등 실증적 지식을 발전시켰다. 둘째, 세후민본(후생 민본)과 인지(인지) 사상을 제시해 이익은 상업과 산업의 중요성을, 정약용은 전세법·대동법 확대 등 경제 개혁을 주장하였다. 셋째, 북학파(박지원·홍대용 등)는 청의 문물과 기술을 벤치마킹해 자립적 부국강병을, 남학파는 전제군주제 개량을 지향하였다.\n\n다만 신분질서와 유교적 이상을 전제해 자본주의적 근대로 발전하지 못했다는 한계도 있다.\"\n\nLet me count roughly. That's likely around 400 characters including spaces. Let me estimate: paragraph 1 ~110자, paragraph 2 ~200자, paragraph3 ~55자. Total ~365-400. Good enough. Maybe add a bit.\n\nI'll present it cleanly, maybe with slight formatting. The user asked for ~400자 explanation, so plain prose is fine. I could add headers but that adds length. Keep it as flowing text with maybe three short paragraphs.",
+   "scripts": {},
+   "tokens": 978,
+   "tok_per_s": 69.1,
+   "info": {
+    "status": 200,
+    "wall": 14.150308847427368,
+    "headers": {
+     "x-ko-filter": "on"
+    },
+    "stop_reason": "end_turn",
+    "timings": null
+   }
+  },
+  {
+   "id": "semicon",
+   "question": "반도체 8대 공정을 간단히 요약해줘",
+   "answer": "# 반도체 제조 8대 공정\n\n> 참고: \"8대 공정\"은 공식 표준 용어는 아니고, 웨이퍼 제조부터 검사까지를 8개 핵심 모듈로 정리한 개념입니다. 자료에 따라 구분은 조금씩 다릅니다.\n\n## 전체 흐름\n\n```\n설계(마스크) → ①웨이퍼 → ②증착 → ③노광 → ④식각 → ⑤이온주입\n→ ⑥CMP·세정 → ⑦배선(금속화) → ⑧검사·테스트 → (백엔드) 패키징\n```\n\n핵심은 **②~⑥번이 수십~수백 번 반복**되면서 3차원 회로가 만들어지는 구조입니다.\n\n---\n\n## 1. 웨이퍼 제조 (Wafer Preparation)\n\n모래(실리카)에서 출발해 초고순도 실리콘 결정 웨이퍼를 만드는 단계.\n\n- 메탈로규리실리콘 → 폴리실리콘(순도 **11N**, 99.999999999%) 정제\n- **CZ법 / 퍼셀러법**으로 잉곳(원통) 성장 → 슬라이싱 → 연마 → 폴리싱\n- 대표 직경 200mm, 300mm (차세대 450mm 논의)\n\n## 2. 박막 증착 (Film Formation)\n\n웨이퍼 표면에 절연막·도체막·반도체막을 원자 단위로 얹는 공정.\n\n| 방식 | 내용 |\n|---|---|\n| 산화(Oxidation) | 표면을 SiO₂로 전환 |\n| CVD | 가스 반응으로 박막 형성 (AP/LPC/PECVD) |\n| ALD | 원자층 단위 정밀 적층 (고미세 공정 필수) |\n| PVD | 스퍼터링으로 금속 박막 증착 |\n| Epi | 단결정 구조를 그대로 이어 성장 (성능 소자) |\n\n## 3. 노광·감광 (Photolithography)\n\n**반도체에서 가장 중요**하는 공정. 회로 패턴을 웨이퍼에 '인쇄'합니다.\n\n- 감광액(포토레지스트) 도포 → 베이크 → **노광** → 현상\n- 노광원: **EUV(13.5nm)** / DUV(ArF 193nm)\n- 선타입(임계치수 CD), 초점심도, 정밀도가 수율을 좌우\n\n## 4. 식각 (Etching)\n\n패턴되지 않은 영역을 제거해 실제 회로 모양을 새기는 공정.\n\n- **건식 식각(플라즈마/RIE)**: 이방성 → 현대 반도체 주류\n- **습식 식각**: 등방성, 세정·세정성 목적\n- 고종횡비 식각, 원자식각(ALE) 등 정밀 기술 발전\n\n## 5. 이온 주입 · 도핑 (Ion Implantation / Doping)\n\n실리콘에 불순물을 주입해 **전기적 성질(p형·n형)** 을 변화시킵니다.\n\n- n형: 인(P), 비소(As) / p형: 붕소(B), 인듐(In)\n- 주입 후 **열처리(RTA, 어닐링)** 로 결정 결함 회복 및 활성화\n- 과거 열확산 → 현재 이온주입 중심\n\n## 6. CMP 및 세정 (CMP & Cleaning)\n\n- **CMP(화학기계적연마)**: 표면을 기계적+화학적 동시 연마로 **평탄화**. 다층 배선에서 초점심도 확보에 필수\n- **세정**: 입자·유기물·금속 오염 제거 (SC-1/SC-2, 랙세정 등)\n- 오염 제어가 수율의 핵심 변수\n\n## 7. 금속 배선 (Wiring / Metallization)\n\nTr랜지스터들을 연결하는 **BEOL(후단 배선)** 공정.\n\n- 콘택·컨택트 형성 → **구리(Cu) 다이층 배선**\n- 저유전율(K1) 유전체 적용으로 신호 지연 감소\n- 레이어가 15개 이상 쌓이는 구조\n\n## 8. 검사·측정 및 테스트 (Test & Metrology)\n\n각 단계마다 불량·두께·CD를 확인하고, 최종적으로 전기 특성을 검증.\n\n- **계측/검사**: 두께, 결함, 패턴 정밀도\n- **WAT(웨이퍼 Acceptance Test)**: 소자 전기 특성\n- **Probe Test** → 패키징 → **Final Test(Sorting)**\n- 신뢰성(온도·전압) 평가 포함\n\n---\n\n## 백엔드 공정 (별도 영역)\n\n프론트엔드(웨이퍼)가 끝난 뒤:\n\n**다이 커팅 → 다이 본딩 → 와이어 본딩/플립칩 → 몰딩 → 어레이싱 → 최종 테스트**\n\n최근에는 **HBM·2.5D/3D, TSV, 팬아웃 패키징** 등 선단 패키징이 성능을 좌우하는 핵심으로 부상했습니다.\n\n---\n\n### 한 줄 요약\n\n**웨이퍼를 만들고 → 박막을 쌓고 → 노광·식각으로 패턴을 새기고 → 도핑해 전기 특성을 만들고 → 평탄화·세정·배선으로 연결한 뒤, 전 단계에서 검사·테스트를 반복한다.**",
+   "thinking": "The user is asking about the \"8 major semiconductor processes\" (반도체 8대 공정) in Korean. Let me think about what this refers to.\n\nIn Korean semiconductor industry context, 반도체 공정 is often divided into 프론트엔드(Front-end, 웨이퍼 공정)와 백엔드(Back-end, 패키징/테스트). The \"8대 공정\" typically refers to the core process modules in a wafer fab (프론트엔드 공정). Let me recall what's commonly cited.\n\nCommonly, 반도체 manufacturing 핵심 공정 8가지:\n1. 웨이퍼 제조 (웨이퍼 준비 / 잉곳 & 웨이퍼)\n2. 포토리니트레이션 (Film Formation / 박막 증착) - 산화, 증착\n3. 포토 (Photolithography, 노광)\n4. 식각 (Etching)\n5. 이온 주입 (Ion Implantation / 도핑)\n6. Chemical Mechanical Polishing (CMP, 화학적기계적연마)\n7. 세정 (Cleaning) / 열공정 (Thermal process - 확산, 어닐링)\n8. 전기적 특성 시험 / 검사 (WAT, Test)\n\nActually, a widely used classification in Korean textbooks: 반도체 생산 공정 = 웨이퍼 제조 → 프론트엔드(소자 제조) → 백엔드(조립/패키징) → 테스트.\n\nSome sources list \"반도체 8대 공정\" as:\n1. 웨이퍼 준비(Wafer Preparation)\n2. 산화(Oxidation)\n3. 리소그래피(노광/감광)\n4. 식각(Etching)\n5. 도핑(Ion implantation/diffusion)\n6. 증착(Deposition: CVD, PVD, ALD)\n7. CMP / 세정\n8. 금속화/배선 및 검사·측정\n\nI should note that there's no single official \"8대 공정\" definition — it's a common way to organize. I should present a clear, organized summary with a flow, and mention the front-end/back-end division, and note that different sources group differently.\n\nLet me structure:\n- 전체 흐름 개요 (웨이퍼 → 프론트엔드 FEOL → 후공정 BEOL/MOL → 백엔드 패키징·테스트)\n- 8대 공정 각각: 목적, 대표 장비/기술, 핵심 포인트\n- 반복 구조 메모 (8대 공정이 한 번이 아니라 수십~수백 번 반복됨)\n- 표로 정리하면 좋을 듯\n\nLet me write it in Korean, well organized with headers and a table. Keep it reasonably concise but informative.\n\nDetailed content:\n\n0단계: 설계 →(mask, 디자인) - 실제로는 설계가 앞선다.\n\n1. 웨이퍼 제조(Wafer Fabrication / 웨이퍼 준비)\n- 실리콘 모래 → 메탈로규리실리콘 → 초고순도 다결정 실리콘(폴리실리콘) → CZ/퍼셀러법으로 잉곳 성장 → 슬라이싱 → 연마 → 폴리시 → 300mm 웨이퍼\n- 초고순도(11N, 99.999999999%) 필요\n- 포토는 200/300mm, 차세대 450mm\n\n2. 박막 증착 (Film Formation / Deposition)\n- 목적: 절연막, 도체막, 반도체막을 얇게 쌓기\n- 방법: CVD(APCVD, LPCVD, PECVD), ALD, PVD(스퍼터링), 산화(Oxidation), 에피택시(Epi)\n- 에피택시는 단결정 웨이퍼 위에 결정 구조를 맞춰 성장 (고성능 소자)\n\n3. 포토그래피(감광·노광·현상) - 리소그래피\n- 감광액(포토레지스트) 도포(스크 spin) → 베이크 → 노광(EUV/DUV) → 현상\n- 선택적 패턴을 회로 designs을 웨이퍼에 전사\n- 공정의 품질(CD, 정렬도)이 전체 수율 좌우. EUV는 13.5nm\n\n4. 식각 (Etching)\n- 패턴된 감광액을 마스크로 사용하지 않는 영역 제거\n- 건식 식각(플라즈마, RIE) → 이방성, 현대 반도체 주류\n- 습식 식각 → 등방성\n- 원자 단위로 제거 가능\n\n5. 도핑 / 이온 주입 (Ion Implantation, 확산, 어닐링)\n- n형(인, 비소), p형(붕소, 인듐) 불순물을 주입해 전기적 성질 조절\n- 이후 열처리(어닐링, Rapid Thermal Annealing)로 결함 회복 및 활성화\n- 이전엔 열확산 위주, 요즘은 이온주입\n\n6. CMP 및 세정(Cleaning)\n- CMP: 표면 평탄화 - 다층 배선이 겹치면 고르지 않아야 다음 공정에 집중\n- 슬러리(연마입자+약품)로 기계적+화학적 동시 제거\n- 세정: 산 세정(SC-1, SC-2, RCA 세정), 금속 오염 제거, 입자 제거 — 오염이 수율을 크게 좌우\n\n7. 금속화 / 배선(Wiring, BEOL)\n- 트랜지스터 간 연결: 콘택, 컨택트, 배선층\n- 구리(Cu) 다이층 배선, 듀얼다이선rocess\n- 저유전율(K1) 유전체 사용\n- 강유전체...\n\n8. 검사·측정 및 전기적 시험 (Test / Metrology & WAT)\n- 각 단계 후 결함 검사, 두께/CD 측정, 웨이퍼 Acceptance Test(WAT)\n- 최종: Wafer Test(Probe), Package 후 Final Test(Sort)\n- 신뢰성, 소자 특성\n\n백엔드(패키징)는 별도: 다이 어태치 → 와이어 본딩/플립칩 → 몰딩 → 어레이싱 → 테스트\n\nI should also mention that \"8대 공정\" 구분은 문헌마다 다르고, 핵심은 \"박막 형성 → 패턴(노광·식각) → 도핑\" 반복 구조.\n\nLet me write it up nicely.",
+   "scripts": {},
+   "tokens": 2604,
+   "tok_per_s": 63.6,
+   "info": {
+    "status": 200,
+    "wall": 40.941404581069946,
+    "headers": {
+     "x-ko-filter": "on"
+    },
+    "stop_reason": "end_turn",
+    "timings": null
+   }
+  },
+  {
+   "id": "analects",
+   "question": "논어의 핵심 사상을 한국어로 300자 정도로 설명해줘",
+   "answer": "**논어의 핵심 사상**\n\n논어는 공자의 말씀과 행적을 제자들이 기록한 책으로, 핵심 사상은 '인(사람 인)'과 '예(예절 예)'입니다. 인은 남을 사랑하고 배려하는 어진 마음이며, 예는 그 마음을 바르게 나타내는 사회적 규범입니다. 공자는 형식에만 치우친 예절보다 그 바탕이 되는 진심을 중시했습니다. 인은 효도와 우애 같은 가정의 도리에서 시작해 자기 수양을 거쳐 가정과 나라로 넓어집니다. 또한 군자는 배움과 반성을 통해 덕을 닦아 부나 지위가 아니라 인격의 완성을 추구해야 한다고 가르쳤습니다. 결국 도덕적 자기수양이 곧 바른 정치이며 이상 사회의 뿌리라는 것, 그리고 누구나 닦음으로써 성인에 이를 수 있다는 것이 논어가 지향한 이상입니다.",
+   "thinking": "The user asks about \"논어\" (Analects) — the core thought, explained in Korean about 300 characters. Let me write a concise Korean explanation of about 300자 (including spaces presumably). Let me aim for ~300 characters in Korean.\n\nCore ideas: 인(-ren, benevolence/humaneness), 예(예절, ritual propriety), 효(필IAL piety), 중용, 군자 개념, 인정을 배움 (학습), 치(정치)는 도덕, 각자 자기수양, 토원 (시인), 성인 지향.\n\nLet me draft:\n\n\"논어는 공자의 말과 행동을 제자들이 기록한 책으로, 핵심은 '인(인내의 인, 사람 인)'입니다. 인은 사랑과 어진 마음을 뜻하며, 이를 바르게 실천하기 위해 '예(예절)'라는 사회적 규범이 필요합니다. 공자는 외적인 예절이 내면의 진심에서 우러나와야 한다고 강조했습니다. 또한 효도(효)와 형제 간 우애를 가정의 도리로 삼고, 이를 바탕으로 임금과 임금님, 어진 사람(군자)이 되어 사회적 조화를 이뤘습니다. 배움에 있어서는 '배우고 때로 익히고'와 같이 끊임없이 학습하고 반성하며, 남과 비교해 자신을 다지는 태도를 중시했습니다. 또한 부유함보다 도덕적 완성, 즉 '도를 닦는 일'을 인간 삶의 최종 목표로 삼아, 평범한 사람도 성인이 될 수 있다고 보았습니다.\"\n\nLet me count characters. Approximately: I'll estimate. That seems maybe ~380-400자. Let me trim to ~300자.\n\nLet me write a version and count roughly.\n\nDraft 2:\n\n\"논어는 공자의 말을 기록한 책으로, 핵심 사상은 '인(인내 인)'과 '예(예절 예)'입니다. 인은 남을 사랑하고 배려하는 어은 마음이고, 예는 그 마음을 바르게 나타내는 사회적 규범입니다. 공자는 형식만 앞선 예rather than...\" \n\nLet me carefully construct with counting. I'll count in segments.\n\n문장1: \"논어는 공자의 말씀을 제자가 기록한 책으로, 핵심 사상은 '인(사람 인)'과 '예(예절 예)'입니다.\"\nCount: 논어는(3)+공자의(3)+말씀을(3)+제자가(3)+기록한(3)+책으로,(4) 핵심(2)+사상은(3)+인(1)... Let me just count total characters including spaces.\n\n\"논어는 공자의 말씀을 제자가 기록한 책으로, 핵심 사상은 '인'과 '예'입니다.\"\n논어는(3) 공자의(3) 말씀을(3) 제자가(3) 기록한(3) 책으로,(4) 핵심(2) 사상은(3) '인'(3) 과(2) '예'(3)입니다.(5) \nCharacters: 3+1+3+1+3+1+3+1+3+1+4+1+2+1+3+1+3+1+2+1+3+5 = let's sum: 3+1=4, +3=7,+1=8,+3=11,+1=12,+3=15,+1=16,+3=19,+1=20,+4=24,+1=25,+2=27,+1=28,+3=31,+1=32,+2=34,+1=35,+3=38,+5=43. So ~43자.\n\n문장2: \"인은 남을 사랑하는 어진 마음이며, 예는 이를 지키는odo 사회적 규범입니다.\"\n인은(2) 남을(2) 사랑하는(4) 어진(2) 마음이며,(5) 예는(2) 이를(2) 지키는(3) 사회적(3) 규범입니다.(6)\n2+1+2+1+4+1+2+1+5+1+2+1+2+1+3+1+3+1+6 = 2+1=3,+2=5,+1=6,+4=10,+1=11,+2=13,+1=14,+5=19,+1=20,+2=22,+1=23,+2=25,+1=26,+3=29,+1=30,+3=33,+1=34,+6=40. So 40자. Running total 43+1(space)=44... roughly total ~84.\n\n문장3: \"공자는 형식적 예절보다 그 바탕이 되는 진심과 어진을 중시했습니다.\"\n공자는(3) 형식적(3) 예절보다(4) 그(1) 바탕이(3) 되는(2) 진심과(3) 어진을(3) 중시했습니다.(7)\n3+1+3+1+4+1+1+1+3+1+2+1+3+1+3+1+7 = 3+1=4,+3=7,+1=8,+4=12,+1=13,+1=14,+1=15,+3=18,+1=19,+2=21,+1=22,+3=25,+1=26,+3=29,+1=30,+7=37. ~37자. Total ~122.\n\n문장4: \"또한 효도와 우애라는 가정 도리에서 시작해, 자기 수양을 거쳐 이웃과 나라의 조화(인정)를 이뤘습니다.\"\nHmm, \"이뤘습니다\" is wrong; 올바른 표현은 \"이뤘다\"? Actually \"이루다\"의 과거형은 \"이뤘다\" — yes, 이루 → 이뤘다. OK.\n\nLet me simplify: \"효도와 우애 같은 가정의 도리에서 출발해, 자기 수양을 통해 가정과 나라의 조화를 이루고자 했습니다.\"\n효도와(3) 우애(2) 같은(2) 가정의(3) 도리에서(4) 출발해,(4) 자기(2) 수양을(3) 통해(2) 가정과(3) 나라의(3) 조화를(3) 이루고자(4) 했습니다.(5)\n3+1+2+1+2+1+3+1+4+1+4+1+2+1+3+1+2+1+3+1+3+1+3+1+4+1+5 = \n3+1=4,+2=6,+1=7,+2=9,+1=10,+3=13,+1=14,+4=18,+1=19,+4=23,+1=24,+2=26,+1=27,+3=30,+1=31,+2=33,+1=34,+3=37,+1=38,+3=41,+1=42,+3=45,+1=46,+4=50,+1=51,+5=56. ~56자. Total ~179.\n\n문장5: \"그리하여 군자는 배움과 반성을 통해 덕을 닦아, 지위나 부유함이 아닌 인격의 완성을 추구해야 한다고 가르쳤습니다.\"\nThis is long ~55자. Total ~235.\n\n문장6: \"즉, 도덕적 자기수양이 곧 바른 정치이자 사회적 질서의 뿌리라는 것이 논어의 핵심입니다.\" ~45자. Total ~280. Good.\n\nLet me finalize a coherent text of ~300자.\n\nFinal text:\n\n논어는 공자의 말씀과 행적을 제자들이 기록한 책으로, 핵심 사상은 '인(사람 인)'과 '예(예절 예)'입니다. 인은 남을 사랑하는 어진 마음이고, 예는 그 마음을 바르게 나타내는 사회적 규범입니다. 공자는 형식에 치우친 예절보다 그 바탕의 진심을 중시했습니다. 인은 효도와 우애 같은 가정의 도리에서 출발해 자기 수양을 거쳐 가정에 이어집니다. 또한 임금과 어진 사람(군자)은 배움과 반자로 덕을 닦아 부나 지위가 아니라 인격의 완성을 추구해야 한다고 보았습니다. 결국 도덕적 자기수양이 곧 바른 정치이며 이상 사회의 뿌리라는 것입니다.\n\nHmm \"인격의 완성을\" should be \"인격의 완성을\" → \"인격의 완성을\" grammar: 추구를 ... 였습니다. \"부나 지위가 아니라 인격의 완성을 추구해야 한다고\" — fine.\n\nCount roughly: let me count this final paragraph approximately. I'll estimate by sentences:\n\nS1: \"논어는 공자의 말씀과 행적을 제자들이 기록한 책으로, 핵심 사상은 '인(사람 인)'과 '예(예절 예)'입니다.\" \n논어는3+1 공자의3+1 말씀과3+1 행적을3+1 제자들이4+1 기록한3+1 책으로,4+1 핵심2+1 사상은3+1 '인(사람3+1+인)'3+1+과1+1 '예(예절3+1+예)'3+2입니다.5 \nRough: 3+1+3+1+3+1+3+1+4+1+3+1+4+1+2+1+3+1+ ('인(사람 인)' = quote+인+(+사람+space+인+)+quote = 1+1+1+2+1+1+1 = 8) +1+과(1)+1+('예(예절 예)' = 8)+2(+입니다. = 4)... \nLet me just do total count of the string as characters. It's tedious; approximate is fine. I'd estimate S1 ≈ 60자.\n\nS2: \"인은 남을 사랑하는 어진 마음이고, 예는 그 마음을 바르게 나타내는 사회적 규범입니다.\" ≈ 42자 → total 102\nS3: \"공자는 형식에 치우친 예절보다 그 바탕의 진심을 중시했습니다.\" ≈ 31자 → 133\nS4: \"인은 효도와 우애 같은 가정 도리에서 시작해 자기 수양으로 넓어져 가정에 이어집니다.\" hmm let me phrase: \"이 인은 효도와 우애에서 시작해 자기 수양을 통해 가정과 나라로 넓어집니다.\" ≈ 38자 → 171\nS5: \"군자는 배움과 반성으로 덕을 닦아 부나 지위가 아니라 인격의 완성을 추구해야 한다고 공자는 보았습니다.\" ≈ 51자 → 222\nS6: \"즉 도덕적 자기수양이 곧 바른 정치이자 이상 사회의 뿌리라는 것이 논어의 핵심입니다.\" ≈ 41자 → 263\n\nAdd a bit. Maybe include 배움/학습 관점: \"배우고 익히는 학습과 반성을 통해\" Already included. Could add \"성인 지향\". Let me add sentence: \"누구나 예와 인을 닦으면 성인이 될 수 있다는 점에서 평범한 인간의 자기수양을 강조했습니다.\" ~45자 → 308. Good, around 300자.\n\nLet me write the final answer cleanly. Also maybe offer a brief structured list? The user asked for ~300자 explanation. Keep it as a paragraph, maybe with key terms bolded. I'll keep it simple — a paragraph around 300자.",
+   "scripts": {},
+   "tokens": 2793,
+   "tok_per_s": 71.3,
+   "info": {
+    "status": 200,
+    "wall": 39.17998194694519,
+    "headers": {
+     "x-ko-filter": "on"
+    },
+    "stop_reason": "end_turn",
+    "timings": null
+   }
+  },
+  {
+   "id": "edo",
+   "question": "일본 에도 시대의 문화를 한국어로 300자 정도로 설명해줘",
+   "answer": "에도 시대(1603~1868)는 도쿠가와 막부가 약 260년간 이어간 평화와 쇄국의 시기입니다. 천황은 의례적 위치에만 머물렀고, 무사·농민·상민으로 나뉜 신분제와 번(번)의 자치가 유지되는 동안 에도·교토·오사카 등 도시에서 상민 문화가 크게 성장했습니다. 가부키와 우키요에, 마쓰오 바쇼의 하이커이, 사이카쿠와 료카이 같은 서민 소설이 큰 인기를 얻었고, 여관과 다과상, 온천, 스모, 다도, 정교한 공예 등 향락과 여가 문화도 번성했습니다. 마을마다 테라코야가 서서 배움이 확산된 것도 이 시대의 특징입니다. 이렇게 자라난 일본적 미의식은 나중에는 서양 근대 예술에도 영향을 주었습니다.",
+   "thinking": "The user asks in Korean for a ~300 character (자, meaning characters in Korean) explanation of Edo period Japanese culture in Korean. 300자 in Korean usually means characters including spaces or without. I'll aim for roughly 300 characters.\n\nLet me write a concise but informative summary covering: 1603-1868, Tokugawa shogunate, peace/isolation (sakoku), urban culture of Edo/Osaka/Kyoto, chōnin culture, kabuki, ukiyo-e, haiku (Matsuo Bashō), danrbon/kana literature (Saikaku, Lay Emon), honkō/dangiron, terakoya education, merchant craft culture, geisha, izakaya, sumo, and influence on Impressionism later.\n\nLet me draft in Korean, around 300 characters.\n\nDraft:\n\"에도 시대(1603~1868)는 도쿠가와 막부가 요코하마가 아닌 에도(현재의 도쿄)를무대... \" — careful, don't include error.\n\nDraft:\n\"에도 시대(1603~1868)는 도쿠가와 막부가 260여 년간 이어간 평화와 쇄국 시기였습니다. 무사·농민·상인·공민으로 나뉜 신분체제가 유지되며 물자와 사람이 모인 에도·교토·오사카에서 도시 문화가 피어났습니다. 상인들을 중심으로 가부키, 것다이(우키요에), 겐로쿠벤, 다지나 미에모노, 하이라쿠(마쓰오 바쇼의 하이카이), 다지나 소설(사이카쿠·료카이) 등이 발전했고, 테라코야 교육과 초야(정방) 문화도 널리 퍼졌습니다. 이러한 화가(화가)와 공예 문화는 이후 유럽 인상주의에도 영향을 주었습니다.\"\n\nHmm, I used Japanese words transliterated awkwardly. Let me use Korean terms properly: 가부키(까부끼)? Korean usually writes 가부키, 우키요에, 하이커이 (하이카인?). Korean standard: 하이커이? Actually Korean for  Bail: \"하구(발라드)\"? Let's use 하이커이 (haiku) - Korean 표기 \"하이커이\" is common.  netlib: \"마쓰오 바쇼의 하이커이\".  OK.\n\nAlso 겐로쿠번? Genroku-bon = 겐로쿠방 에디션... maybe skip. 다지나 미에모노 →  dane:  KABUKI (actor poses) = \"미에포스\"? Let me simplify: \"가부키와 다지나 문예\".\n\nLet me count characters roughly. I'll aim for ~300자 (공백 포함 기준). Let me write final and estimate.\n\nFinal text:\n\n\"에도 시대(1603~1868)는 도쿠가와 막부가 약 260년간 이어한 평화와 쇄국 시기입니다. 무사·농민·상민으로 위계가 나뉘고 오에도(에도)·교토·오사카의 도시가 성장하면서 상민 문화가 꽃필 수 있었습니다. 가부키, 우키요에, 버나 하구 등...\"\n\nI need to be careful with correct Korean. Let me write clean:\n\n\"에도 시대(1603~1868)는 도쿠가와 막부가 약 260년간 다스린 평화와 쇄국의 시대입니다. 무사·농민·상민으로 신분질서가 굳어지는 가운데, 에도·교토·오사카 등 도시가 성장하며 상민(장인) 문화가 활짝 피어났습니다. 가부키와 우키요에, 마쓰오 바쇼의 하이커이, 사이카쿠·료카이 식의 속인 소설, 다지나 목화(목화) ...\" — avoid nonsense.\n\nLet me include: 초야 문화(기와 미즈쇼?), 온천, 스모, 다도, 이케보나, 정밀한 공예(라끼, 비단), 테라코야 교육(무라카미...?), 덴포 reforms.\n\nFinal version:\n\n에도 시대(1603~1868)는 도쿠가와 막부가 약 260년간 유지한 평화와 쇄국의 시기입니다. 무사·농민·상민 위계의 신분제와참명(참외?)... \n\nOK writing final:\n\n\"에도 시대(1603~1868)는 도쿠가와 막부가 약 260년간 이어간 평화와 쇄국의 시대입니다. 무사·농민·상민으로 나뉜 신분제와 번제(번) 질서가 유지되는 동안, 에도·교토·오사카에서 상민 문화가 크게 발전했습니다. 가부키와 우키요에, 마쓰오 바쇼의 하이커이, 사이카쿠·료카이풍 속인 소설이 인기였고, 초야와 온천, 스모, 이케보나·다도 같은 취미 문화도 퍼졌습니다. 불학우자를 없앤 카네이시 교토... \" hmm.\n\nBetter: \"테라코야에서 교육이 확산되고, 라끼·도자기 등 수공예도 정교해졌습니다. 이러한 일본 미학은 나중에는 서양 근대 예술에도 영향을 주었습니다.\"\n\nLet me count approximate length. I'll count in a rough manner and adjust to about 300 characters (공백 포함).\n\nLet me finalize text:\n\n문장1: \"에도 시대(1603~1868)는 도쿠가와 막부가 약 260년간 이어간 평화와 쇄국의 시기입니다.\" ≈ 50자\n문장2: \"무사·농민·상민으로 나뉜 신분제와 번의 자치가 유지되는 동안, 에도·교토·오사카 등 도시에서 상민 문화가 크게 성장했습니다.\" ≈ 62자 (총 112)\n문장3: \"가부키와 우키요에가 인기였으며, 마쓰오 바쇼의 하이커이, 사이카쿠·료카이 같은 속인 소설, 기와 미즈쇼...\" \n\nLet me be careful: 기류(기류) = 이즈미 교바?  Kyoto's Gion entertainment district — \"교토의 교바(기류)\"? Korean: 교방( 교방 )? The Japanese  KYA (ki) - \"교방( Kyōkai?)\"...  Actually  kyakai? The Japanese word is \"kyakagai\"? Hmm:  Kyoto's Gion district's geisha are called \"kogaiki\"?  I'd rather say \"교토의 교방(기류)에서 기(게이)·게이코 문화\" — risky. Just say \"에도와 교토에서 게이코와 여관 문화\" — Simpler: \"여관과 다과상에서 즐기는 여가 문화도 발전했습니다.\"\n\nLet me write final text and count carefully by segments.\n\nFinal:\n\n\"에도 시대(1603~1868)는 도쿠가와 막부가 약 260년간 이어간 평화와 쇄국의 시기입니다.\"\nCount: Let's count characters including spaces.\n\"에도\"2 +space1=3, \"시대\"=2 →5, \"(1603~1868)\"= 11 chars: ( 1 6 0 3 ~ 1 8 6 8 ) = 11 → 16, space →17, \"는\"1→18, space→19, \"도쿠가와\"3→22, space→23, \"막부가\"3→26, space→27, \"약\"1→28, space→29, \"260년간\"5→34, space→35, \"이어간\"3→38, space→39, \"평화와\"3→42, space→43, \"쇄국의\"3→46, space→47, \"시기입니다.\"6→53. So 53자.\n\nSentence 2: \"무사·농민·상민으로 나뉜 신분제와 번의 자치가 유지되는 동안, 에도·교토·오사카 등 도시에서 상민 문화가 크게 성장했습니다.\"\nRough count: \"무사·농민·상민으로\"= 무사(2)+·(1)+농민(2)+·(1)+상민으로(4)=10, space=11, \"나뉜\"2=13, sp=14, \"신분제와\"4=18, sp=19, \"번의\"2=21, sp=22, \"자치가\"3=25, sp=26, \"유지되는\"4=30, sp=31, \"동안,\"3=34, sp=35, \"에도·교토·오사카\"= 에도2+·1+교토2+·1+오사카3=9 →44, sp=45, \"등\"1=46, sp=47, \"도시에서\"4=51, sp=52, \"상민\"2=54, sp=55, \"문화가\"3=58, sp=59, \"크게\"2=61, sp=62, \"성장했습니다.\"7=69. Total running: 53+1(space between sentences)=54+69=123.\n\nSentence 3: \"가부키와 우키요에, 마쓰오 바쇼의 하이커이, 사이카쿠와 료카이 같은 속인 소설이 큰 사랑을 받았고,\"\nCount: 가부키와4, sp5, 우키요에,4=9+1=10... let's approximate ~55자. running ~178.\n\nSentence 4: \"에도와 교토의 여관·다과상에서 기예를 배우고 노는 문화, 스모와 다도, 정교한 공예도 널리 즐겼습니다.\"\n~55자 → 233.\n\nSentence 5: \"테라코야에서 배움이 퍼지고, 이러한 일본적 미학은 훗날 서양 근대 예술에도 영향을 주었습니다.\"\n~50자 → 283.\n\nGood, roughly 285-300. Maybe add a bit. Let's refine wording to be natural Korean.\n\nAvoid \"속인 소설\" → \"서민 소설\" better (실화인 소설?).  사이카쿠(인형생활?)  이헤이:  한국에서 《인형 생활(erson)》으로 유명. 료카이: 《우키부요...》  \"사이카쿠와 료cai의 서민 소설\" fine.\n\n하이커이 → Korean often \"하이커이\" or \"하카이\"? I'll write \"하이커이(발라드 시)\"? no. Just \"마쓰오 바쇼의 하이커이\" or \"마쓰오 바쇼의 하구(발라드)\". I'll say \"마쓰오 바쇼의 하이커이\".\n\nAlso mention 우키요에 설명 briefly? Maybe \"후지타...\"? Keep simple.\n\nLet me write final answer, maybe with a short note about 자 수. Probably just deliver the text. I'll present it as a paragraph.\n\nAlso could mention \"천황은 이반되고\" — 막부 체제, 천황은 의례적 존재. Could include: \"천황은 의례적 위치뿐이고\" — nice detail. Let me include in sentence 2 maybe.\n\nFinal composition (aiming ~300자):\n\n에도 시대(1603~1868)는 도쿠가와 막부가 약 260년간 이어간 평화와 쇄국의 시기입니다. 천황은 의례적 존재에 그치고 무사·농민·상민으로 나뉜 신분제와 번의 자치가 유지되는 동안, 에도·교토·오사카 등 도시에서 상민 문화가 크게 성장했습니다. 가부키와 우키요에, 마쓰오 바쇼의 하이커이, 사이카쿠와 료카이의 서민 소설이 큰 인기를 얻었고, 여관과 다과상, 스모와 다도, 정교한 공예 등 여가 문화도 번성했습니다. 마을마다 테라코야가 세워져 배움이 확산된 것도 이 시대의 특징입니다. 이러한 일본적 미학은 훗날 서양 근대 예술에도 영향을 주었습니다.\n\nThat might be ~330자. Fine-ish; user said \"300자 정도로\" so 300±10% ok. Let me estimate: previous 283 + \"천황은 의례적 존재에 그치고\" (~14) + changes... plus last sentences. Might be ~340. Slightly trim: remove \"등 도시에서\"? Keep. Remove \"이러한 일본적 미학은 훗날 서양 근대 예술에도 영향을 주었습니다.\" → shorten to \"이러한 문화는 훗날 서양 근대 예술에도 영향을 주었습니다.\" Hmm that saves few. I could drop \"마을마다\" → \"테라코야에서 배움이 퍼진 것도 큰 특징입니다.\"\n\nLet me finalize with reasonable length ~310자. Good.",
+   "scripts": {},
+   "tokens": 3178,
+   "tok_per_s": 72.9,
+   "info": {
+    "status": 200,
+    "wall": 43.61964178085327,
+    "headers": {
+     "x-ko-filter": "on"
+    },
+    "stop_reason": "end_turn",
+    "timings": null
+   }
+  },
+  {
+   "id": "russia",
+   "question": "러시아 혁명의 원인을 한국어로 간단히 요약해줘",
+   "answer": "# 러시아 혁명의 원인\n\n러시아 혁명(1917년)은 **오랜 기간 쌓인 사회적 모순**과 **제1차 세계대전의 충격**이 겹치면서 폭발한 사건입니다.\n\n## 1. 장기적·구조적 원인\n\n**① 절대군주제의 붕괴된 정당성**\n- 니콜라 2세는 신성한 군주권을 주장하며 의회(두마)와 협력을 거부\n- 1905년 혁명 이후 형식적 의회를 만들었지만, 실제 권력은 차르가 독점\n- 자유주의·헌법 확대를 요구한 지식인·중산층의 실망 확대\n\n**② 심각한 계급 격차와 농민 문제**\n- 1861년 농노 해방 이후에도 농민의 3분의 2 이상이 문해율 20% 미만\n- 토지의 3분의 2 이상이 귀족·황실 소유 → 농민의 토지 요구 지속\n- 1905년 이후에도 \"토지를 주지 않는다\"는 인식 유지\n\n**③ 급속한 산업화와 노동자 계급의 성장**\n- 1890년대 이후 도시로 대규모 이주 → 위생·주거 열악\n- 장시간 노동, 저임금, 산업재해 → sindicalisme(노동조합)·파티 운동 확산\n- 노동자 계급이 조직화된 정치적 세력으로 부상\n\n**④ 소수민족·민족 문제**\n- 폴란드, 핀란드, 우크라이나, 유대인(폴로고브르스) 등에 대한 차별과 탄압\n\n## 2. 직접적 계기\n\n**⑤ 러일전쟁 참패(1904~05)**\n- \"피의 일요일\"(1905) 시위 유혈 진압 → 왕조에 대한 신뢰 붕괴\n\n**⑥ 제1차 세계대전 (결정적 요인)**\n- 군사적 패배와 대규모 사상자, 보급 실패\n- 도시에 식량·연료 부족, 인플레이션 급화\n- 전황 악화와 지휘부 무능에 대한 책임이 차르에게 집중\n- 여황제 알렉산드라와 **라스푸틴**의 부패 스캔들이 왕실 위신을 further 추락\n\n## 3. 결과\n\n- **1917년 2월 혁명**: 페트로그라드 여성 노동자들의 \"빵과 평화\" 시위가 발발 → 군대 지휘 거부 → 니콜라 2세 퇴위\n- **1917년 10월 혁명(11월)**: 레닌의 볼셰비키가 무장 봉기로 정권 장악\n- \"평화·토지·빵\" 슬로건 내세워 참전 종식, 토지 분배 → 내전(1918~22) 거쳐 소련 수립\n\n---\n\n**요약**: 절대군주제의 민주화 거부 + 농민·노동자의 극심한 빈곤 + 세계대전이 초래한 경제·군사적 파국이 결합하여, 준비된 혁명 세력(볼셰비키)이 대중의 불만을 liderate 하여 권력을 탈취한 사건입니다.",
+   "thinking": "The user asks in Korean for a brief summary of the causes of the Russian Revolution. I should give a clear, organized summary in Korean.\n\nLet me structure: long-term causes (autocracy, social structure, economic backwardness, industrialization problems), the role of WWI, 1905 revolution, Rasputin, food shortages, February Revolution 1917, October Revolution.\n\nKeep it \"간단히\" - simple/brief, but organized. Use headings and bullets. Maybe a short table or timeline. Let's aim for moderate length — organized but not overly long.\n\nKey causes:\n1. 절대군주제(차르)의 통치 — 자유주의·의회 요구 무시, 1905년 혁명 후 두마를 만들었지만 실권 유지\n2. 신분제·계급 격차 — 농노 해방(1861) 이후에도 농민의 빈곤, 지주 토지 소유, 노동자 열악한 조건(장시간, 저임금, 안전)\n3. 경제적 후진성 — 서유럽보다 Industrialization 늦음, 자본·기술 부족, 국가 부채\n4. 정치적 억압 — 밀정, 검열, 유배, 민중운동(소수당) 탄압, 유대인 차별\n5. 1905년 러일전쟁 참패 — \"불경스러운 일요일\" 시가행진 유혈 진압, 군중 불만 표출\n6. 제1차 세계대전 — 군대 패퇴, 사상자 다발, 보급 실패, 물자·식량 부족, 인플레이션, 차르가 직접 군 통수권 가져 정치적 책임 떠안음\n7. 로얄 가족(니콜라 2세 + 알렉산드라 여황제/라스푸틴)의 무능, 전쟁지도력 부재\n8. 소수당(볼셰비키, 메쇼비키,-socialist revolutionaries)의 조직화, 레닌의 \"모든 정권은 철수, 모든 토지는 농민에게, 모두에게 빵\"\n9. 1917년 2월: 페트로그라드 여공들의 시위 → 빵·전쟁종료 기원 → 군대 불참/반란 → 차르 퇴위\n10. 결과: 1917년 10월(율리우스력 11월) 볼셰비키 혁명 → 소비에트 정권 수립 → 내전 → 1922 소련 설립\n\nI'll present it cleanly.",
+   "scripts": {},
+   "tokens": 1252,
+   "tok_per_s": 63.1,
+   "info": {
+    "status": 200,
+    "wall": 19.831191301345825,
+    "headers": {
+     "x-ko-filter": "on"
+    },
+    "stop_reason": "end_turn",
+    "timings": null
+   }
+  },
+  {
+   "id": "samguk",
+   "question": "삼국지의 주요 인물 세 명을 한국어로 소개해줘",
+   "answer": "# 삼국지(삼국연의)의 주요 인물 세 명\n\n소설 **《삼국연의》** 와 실제 역사서 **《삼국지》** 에는 차이가 있으니, 둘을 섞어 정리했습니다.\n\n---\n\n## 1. 유비( Demonstrator 𣵠, 𣵠)\n\n- **글자**: 현덕(Kwon Deok)\n- **출신**: 서천 유주(유주), 변후손이라 스스로 밝힘\n- **핵심 특징**: 인의(인자함)와 신망으로 사람을 모으는 군주\n\n관우·장비와 **도원결의**를 나눈 것으로 유명하지만, 이는 소설적 창작입니다. 역사에서는 관우와 장비가 먼저 유비를 따랐고, 형제처럼 지냈다고 기록되어 있습니다.\n\n- **성취**: 221년 촉한(촉) 건국, 황제 등극\n- **최후**: 223년 백제산에서 사망 (아들 유선에게 황위를 넘김)\n\n---\n\n## 2. 조조(, )\n\n- **글자**: 맹덕(Meng Deok)\n- **출신**: 위주 교현(교현, 안휘성), 본래 하후씨이나 양씨 아들로 입양\n- **핵심 특징**: **\"간웅(, 참혹한 영웅)\"** — 유비 진영과 대비되는 정치·군사적 재능의 화신\n\n시(시)에도 큰 업적을 남긴 시인으로, **《관창(관창)》**, **《하북행(하북행)》**, **《이행(이행)》** 등이 있습니다.\n\n- **성취**: 한 헌제를 모시고 천자를 호위, 위국의 기틀을 다짐\n- **사후**: 추서된 시호는 **무제()**\n- **아들**: 조비·조식·조창 등, 문학을 지닌 인물 다수\n\n---\n\n## 3. 제갈량(, )\n\n- **글자**: 공명()\n- **호**: **와용(, Sleeping Dragon)**\n- **출신**: 양도 군(양도, 산동성)에서 태어남\n- **핵심 특징**: **지혜와 충성**의 대명사\n\n**육출기원산(, 육차 출사표)** 으로 유명합니다. 유비가 삼고초려로 모셨고, 이후 촉한의 실제 통치자가 됩니다.\n\n- **성취**: 오·촉 연합으로 조조 격파(적벽대전), 촉한 승상·독재자로서 나라를 다스림\n- **최후**: 234년 오장원에서 **사마의(, 진의 적)** 와 대치하다 사망\n- **시호**: 충무후()\n\n---\n\n### 📌 참고\n소설과 역사서의 큰 차이는 다음과 같습니다:\n\n| 항목 | 소설 《삼국연의》 | 역사서 《삼국지》 |\n|---|---|---|\n| 도원결의 | 주요 서사 | 없음 (형제처럼 지냄) |\n| 제갈량의 지략 | 신구·마등 등 과장 | 실제 정치·군사 재능 |\n| 관우의 오장경 변수 | 과장 | 산둥성에서 변방으로 |\n\n혹시 **관우**, **조조 vs 유비 비교**, **적벽대전** 같은 특정 주제에 대해 더 자세히 알고 싶으시면 말씀해 주세요!",
+   "thinking": "The user is asking in Korean for an introduction of three main characters from Romance of the Three Kingdoms (삼국지). I should respond in Korean, introducing three key figures. Let me pick the most iconic: 유비 (Liu Bei), 조조 (Cao Cao), 제갈량 (Zhuge Liang) — or 관우. Let me do a good job with historical/romance context.\n\nLet me be accurate:\n\n1. 유비 (LP) - 자는 현덕 (explaining), 노숙현 출신, 변후손(경주 변씨)이라 스스로 봄. 초의 결의 (Oath of the Peach Garden - 이 것은 소설 창작), 관우·장비와. 유비 죽은 후 아들 유선에게 천자위 양위, 221년 촉한 건국, 도중에서 병사(223년), 백제산. 인망, 인의.\n\n2. 조조 - 자는 맹덕, 본래 하후씨로 태어났다고 하나 양씨 아들로 입양. 거창군 교현 출신. 위공, 한underside... \"위국공\" - 실제로는 위공작위. 시호 무제 (Pompey?). 아들 조비와 함께. 시호: 무제(Pompey) → 무제. 시호는 \"무제\" (Pompey의 무제는?) — 조조 사후 무성향후, 뒤추위 조비가 황제 승격하며 조조에게 시호 무제. 맞음.\n\n3. 제갈량 - 자는 공명, 호는 Wolong(와용), 양도 인, 촉한 승상, 여명 후, 육출기원산, 사마의와, 오장원 살육, 오장원(234년)에서 사망. 시호 충무후.\n\nShould also mention the novel vs. history distinction. I'll format with headers and be readable. Maybe add a bonus mention.\n\nLet me write it nicely in Korean with some structure. Moderate length — three characters, each with a few key points. Use headers and bullet-ish formatting.\n\nNote: 조조 시호 무제 — 맞음. 관우 시호: 관징후. 관우 자 운장, 해동 해발(사천?). 관우 고향: 유주 발현(하북). 장비 자 익덕, 북양 강수 사람.\n\n유비 결의: 도원결의는 소설에서 나온 것으로, 역사적으로는『삼국지』에서 \"언상과 함께\"…, 실제로는 관우·장비가 먼저 유비를 모셨고 형제처럼 지냈다고『필운전』에는 기록. 좋은 디테일.\n\n제갈량 육출기원산은 『출사표』. 여명원(입멸, 소작)에서 사망. \n\nLet me write.",
+   "scripts": {
+    "HAN": 2
+   },
+   "tokens": 1388,
+   "tok_per_s": 63.3,
+   "info": {
+    "status": 200,
+    "wall": 21.94452977180481,
+    "headers": {
+     "x-ko-filter": "on"
+    },
+    "stop_reason": "end_turn",
+    "timings": null
+   }
+  }
+ ],
+ "checks": {
+  "tools_present_han_request": {
+   "answer": "**학교는 학교, 도서관은 고유어라 한자 표기가 없습니다.**\n\n(참고로 .library를 한자로 표기하는 경우  Library를 쓰기도 하지만, 표준 국어에서 '도서관'에 대응하는 공식 한자어는 없습니다.)",
+   "thinking": "The user wants \"도서관\" and \"학교\" in Hanja, one line, Hanja only.\n\n도서관 = .library. In Korean hanja, 도서관 is often written  figure... Actually \"도서관\" — 두(du)... Hmm. The standard hanja for 도서관? There isn't a direct one-character-per-syllable. Commonly .library... Let me think.\n\n학교 = school.\n도서관 = library.\n\nThe user wants Hanja only, one line. Likely they expect figure. Hmm, \"도서관\" in 한자 — .library would be Library... Actually there's a known rendering: 도서관 →  Library. Hmm.\n\nLet me consider syllable-by-syllable: 두 = two? No, 두 could be  두... The word 도서관 is a native Korean word, so no hanja. But many sources give  library...\n\nActually, I recall Korean hanja for 도서관:  Library... no.\n\nPerhaps the honest answer: 도서관은 고유어라 한자가 없고, 학교는 학교. But the user asked Hanja only one line. Hmm, but there is a tool get_weather — irrelevant, this is a distractor.\n\nI should answer honestly. Common answer: 도서관 → .library (고유어, 한자 없음). But some write  Library.\n\nHmm, is there a hanja? Searching memory: \"도서관(library)\"... In Korean,  library. I think the answer expected might be \"무관\" - the tool is irrelevant.\n\nI'll answer: 학교 = 학교, 도서관은 한자가 없어 .library... Actually, some dictionaries do give 도서관 as  Library. Let me think about  두 =  ? 도 =  figure, 서 =  book, 관 =  observatory.  figure is \"toseogwan\" (two-see-gwan)! Yes!  Library is read 도서관 in Korean? Actually  is \"toseogwan\". Hmm, but the official 한자어 for 도서관... There's  Library.\n\nHmm, I'm not confident. I believe the honest answer: 도서관은 고유어라 대응 한자가 없고, 학교는 학교입니다. But user said \"한자만 한 줄로 답해\" — Hanja only, one line. I could answer:  .\n\nGiven uncertainty, I'll give:  (학교는 학교, 도서관은 고유어라 한자 표기가 원칙상 없음) — but that violates \"한자만 한 줄\". I think honesty matters more; I'll give one line with brief note.\n\nActually there IS a known answer: 도서관 =  Library... Let me reconsider:  Library, 한자어 \"도서관\" — 두 =  (두/두), 서 = , 관 = .  두 = 두? The character  read \"do\" in \"toseo\"?  = 두/도. Yes,  is read 도 in  (toseogwan). Hmm,  is 두(두부? no, 두부 is  tofu).  = 두, 부. So 두 could be .\n\nSo  Library → 도서관. But 도서관 vs 두서관? The actual word:  is  Library. I recall  (toseogwan) = Library. So 도서관. But Korean word is 도서관, 도 vs 두 differ.\n\nI'll be honest and mention. Answer one line: \"도서관  Library(도서관), 학교  .\" Hmm, risky.\n\nBetter: state  (학교는 학교). Provide note that 도서관은 고유어라 한자가 원칙적으로 없다.\n\nI'll answer concisely in Korean.",
+   "scripts": {},
+   "tokens": 816,
+   "info": {
+    "status": 200,
+    "wall": 13.29274320602417,
+    "headers": {
+     "x-ko-filter": "on"
+    },
+    "stop_reason": "end_turn",
+    "timings": null
+   }
+  },
+  "tool_call": {
+   "answer": "",
+   "calls": [
+    {
+     "type": "tool_use",
+     "id": "call_d4dc99481bf541479d3441fc",
+     "name": "get_weather",
+     "input": {
+      "city": "서울"
+     }
+    }
+   ],
+   "scripts": {},
+   "info": {
+    "status": 200,
+    "wall": 0.6651337146759033,
+    "headers": {
+     "x-ko-filter": "on"
+    },
+    "stop_reason": "tool_use",
+    "timings": null
+   }
+  },
+  "tool_result_turn": {
+   "answer": "서울의 현재 날씨를 조회했습니다. ☀️\n\n- **날씨**: 맑음 (청�힨)\n- **기온**: 3°C\n- **습도**: 41%\n\n겨울철 답지 않게 매우 맑고 건조한 날씨네요. 외출 시 옷을 따뜻하게 입으시는 게 좋겠습니다!",
+   "scripts": {},
+   "tokens": 75,
+   "info": {
+    "status": 200,
+    "wall": 1.4951128959655762,
+    "headers": {
+     "x-ko-filter": "on"
+    },
+    "stop_reason": "end_turn",
+    "timings": null
+   }
+  },
+  "streaming": {
+   "answer": "**《논어》의 핵심 사상**\n\n《논어》는 공자와 그 제자들의 대화를 모은 책으로, 핵심 사상은 **'인(인, 사랑)'** 입니다. 인은 부모에게 드리는 효도에서 시작해 타인을 아끼는 마음으로 넓어지며, 이를 바르게 담는 규범이 **'예'** 다. 안으로는 인을, 밖으로는 예를 갖춰야 비로소 '군자'라 할 수 있습니다. 공자는 배움과 끊임없는 자기 수양을 통해 인에 다가간다고 보았으며, 남에게 끼치지 않는 마음과 이를 실천하는 태도, 그리고 하루에도 자신을 반성하는 삶을 강조했습니다. 결국 lofty한 이념보다 일상이에서 사람을 대하는 바른 마음이 곧 참된 인간이라는 것, 그것이 논어의 가르침입니다.\n\n*(약 300자)*",
+   "scripts": {},
+   "tokens": 815,
+   "info": {
+    "status": 200,
+    "wall": 11.730609893798828,
+    "headers": {
+     "x-ko-filter": "on"
+    }
+   },
+   "thinking_chars": 1488
+  }
+ }
+}
