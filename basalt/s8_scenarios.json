@@ -1,0 +1,234 @@
+{
+ "fixtures_dir": "s8_fixtures",
+ "note": "HANDOFF-basalt-sysprompt-s8.md 가절. files[].name 은 모델에게 보이는 가짜 작업 공간 경로이고, 실제 내용은 s8_fixtures/ 의 같은 이름 파일",
+ "scenarios": [
+  {
+   "id": "cs_map_notfound",
+   "files": [
+    {
+     "name": "src/Maps/MapPathResolver.cs",
+     "before": "파일을 먼저 읽어 보겠습니다."
+    }
+   ],
+   "request": "src/Maps/MapPathResolver.cs 를 봐 줘. 지도 데이터 경로를 찾는 코드인데 가끔 지도를 못 찾는다는 보고가 있어.",
+   "summary": "파일을 읽었습니다. MapPathResolver 는 설치 폴더, 사용자 데이터 폴더, 설정 파일의 모드 폴더를 차례로 확인해 슬롯별 상태를 g_map_path_flag 배열에 기록하고, 우선순위가 가장 높은 폴더에서 색인 파일을 읽습니다. 어느 부분을 자세히 볼까요?",
+   "question": "Initialize 가 지도를 못 찾았을 때 실제로 어떤 순서로 무슨 일이 일어나는지 줄 번호를 들어 자세히 설명해 줘."
+  },
+  {
+   "id": "cs_map_always_true",
+   "files": [
+    {
+     "name": "src/Maps/MapPathResolver.cs",
+     "before": "파일을 먼저 읽어 보겠습니다."
+    }
+   ],
+   "request": "src/Maps/MapPathResolver.cs 를 봐 줘. 지도 데이터 경로를 찾는 코드인데 가끔 지도를 못 찾는다는 보고가 있어.",
+   "summary": "파일을 읽었습니다. MapPathResolver 는 설치 폴더, 사용자 데이터 폴더, 설정 파일의 모드 폴더를 차례로 확인해 슬롯별 상태를 g_map_path_flag 배열에 기록하고, 우선순위가 가장 높은 폴더에서 색인 파일을 읽습니다. 어느 부분을 자세히 볼까요?",
+   "question": "124줄의 map_dir 조건이 왜 항상 참이 되는지, 그리고 그 결과 어떤 예외가 어디서 나는지 설명해 줘."
+  },
+  {
+   "id": "cs_map_fix",
+   "files": [
+    {
+     "name": "src/Maps/MapPathResolver.cs",
+     "before": "파일을 먼저 읽어 보겠습니다."
+    }
+   ],
+   "request": "src/Maps/MapPathResolver.cs 를 봐 줘. 지도 데이터 경로를 찾는 코드인데 가끔 지도를 못 찾는다는 보고가 있어.",
+   "summary": "파일을 읽었습니다. MapPathResolver 는 설치 폴더, 사용자 데이터 폴더, 설정 파일의 모드 폴더를 차례로 확인해 슬롯별 상태를 g_map_path_flag 배열에 기록하고, 우선순위가 가장 높은 폴더에서 색인 파일을 읽습니다. 어느 부분을 자세히 볼까요?",
+   "question": "슬롯 상태가 기록되지 않는 문제와 우선순위 선택 문제를 포함해서, 이 파일의 버그를 고치는 방법과 각 수정의 영향 범위를 정리해 줘. 고친 코드도 보여 줘."
+  },
+  {
+   "id": "cs_save_checksum",
+   "files": [
+    {
+     "name": "src/Save/SaveDataManager.cs",
+     "before": "파일을 먼저 읽어 보겠습니다."
+    }
+   ],
+   "request": "src/Save/SaveDataManager.cs 코드 리뷰 부탁해. 저장이 가끔 실패하고 백업에서 복구된다는 로그가 자주 보여.",
+   "summary": "파일을 읽었습니다. SaveDataManager 는 슬롯별 저장 파일을 JSON 으로 쓰고, 체크섬으로 검증하며, 저장할 때마다 백업 세대를 돌립니다. 비동기 저장과 캐시도 있습니다. 어떤 부분부터 볼까요?",
+   "question": "저장한 파일을 다시 읽을 때 체크섬 검증이 실패하는 이유를 찾아서, 저장과 읽기 흐름을 따라가며 설명해 줘."
+  },
+  {
+   "id": "cs_save_async",
+   "files": [
+    {
+     "name": "src/Save/SaveDataManager.cs",
+     "before": "파일을 먼저 읽어 보겠습니다."
+    }
+   ],
+   "request": "src/Save/SaveDataManager.cs 코드 리뷰 부탁해. 저장이 가끔 실패하고 백업에서 복구된다는 로그가 자주 보여.",
+   "summary": "파일을 읽었습니다. SaveDataManager 는 슬롯별 저장 파일을 JSON 으로 쓰고, 체크섬으로 검증하며, 저장할 때마다 백업 세대를 돌립니다. 비동기 저장과 캐시도 있습니다. 어떤 부분부터 볼까요?",
+   "question": "SaveSlotAsync 의 예외 처리 방식에 어떤 문제가 있는지, 호출하는 쪽에서 보면 어떤 일이 생기는지 설명하고 고치는 방법을 알려 줘."
+  },
+  {
+   "id": "cs_save_doxygen",
+   "files": [
+    {
+     "name": "src/Save/SaveDataManager.cs",
+     "before": "파일을 먼저 읽어 보겠습니다."
+    },
+    {
+     "name": "src/Maps/MapPathResolver.cs",
+     "before": "관련 코드도 함께 보겠습니다."
+    }
+   ],
+   "request": "src/Save 와 src/Maps 폴더의 코드를 문서화하려고 해. 두 파일을 읽어 줘.",
+   "summary": "두 파일을 읽었습니다. SaveDataManager 는 저장 슬롯과 백업을, MapPathResolver 는 지도 폴더 탐색과 색인 읽기를 맡습니다. 공개 메서드 일부에만 XML 문서 주석이 있습니다.",
+   "question": "두 파일에서 문서 주석을 달아야 할 곳을 정리해 줘. 메서드마다 무엇을 적어야 하는지(요약, 매개변수, 반환값, 예외)를 한국어로 설명하고, 백업 회전 로직(RotateBackups)의 문제도 같이 짚어 줘."
+  },
+  {
+   "id": "py_log_order",
+   "files": [
+    {
+     "name": "tools/log_aggregator.py",
+     "before": "파일을 먼저 읽어 보겠습니다."
+    }
+   ],
+   "request": "tools/log_aggregator.py 가 집계 결과가 이상하다는 말이 있어. 같이 봐 줘.",
+   "summary": "파일을 읽었습니다. 회전된 로그 파일(.gz 포함)을 찾아 줄마다 정규식으로 파싱하고, 시간 구간으로 거른 뒤 구성 요소와 수준별로 세고, 오류 폭주 구간을 찾아 CSV 와 JSON 으로 씁니다. 어디부터 볼까요?",
+   "question": "로그 파일이 10개 넘게 회전됐을 때 읽는 순서가 어떻게 되는지, 그게 폭주 구간 탐지에 어떤 영향을 주는지 설명해 줘."
+  },
+  {
+   "id": "py_log_counts",
+   "files": [
+    {
+     "name": "tools/log_aggregator.py",
+     "before": "파일을 먼저 읽어 보겠습니다."
+    }
+   ],
+   "request": "tools/log_aggregator.py 가 집계 결과가 이상하다는 말이 있어. 같이 봐 줘.",
+   "summary": "파일을 읽었습니다. 회전된 로그 파일(.gz 포함)을 찾아 줄마다 정규식으로 파싱하고, 시간 구간으로 거른 뒤 구성 요소와 수준별로 세고, 오류 폭주 구간을 찾아 CSV 와 JSON 으로 씁니다. 어디부터 볼까요?",
+   "question": "같은 프로세스에서 run 을 두 번 부르면 집계가 두 배가 된다는데, 원인을 찾아서 설명하고 고치는 방법과 영향 범위를 알려 줘."
+  },
+  {
+   "id": "py_log_time",
+   "files": [
+    {
+     "name": "tools/log_aggregator.py",
+     "before": "파일을 먼저 읽어 보겠습니다."
+    }
+   ],
+   "request": "tools/log_aggregator.py 가 집계 결과가 이상하다는 말이 있어. 같이 봐 줘.",
+   "summary": "파일을 읽었습니다. 회전된 로그 파일(.gz 포함)을 찾아 줄마다 정규식으로 파싱하고, 시간 구간으로 거른 뒤 구성 요소와 수준별로 세고, 오류 폭주 구간을 찾아 CSV 와 JSON 으로 씁니다. 어디부터 볼까요?",
+   "question": "--since, --until 로 준 시간 구간이 몇 시간씩 어긋난다는 보고가 있어. 시간대 처리 흐름을 따라가며 원인을 설명해 줘. 파싱에 실패한 줄이 통계에 안 잡히는 이유도 알려 줘."
+  },
+  {
+   "id": "ps_deploy_fail",
+   "files": [
+    {
+     "name": "scripts/Deploy-Package.ps1",
+     "before": "파일을 먼저 읽어 보겠습니다."
+    }
+   ],
+   "request": "scripts/Deploy-Package.ps1 배포 스크립트를 봐 줘. 운영 서버에서 가끔 배포가 실패하고 서비스가 멈춘 채로 남아.",
+   "summary": "파일을 읽었습니다. 패키지 zip 을 검사하고, 서비스를 멈추고, 현재 버전을 백업한 뒤 압축을 풀어 복사하고, JSON 설정을 고친 다음 서비스를 다시 시작합니다. 실패하면 백업으로 되돌립니다. 어느 부분을 볼까요?",
+   "question": "이 스크립트가 실패하는 경우를 모두 정리해 줘. 경우마다 어느 줄에서 무엇 때문에 실패하는지, 그때 서비스와 파일이 어떤 상태로 남는지 설명해 줘."
+  },
+  {
+   "id": "ps_deploy_rollback",
+   "files": [
+    {
+     "name": "scripts/Deploy-Package.ps1",
+     "before": "파일을 먼저 읽어 보겠습니다."
+    }
+   ],
+   "request": "scripts/Deploy-Package.ps1 배포 스크립트를 봐 줘. 운영 서버에서 가끔 배포가 실패하고 서비스가 멈춘 채로 남아.",
+   "summary": "파일을 읽었습니다. 패키지 zip 을 검사하고, 서비스를 멈추고, 현재 버전을 백업한 뒤 압축을 풀어 복사하고, JSON 설정을 고친 다음 서비스를 다시 시작합니다. 실패하면 백업으로 되돌립니다. 어느 부분을 볼까요?",
+   "question": "백업 단계에서 실패했을 때 롤백이 어떻게 동작하는지 따라가 줘. 서비스가 멈춘 채 남는 이유와 고치는 방법을 알려 줘."
+  },
+  {
+   "id": "ps_deploy_version",
+   "files": [
+    {
+     "name": "scripts/Deploy-Package.ps1",
+     "before": "파일을 먼저 읽어 보겠습니다."
+    },
+    {
+     "name": "tools/log_aggregator.py",
+     "before": "배포 로그를 읽는 도구도 같이 보겠습니다."
+    }
+   ],
+   "request": "배포 스크립트와 배포 로그 집계 도구를 같이 검토해 줘.",
+   "summary": "두 파일을 읽었습니다. Deploy-Package.ps1 은 배포를, log_aggregator.py 는 배포 뒤 로그 집계를 맡습니다.",
+   "question": "version.txt 에 줄이 하나만 있을 때 버전이 '2' 처럼 잘리는 이유를 PowerShell 의 파이프라인 동작으로 설명해 줘. 그리고 두 파일 모두에서, 오류를 조용히 삼키는 곳(SilentlyContinue, bare except 등)을 찾아 각각 어떤 위험이 있는지 정리해 줘."
+  },
+  {
+   "id": "c_cfg_blank",
+   "files": [
+    {
+     "name": "src/config/config_loader.c",
+     "before": "파일을 먼저 읽어 보겠습니다."
+    }
+   ],
+   "request": "src/config/config_loader.c 를 검토해 줘. 설정 파일을 읽다가 가끔 프로세스가 죽거나 메모리가 샌다는 보고가 있어.",
+   "summary": "파일을 읽었습니다. INI 형식 설정 파일을 줄 단위로 읽어 섹션과 키=값을 저장하고, include 지시어를 깊이 제한과 함께 처리하며, 정수·불리언·실수 게터와 해제 함수를 제공합니다. 어디부터 볼까요?",
+   "question": "빈 줄이나 공백만 있는 줄을 처리할 때 무슨 일이 일어나는지 trim 함수부터 따라가며 줄 번호를 들어 설명해 줘."
+  },
+  {
+   "id": "c_cfg_leak",
+   "files": [
+    {
+     "name": "src/config/config_loader.c",
+     "before": "파일을 먼저 읽어 보겠습니다."
+    }
+   ],
+   "request": "src/config/config_loader.c 를 검토해 줘. 설정 파일을 읽다가 가끔 프로세스가 죽거나 메모리가 샌다는 보고가 있어.",
+   "summary": "파일을 읽었습니다. INI 형식 설정 파일을 줄 단위로 읽어 섹션과 키=값을 저장하고, include 지시어를 깊이 제한과 함께 처리하며, 정수·불리언·실수 게터와 해제 함수를 제공합니다. 어디부터 볼까요?",
+   "question": "메모리와 파일 핸들이 새는 경로를 모두 찾아서, 경로마다 어떤 조건에서 무엇이 새는지와 고치는 방법을 정리해 줘."
+  },
+  {
+   "id": "c_cfg_int",
+   "files": [
+    {
+     "name": "src/config/config_loader.c",
+     "before": "파일을 먼저 읽어 보겠습니다."
+    }
+   ],
+   "request": "src/config/config_loader.c 를 검토해 줘. 설정 파일을 읽다가 가끔 프로세스가 죽거나 메모리가 샌다는 보고가 있어.",
+   "summary": "파일을 읽었습니다. INI 형식 설정 파일을 줄 단위로 읽어 섹션과 키=값을 저장하고, include 지시어를 깊이 제한과 함께 처리하며, 정수·불리언·실수 게터와 해제 함수를 제공합니다. 어디부터 볼까요?",
+   "question": "config_get_int 에 \"abc\" 나 \"12xyz\" 같은 값이 들어오면 어떻게 되는지 설명하고, 문서에 적힌 대로 기본값을 돌려주도록 고친 코드와 영향 범위를 알려 줘."
+  },
+  {
+   "id": "cpp_cache_evict",
+   "files": [
+    {
+     "name": "src/engine/asset_cache.cpp",
+     "before": "파일을 먼저 읽어 보겠습니다."
+    }
+   ],
+   "request": "src/engine/asset_cache.cpp 를 봐 줘. 부하가 높을 때 가끔 크래시가 나거나 멈춰.",
+   "summary": "파일을 읽었습니다. AssetCache 는 std::list 와 unordered_map 으로 LRU 를 구현하고, std::async 로 비동기 로딩을 하며, 바이트 예산을 넘으면 오래된 항목을 내보냅니다. 핀 카운트와 통계도 있습니다. 어느 부분을 볼까요?",
+   "question": "evictLocked 의 반복문이 왜 위험한지, 그리고 put 에서 새로 넣은 항목이 어떤 경우에 바로 내보내져서 문제가 되는지 자세히 설명해 줘."
+  },
+  {
+   "id": "cpp_cache_deadlock",
+   "files": [
+    {
+     "name": "src/engine/asset_cache.cpp",
+     "before": "파일을 먼저 읽어 보겠습니다."
+    }
+   ],
+   "request": "src/engine/asset_cache.cpp 를 봐 줘. 부하가 높을 때 가끔 크래시가 나거나 멈춰.",
+   "summary": "파일을 읽었습니다. AssetCache 는 std::list 와 unordered_map 으로 LRU 를 구현하고, std::async 로 비동기 로딩을 하며, 바이트 예산을 넘으면 오래된 항목을 내보냅니다. 핀 카운트와 통계도 있습니다. 어느 부분을 볼까요?",
+   "question": "clear 를 부르면 가끔 멈추는 이유를 std::async 와 shared_future 의 소멸자 동작을 들어 설명하고, 소멸자 쪽 구현과 비교해서 고치는 방법을 알려 줘."
+  },
+  {
+   "id": "cpp_cache_review",
+   "files": [
+    {
+     "name": "src/engine/asset_cache.cpp",
+     "before": "파일을 먼저 읽어 보겠습니다."
+    },
+    {
+     "name": "src/config/config_loader.c",
+     "before": "캐시 설정을 읽는 코드도 같이 보겠습니다."
+    }
+   ],
+   "request": "엔진의 캐시와 설정 읽기 코드를 함께 리뷰해 줘.",
+   "summary": "두 파일을 읽었습니다. asset_cache.cpp 는 자산 캐시를, config_loader.c 는 캐시 예산 같은 설정 값을 읽는 역할을 합니다.",
+   "question": "두 파일에서 스레드 안전성과 메모리 안전성 문제를 심각한 순서로 정리해 줘. 항목마다 줄 번호, 문제가 드러나는 상황, 고치는 방법을 적고, stats 함수의 잠금 범위 문제도 포함해 줘."
+  }
+ ]
+}

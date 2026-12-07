@@ -121,6 +121,12 @@ def cmd_run(a):
     data.update({"cond": a.cond, "base_kind": "proxy" if a.proxy else "direct", "tasks_sha256": hashlib.sha256(
         open(os.path.join(HERE, "coding_tasks.json"), "rb").read()).hexdigest()})
     data.pop("base", None)
+    system = None
+    if a.system_prefix_file:
+        # 실제 클라이언트처럼 system 을 보낸다. 프록시 지시 모드는 그 뒤에 지시문을 붙인다.
+        system = open(a.system_prefix_file, encoding="utf-8").read().strip()
+        data["system_prefix"] = {"name": os.path.basename(a.system_prefix_file),
+                                 "sha256": hashlib.sha256(open(a.system_prefix_file, "rb").read()).hexdigest()}
     c = Client(a.base, os.environ.get("STRATA_API_KEY", ""), "messages", {}, a.max_tokens)
     todo = []
     for r in range(1, a.runs + 1):
@@ -136,7 +142,7 @@ def cmd_run(a):
         key, t, r = item
         cl = Client(a.base, c.key, "messages", {}, t.get("max_tokens", a.max_tokens))
         prompt = build_prompt(spec, t)
-        text, think, _, n, tps, info = cl.ask([{"role": "user", "content": prompt}])
+        text, think, _, n, tps, info = cl.ask([{"role": "user", "content": prompt}], system=system)
         rec = {"task": t["id"], "run": r, "status": info.get("status"), "answer": text, "thinking": think, "tokens": n,
                "tok_per_s": round(tps or 0, 1), "wall": round(info.get("wall") or 0, 1), "stop": info.get("stop_reason"),
                "max_tokens": t.get("max_tokens", a.max_tokens)}
@@ -907,6 +913,7 @@ def main():
     r.add_argument("--max-tokens", type=int, default=6000)
     r.add_argument("--only")
     r.add_argument("--proxy", action="store_true", help="기록용: 프록시를 거쳐 보냄")
+    r.add_argument("--system-prefix-file", help="클라이언트 쪽 system 으로 보낼 파일 (예: basalt/sysprompt/long-generic.txt)")
     g = sub.add_parser("grade")
     g.add_argument("--out", required=True)
     g.add_argument("--workdir")

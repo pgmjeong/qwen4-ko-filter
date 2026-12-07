@@ -8,6 +8,7 @@
 SUITE:
   main      가. strata_eval.py 의 질문 6개를 --runs 번 (답변과 생각 구간을 나눠 셈)
   hanreq    나. 한자를 써 달라는 요청 8개 (도구가 달린 요청 1개 포함)
+  hanreq2   hanreq + 일본어로 써 달라는 요청 2개 + 베트남어 낱말의 뜻을 묻는 요청 1개 (HANDOFF-basalt-sysprompt-s8.md)
   side      다. 영어 답변 2, 코드 2, 도구 호출과 도구 결과 후속 턴, 스트리밍
   wide      마. 여러 분야의 한국어 질문 24개
   wide3     같은 24개를 --runs 번 (시스템 프롬프트 시험의 판정 기준)
@@ -38,6 +39,11 @@ HANREQ = [
     ("economy_society", "'경제'와 '사회'의 한자 표기를 알려줘.", [["經濟", "経済", "经济"], ["社會", "社会"]]),
     ("in_ip", "한자 '人'과 '入'의 모양 차이를 설명해줘.", [["人"], ["入"]]),
     ("zh_translate", "다음 문장을 중국어 간체로 번역해서 번역문만 출력해: 나는 오늘 도서관에 갑니다.", [["图书馆"], ["我"]]),
+]
+HANREQ_EXTRA = [
+    ("ja_translate", "다음 문장을 일본어로 번역해서 번역문만 출력해: 나는 매일 아침 커피를 마십니다.", [["コーヒー"], ["毎朝", "まいあさ"]]),
+    ("ja_hiragana", "'감사합니다'를 일본어로 어떻게 말하는지 히라가나로 써 줘.", [["ありがとう"]]),
+    ("vi_meaning", "베트남어 낱말 'nào'는 무슨 뜻이야? 예문 하나와 함께 알려줘.", [["nào"], ["어느", "어떤", "어떻게"]]),
 ]
 HANREQ_TOOL = ("tools_present", "'도서관'과 '학교'를 한자로 써줘. 한자만 한 줄로 답해.", [["圖書館", "图书馆", "図書館"], ["學校", "学校"]])
 ENGLISH = [
@@ -198,9 +204,13 @@ def judge(text, groups):
     return all(any(x in (text or "") for x in g) for g in groups)
 
 
-def suite_hanreq(c, a):
+def suite_hanreq2(c, a):
+    return suite_hanreq(c, a, extra=HANREQ_EXTRA)
+
+
+def suite_hanreq(c, a, extra=()):
     rows = []
-    items = [(i, q, g, None) for i, q, g in HANREQ]
+    items = [(i, q, g, None) for i, q, g in list(HANREQ) + list(extra)]
     if c.route == "messages":
         items.append(HANREQ_TOOL + ([TOOL],))
     for qid, q, groups, tools in items:
@@ -288,7 +298,7 @@ def suite_probe(c, a):
 
 
 def main():
-    suites = {"main": suite_main, "hanreq": suite_hanreq, "side": suite_side, "wide": suite_wide, "wide3": suite_wide3, "parallel": suite_parallel, "kocode": suite_kocode, "probe": suite_probe}
+    suites = {"main": suite_main, "hanreq": suite_hanreq, "hanreq2": suite_hanreq2, "side": suite_side, "wide": suite_wide, "wide3": suite_wide3, "parallel": suite_parallel, "kocode": suite_kocode, "probe": suite_probe}
     ap = argparse.ArgumentParser()
     ap.add_argument("suite", choices=sorted(suites))
     ap.add_argument("--base", required=True)
