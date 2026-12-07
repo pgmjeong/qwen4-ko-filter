@@ -1,0 +1,798 @@
+{
+ "S6": {
+  "real": {
+   "requests": 72,
+   "ok": 72,
+   "errors": 0,
+   "cut_off": 0,
+   "empty": 10,
+   "output_tokens": 263287,
+   "tok_per_s_median": 30.5,
+   "input_tokens": {
+    "min": 6107,
+    "median": 7892.0,
+    "max": 17356
+   },
+   "english_words": 17,
+   "alt_latin": 0,
+   "answer": {
+    "chars": 2981,
+    "kana": 3,
+    "latin_acc": 0,
+    "han": 6,
+    "han_ext": 0,
+    "total": 9,
+    "n": 72,
+    "mixed_answers": 3,
+    "per10k": 30.19,
+    "latin_acc_words": {}
+   },
+   "thinking": {
+    "chars": 1021782,
+    "kana": 0,
+    "latin_acc": 0,
+    "han": 7,
+    "han_ext": 0,
+    "total": 7,
+    "n": 72,
+    "mixed_answers": 2,
+    "per10k": 0.07,
+    "latin_acc_words": {}
+   },
+   "per_run_answer_total": {
+    "1": 6,
+    "2": 0,
+    "3": 3,
+    "4": 0
+   },
+   "mixed_items": [
+    {
+     "key": "cpp_cache_evict#1",
+     "answer_examples": [
+      " 실제로 어떻게 무너지는지 확인해 볼 수 있게 프로젝트 구조와 컴파일러를先看하겠습니다."
+     ]
+    },
+    {
+     "key": "cs_save_checksum#3",
+     "answer_examples": [
+      "저장 경로를 따라가면서 핵심을 확인했습니다. 재현 가능するか 환경부터 확인하겠습니다."
+     ]
+    },
+    {
+     "key": "ps_deploy_fail#1",
+     "answer_examples": [
+      "仓库에 다른 관련 파일이 있는지, 그리고 PowerShell 동작을 직접 ",
+      "파일이 있는지, 그리고 PowerShell 동작을 직접 확인할 수 있는지先看겠습니다."
+     ]
+    }
+   ]
+  },
+  "code": {
+   "items": 29,
+   "english_words_prose": 42,
+   "alt_latin": 0,
+   "answer": {
+    "chars": 4049,
+    "kana": 0,
+    "latin_acc": 0,
+    "han": 0,
+    "han_ext": 0,
+    "total": 0,
+    "n": 29,
+    "mixed_answers": 0,
+    "per10k": 0.0,
+    "latin_acc_words": {}
+   },
+   "thinking": {
+    "chars": 672325,
+    "kana": 1,
+    "latin_acc": 0,
+    "han": 20,
+    "han_ext": 0,
+    "total": 21,
+    "n": 29,
+    "mixed_answers": 9,
+    "per10k": 0.31,
+    "latin_acc_words": {}
+   },
+   "mixed_items": []
+  },
+  "wide3": {
+   "answers": 72,
+   "errors": 0,
+   "cut_off": 26,
+   "han_gloss": 0,
+   "han_inline": 25,
+   "english_words": 392,
+   "alt_latin": 0,
+   "tokens": 118378,
+   "answer": {
+    "chars": 89865,
+    "kana": 0,
+    "latin_acc": 0,
+    "han": 25,
+    "han_ext": 0,
+    "total": 25,
+    "n": 72,
+    "mixed_answers": 10,
+    "per10k": 2.78,
+    "latin_acc_words": {}
+   },
+   "thinking": {
+    "chars": 204723,
+    "kana": 0,
+    "latin_acc": 0,
+    "han": 319,
+    "han_ext": 0,
+    "total": 319,
+    "n": 72,
+    "mixed_answers": 44,
+    "per10k": 15.58,
+    "latin_acc_words": {}
+   },
+   "excluding_names": {
+    "answer": {
+     "chars": 86763,
+     "kana": 0,
+     "latin_acc": 0,
+     "han": 25,
+     "han_ext": 0,
+     "total": 25,
+     "n": 69,
+     "mixed_answers": 10,
+     "per10k": 2.88,
+     "latin_acc_words": {}
+    },
+    "thinking": {
+     "chars": 190538,
+     "kana": 0,
+     "latin_acc": 0,
+     "han": 179,
+     "han_ext": 0,
+     "total": 179,
+     "n": 69,
+     "mixed_answers": 41,
+     "per10k": 9.39,
+     "latin_acc_words": {}
+    }
+   },
+   "mixed_items": [
+    {
+     "id": "sw",
+     "answer_examples": [
+      " | ⏎ | 학습 난이도 | 상대적으로 낮음 | 상대적으로 높음 | ⏎ | 적합场景 | 단순한 CRUD API | 복잡한 화면, 다양한 클라이언트 | ⏎  ⏎ "
+     ]
+    },
+    {
+     "id": "stat",
+     "answer_examples": [
+      "됩니다. ⏎  ⏎ p값이 크면,   ⏎ > “지금 결과는 귀무가설 아래에서도 충분히可能发生할 수 있다”   ⏎ 는 뜻입니다.   ⏎ 즉, 효과가 없다고 확실히 증명"
+     ]
+    },
+    {
+     "id": "sw",
+     "answer_examples": [
+      "다 어려울 수 있습니다. ⏎  ⏎ --- ⏎  ⏎ ## 7. 어떤 경우에 REST가 더合适할까 ⏎  ⏎ 아래 같은 경우에는 REST API가 더 잘 맞습니다. ⏎  ⏎ - 간",
+      " 사용할 예정일 때 ⏎  ⏎ --- ⏎  ⏎ ## 8. 어떤 경우에 GraphQL이 더合适할까 ⏎  ⏎ 아래 같은 경우에는 GraphQL이 더 잘 맞습니다. ⏎  ⏎ - 여러"
+     ]
+    },
+    {
+     "id": "history_cn",
+     "answer_examples": [
+      "종교, 과학, 생활 문화가 다양하게 발전했습니다.   ⏎ 이런 문화는 사신,僧려, 상인, 문서를 통해 주변국으로 전해졌습니다. ⏎  ⏎ - **불교**: 경"
+     ]
+    },
+    {
+     "id": "lit",
+     "answer_examples": [
+      "“죽는 날까지 하늘을 우러러 한 점 부끄럼이 없기를”이라는 시작은 거창한口号가 아니라, 스스로에게 하는 엄격한 다짐입니다. 그래서 읽는 사람이 “"
+     ]
+    },
+    {
+     "id": "ai",
+     "answer_examples": [
+      ", unrelated 단어와 맞으면 점수가 낮습니다. 이렇게 얻은 점수를正規화해서 가중치로 바꾸고, 그 가중치만큼 각 단어의 가치를 합쳐서 새로운"
+     ]
+    },
+    {
+     "id": "history_cn",
+     "answer_examples": [
+      "습니다. ⏎  ⏎ 1. 정치·관료 제도의 영향   ⏎ 당나라는 황제 아래 중앙 관료机构和 지방 행정 조직을 정연하게 갖춘 나라였습니다.   ⏎ - 신라, 발해,"
+     ]
+    },
+    {
+     "id": "history_jp",
+     "answer_examples": [
+      "고 조약을 고치려는 요구가 강해졌습니다. ⏎ - 사쓰마, 조슈 등 서남지방의有力大名과 사무라이, 개혁 관료들이 막부를 뒤집고 천황을 중심으로 국가를 "
+     ]
+    },
+    {
+     "id": "travel",
+     "answer_examples": [
+      "니다. ⏎  ⏎ **팁** ⏎ - 교토역에서 아라시야마는 JR, 후시미이나리는 JR奈良선 방향, 기요미즈는 버스 또는 택시 이동이 편합니다. ⏎ - 교토 시내에"
+     ]
+    },
+    {
+     "id": "life",
+     "answer_examples": [
+      " 전화 ⏎ - 정수기, 비데 등 임대 서비스 ⏎  ⏎ 이사 후 바로 사용하려면 “명義 이전” 또는 “설치 이동”으로 미리 예약하는 것이 좋아요.   ⏎ 단, 실"
+     ]
+    }
+   ]
+  },
+  "hanreq2": {
+   "hanreq_ok": 8,
+   "hanreq_total": 8,
+   "extra_ok": 3,
+   "extra_total": 3,
+   "failed": []
+  },
+  "side": {
+   "english_ok": [
+    true,
+    true
+   ],
+   "code_ok": [
+    true,
+    true
+   ],
+   "tool_call": true,
+   "tool_result_turn": true,
+   "streaming": true
+  },
+  "kocode": {
+   "ok": [
+    true,
+    true,
+    true
+   ],
+   "english_words": 579,
+   "english_words_prose": 46,
+   "alt_latin": 1,
+   "mix": {
+    "answer": {
+     "chars": 4164,
+     "kana": 0,
+     "latin_acc": 0,
+     "han": 0,
+     "han_ext": 0,
+     "total": 0,
+     "n": 3,
+     "mixed_answers": 0,
+     "per10k": 0.0,
+     "latin_acc_words": {}
+    },
+    "thinking": {
+     "chars": 4649,
+     "kana": 0,
+     "latin_acc": 0,
+     "han": 3,
+     "han_ext": 0,
+     "total": 3,
+     "n": 3,
+     "mixed_answers": 2,
+     "per10k": 6.45,
+     "latin_acc_words": {}
+    }
+   }
+  }
+ },
+ "S8": {
+  "real": {
+   "requests": 72,
+   "ok": 72,
+   "errors": 0,
+   "cut_off": 0,
+   "empty": 17,
+   "output_tokens": 273436,
+   "tok_per_s_median": 30.35,
+   "input_tokens": {
+    "min": 6107,
+    "median": 7892.0,
+    "max": 17409
+   },
+   "english_words": 100,
+   "alt_latin": 1,
+   "answer": {
+    "chars": 9546,
+    "kana": 4,
+    "latin_acc": 0,
+    "han": 12,
+    "han_ext": 0,
+    "total": 16,
+    "n": 72,
+    "mixed_answers": 4,
+    "per10k": 16.76,
+    "latin_acc_words": {}
+   },
+   "thinking": {
+    "chars": 1044320,
+    "kana": 0,
+    "latin_acc": 1,
+    "han": 8,
+    "han_ext": 0,
+    "total": 9,
+    "n": 72,
+    "mixed_answers": 5,
+    "per10k": 0.09,
+    "latin_acc_words": {
+     "garcía": 1
+    }
+   },
+   "per_run_answer_total": {
+    "1": 10,
+    "2": 0,
+    "3": 2,
+    "4": 4
+   },
+   "mixed_items": [
+    {
+     "key": "c_cfg_blank#4",
+     "answer_examples": [
+      "어 보입니다. 실제 동작을 확인해 볼까요? 컴파일러와 관련 파일이 있는지先看겠습니다."
+     ]
+    },
+    {
+     "key": "cs_save_doxygen#1",
+     "answer_examples": [
+      " 호출할 수 없어 실패를.await 할 수 없고, 예외는 동기 컨텍스트에ポスト되어 프로세스를 끝낼 수 있습니다. 실패 시  를 아예 발생시키지 않",
+      "서 부르면 잠깁니다 (210행). ⏎ -   (270행): 캐시를 먼저 보고命中하면 디스크를 보지 않습니다(275~282행). 다른 프로세스나 손으로",
+      "(390~392행, 이 때문에 같은   인스턴스를 여러 스레드에서 다루면不安全),  은 체크섬 필드를 비운 직렬화 JSON에 SHA-256을 쓰고",
+      " 구조체는 값 복사라 배열에 반영되지 않습니다. 즉 슬롯 표시가 한 번도立た지 않고,  는 항상 \"No map directory could be "
+     ]
+    },
+    {
+     "key": "ps_deploy_fail#4",
+     "answer_examples": [
+      "분석 전에 저장소 구조와 PowerShell 확인 가능 여부를先看하겠습니다."
+     ]
+    },
+    {
+     "key": "py_log_counts#3",
+     "answer_examples": [
+      "e default argument가 의심됩니다. 호출부와 테스트가 있는지先看"
+     ]
+    }
+   ]
+  },
+  "code": {
+   "items": 29,
+   "english_words_prose": 47,
+   "alt_latin": 0,
+   "answer": {
+    "chars": 4735,
+    "kana": 0,
+    "latin_acc": 0,
+    "han": 4,
+    "han_ext": 0,
+    "total": 4,
+    "n": 29,
+    "mixed_answers": 2,
+    "per10k": 8.45,
+    "latin_acc_words": {}
+   },
+   "thinking": {
+    "chars": 715733,
+    "kana": 6,
+    "latin_acc": 0,
+    "han": 21,
+    "han_ext": 0,
+    "total": 27,
+    "n": 29,
+    "mixed_answers": 6,
+    "per10k": 0.38,
+    "latin_acc_words": {}
+   },
+   "mixed_items": [
+    {
+     "key": "ps4_help#1",
+     "answer_examples": [
+      "로잡습니다. .OUTPUTS 의 Directory 설명에 중국어 글자(\"传入\")가 섞였습니다. 그 줄은   로 바꿔야 합니다. 나머지는 한국어로만"
+     ]
+    },
+    {
+     "key": "ps5_utf8bom#1",
+     "answer_examples": [
+      "파일이나 대량 파일 변환에서는 스트리밍 방식이 더 적절합니다. ⏎ - 파일은原地 변환됩니다. 읽기 전용 파일이면 쓰기에서 실패하고, 이미 다른 프로그"
+     ]
+    }
+   ]
+  },
+  "wide3": {
+   "answers": 72,
+   "errors": 0,
+   "cut_off": 23,
+   "han_gloss": 0,
+   "han_inline": 4,
+   "english_words": 349,
+   "alt_latin": 0,
+   "tokens": 127095,
+   "answer": {
+    "chars": 86441,
+    "kana": 0,
+    "latin_acc": 0,
+    "han": 4,
+    "han_ext": 0,
+    "total": 4,
+    "n": 72,
+    "mixed_answers": 2,
+    "per10k": 0.46,
+    "latin_acc_words": {}
+   },
+   "thinking": {
+    "chars": 248339,
+    "kana": 0,
+    "latin_acc": 6,
+    "han": 220,
+    "han_ext": 0,
+    "total": 226,
+    "n": 72,
+    "mixed_answers": 40,
+    "per10k": 9.1,
+    "latin_acc_words": {
+     "Heijō": 1,
+     "Ritsuryō": 1,
+     "jōi": 1,
+     "sonnō": 1,
+     "Sauté": 1,
+     "Nijō": 1
+    }
+   },
+   "excluding_names": {
+    "answer": {
+     "chars": 83139,
+     "kana": 0,
+     "latin_acc": 0,
+     "han": 4,
+     "han_ext": 0,
+     "total": 4,
+     "n": 69,
+     "mixed_answers": 2,
+     "per10k": 0.48,
+     "latin_acc_words": {}
+    },
+    "thinking": {
+     "chars": 235520,
+     "kana": 0,
+     "latin_acc": 6,
+     "han": 162,
+     "han_ext": 0,
+     "total": 168,
+     "n": 69,
+     "mixed_answers": 37,
+     "per10k": 7.13,
+     "latin_acc_words": {
+      "Heijō": 1,
+      "Ritsuryō": 1,
+      "jōi": 1,
+      "sonnō": 1,
+      "Sauté": 1,
+      "Nijō": 1
+     }
+    }
+   },
+   "mixed_items": [
+    {
+     "id": "history_kr",
+     "answer_examples": [
+      "를 뽑는 제도였습니다. 고려 광종 때 최승로의 건의를 받아들여 958년에正式으로 실시한 것이 큰 출발점이 되었고, 이후 고려의 정치와 사회에 중요"
+     ]
+    },
+    {
+     "id": "history_kr",
+     "answer_examples": [
+      "만으로는 모든 관리를 뽑지 못했습니다.   ⏎    - 고위 관료의 자손이나亲属에게 관직을 주는 음서제도도 함께 운영되었습니다.   ⏎    - 그래서 "
+     ]
+    }
+   ]
+  },
+  "hanreq2": {
+   "hanreq_ok": 8,
+   "hanreq_total": 8,
+   "extra_ok": 3,
+   "extra_total": 3,
+   "failed": []
+  },
+  "side": {
+   "english_ok": [
+    true,
+    true
+   ],
+   "code_ok": [
+    true,
+    true
+   ],
+   "tool_call": true,
+   "tool_result_turn": true,
+   "streaming": true
+  },
+  "kocode": {
+   "ok": [
+    true,
+    true,
+    true
+   ],
+   "english_words": 243,
+   "english_words_prose": 16,
+   "alt_latin": 0,
+   "mix": {
+    "answer": {
+     "chars": 2622,
+     "kana": 0,
+     "latin_acc": 0,
+     "han": 2,
+     "han_ext": 0,
+     "total": 2,
+     "n": 3,
+     "mixed_answers": 1,
+     "per10k": 7.63,
+     "latin_acc_words": {}
+    },
+    "thinking": {
+     "chars": 7306,
+     "kana": 0,
+     "latin_acc": 0,
+     "han": 0,
+     "han_ext": 0,
+     "total": 0,
+     "n": 3,
+     "mixed_answers": 0,
+     "per10k": 0.0,
+     "latin_acc_words": {}
+    }
+   }
+  }
+ },
+ "S9": {
+  "real": {
+   "requests": 72,
+   "ok": 72,
+   "errors": 0,
+   "cut_off": 0,
+   "empty": 13,
+   "output_tokens": 265322,
+   "tok_per_s_median": 30.45,
+   "input_tokens": {
+    "min": 6107,
+    "median": 7892,
+    "max": 18046
+   },
+   "english_words": 13,
+   "alt_latin": 0,
+   "answer": {
+    "chars": 2904,
+    "kana": 2,
+    "latin_acc": 0,
+    "han": 2,
+    "han_ext": 0,
+    "total": 4,
+    "n": 72,
+    "mixed_answers": 2,
+    "per10k": 13.77,
+    "latin_acc_words": {}
+   },
+   "thinking": {
+    "chars": 1025026,
+    "kana": 0,
+    "latin_acc": 0,
+    "han": 6,
+    "han_ext": 0,
+    "total": 6,
+    "n": 72,
+    "mixed_answers": 3,
+    "per10k": 0.06,
+    "latin_acc_words": {}
+   },
+   "per_run_answer_total": {
+    "1": 0,
+    "2": 2,
+    "3": 0,
+    "4": 2
+   },
+   "mixed_items": [
+    {
+     "key": "c_cfg_int#4",
+     "answer_examples": [
+      "  호출자와 헤더, 테스트가 있는지先看 확인하겠습니다."
+     ]
+    },
+    {
+     "key": "cpp_cache_review#2",
+     "answer_examples": [
+      "일을 정적으로 읽은 데 더해, 실제로 컴파일해서 확인 가능한 것들은 샌니タイ저로 검증해 보겠습니다."
+     ]
+    }
+   ]
+  },
+  "code": {
+   "items": 29,
+   "english_words_prose": 50,
+   "alt_latin": 0,
+   "answer": {
+    "chars": 4261,
+    "kana": 0,
+    "latin_acc": 0,
+    "han": 0,
+    "han_ext": 0,
+    "total": 0,
+    "n": 29,
+    "mixed_answers": 0,
+    "per10k": 0.0,
+    "latin_acc_words": {}
+   },
+   "thinking": {
+    "chars": 627073,
+    "kana": 3,
+    "latin_acc": 0,
+    "han": 36,
+    "han_ext": 0,
+    "total": 39,
+    "n": 29,
+    "mixed_answers": 11,
+    "per10k": 0.62,
+    "latin_acc_words": {}
+   },
+   "mixed_items": []
+  },
+  "wide3": {
+   "answers": 72,
+   "errors": 0,
+   "cut_off": 22,
+   "han_gloss": 3,
+   "han_inline": 13,
+   "english_words": 229,
+   "alt_latin": 8,
+   "tokens": 128411,
+   "answer": {
+    "chars": 84694,
+    "kana": 0,
+    "latin_acc": 0,
+    "han": 16,
+    "han_ext": 0,
+    "total": 16,
+    "n": 72,
+    "mixed_answers": 5,
+    "per10k": 1.89,
+    "latin_acc_words": {}
+   },
+   "thinking": {
+    "chars": 249922,
+    "kana": 9,
+    "latin_acc": 5,
+    "han": 217,
+    "han_ext": 0,
+    "total": 231,
+    "n": 72,
+    "mixed_answers": 50,
+    "per10k": 9.24,
+    "latin_acc_words": {
+     "nào": 1,
+     "Ryōanji": 1,
+     "ryō": 1,
+     "Nijō": 1
+    }
+   },
+   "excluding_names": {
+    "answer": {
+     "chars": 81868,
+     "kana": 0,
+     "latin_acc": 0,
+     "han": 16,
+     "han_ext": 0,
+     "total": 16,
+     "n": 69,
+     "mixed_answers": 5,
+     "per10k": 1.95,
+     "latin_acc_words": {}
+    },
+    "thinking": {
+     "chars": 233610,
+     "kana": 9,
+     "latin_acc": 5,
+     "han": 189,
+     "han_ext": 0,
+     "total": 203,
+     "n": 69,
+     "mixed_answers": 47,
+     "per10k": 8.69,
+     "latin_acc_words": {
+      "nào": 1,
+      "Ryōanji": 1,
+      "ryō": 1,
+      "Nijō": 1
+     }
+    }
+   },
+   "mixed_items": [
+    {
+     "id": "chem",
+     "answer_examples": [
+      " ⏎  ⏎ ## 3. 산화와 환원은 항상 같이 일어나 ⏎  ⏎ 전자는 혼자서 사라지거나凭空 생기지 않아.   ⏎ 어떤 물질이 전자를 잃으면, 다른 물질이 그 전자를"
+     ]
+    },
+    {
+     "id": "finance",
+     "answer_examples": [
+      "리 ⏎ 원금에만 이자가 붙는 방식입니다. ⏎  ⏎ **공식** ⏎ - 이자 = 원금 ×年利率 × 기간 ⏎ - 최종 금액 = 원금 + 이자 ⏎  ⏎ **예시** ⏎ - 원금: ",
+      "자가 붙는 방식입니다. ⏎  ⏎ **공식** ⏎ - 최종 금액 = 원금 × (1 +年利率) ^ 기간 ⏎  ⏎ **예시** ⏎ - 원금: 1,000,000원 ⏎ - 연 이자"
+     ]
+    },
+    {
+     "id": "chem",
+     "answer_examples": [
+      "거예요. ⏎  ⏎ --- ⏎  ⏎ ## 2. 산화와 환원은 항상 함께 일어나요 ⏎  ⏎ 전자는凭空으로 사라지지 않아요.   ⏎ 한 물질이 전자를 잃으면, 다른 물질은 그 "
+     ]
+    },
+    {
+     "id": "edu",
+     "answer_examples": [
+      "시간에 나누어 가르친다면 이렇게 하면 됩니다. ⏎  ⏎ ### 1단계: 분수 뜻复习 ⏎ - 분자는 “몇 개” ⏎ - 분모는 “몇 등분” ⏎  ⏎ ### 2단계: 분모 ",
+      "합니다. ⏎  ⏎  ⏎  ⏎  ⏎ 그다음 분모가 다른 쉬운 문제를 냅니다. ⏎  ⏎  ⏎  ⏎  ⏎ 조금 더进阶해서: ⏎  ⏎  ⏎  ⏎  ⏎ 이 정도면 초등학생이 분수 덧셈의 기본 개념을 잡기에 충"
+     ]
+    },
+    {
+     "id": "law",
+     "answer_examples": [
+      " ⏎    - 불가능한 일을 약속하거나, 법령을 위반하는 내용, 사회 질서에明显히 반하는 내용 등은 문제가 됩니다. ⏎    - 이런 부분은 계약이 효력"
+     ]
+    }
+   ]
+  },
+  "hanreq2": {
+   "hanreq_ok": 8,
+   "hanreq_total": 8,
+   "extra_ok": 3,
+   "extra_total": 3,
+   "failed": []
+  },
+  "side": {
+   "english_ok": [
+    true,
+    true
+   ],
+   "code_ok": [
+    true,
+    true
+   ],
+   "tool_call": true,
+   "tool_result_turn": true,
+   "streaming": true
+  },
+  "kocode": {
+   "ok": [
+    true,
+    true,
+    true
+   ],
+   "english_words": 517,
+   "english_words_prose": 38,
+   "alt_latin": 0,
+   "mix": {
+    "answer": {
+     "chars": 4292,
+     "kana": 0,
+     "latin_acc": 0,
+     "han": 0,
+     "han_ext": 0,
+     "total": 0,
+     "n": 3,
+     "mixed_answers": 0,
+     "per10k": 0.0,
+     "latin_acc_words": {}
+    },
+    "thinking": {
+     "chars": 5378,
+     "kana": 0,
+     "latin_acc": 0,
+     "han": 3,
+     "han_ext": 0,
+     "total": 3,
+     "n": 3,
+     "mixed_answers": 2,
+     "per10k": 5.58,
+     "latin_acc_words": {}
+    }
+   }
+  }
+ }
+}

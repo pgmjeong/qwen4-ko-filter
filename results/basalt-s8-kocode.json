@@ -1,0 +1,261 @@
+{
+ "S6": {
+  "questions": [
+   {
+    "id": "ko_listcomp",
+    "question": "파이썬 리스트 컴프리헨션을 예제 코드와 함께 설명해줘.",
+    "answer": "파이썬 리스트 컴프리헨션(List Comprehension)은 리스트를 짧고 읽기 쉽게 만드는 방법입니다.\n\n기본 문법은 다음과 같습니다.\n\n```python\n[표현식 for 요소 in 반복 대상]\n```\n\n조건이 들어가면 이렇게 됩니다.\n\n```python\n[표현식 for 요소 in 반복 대상 if 조건]\n```\n\n## 1. 기본 예제\n\n일반적인 `for` 문으로 리스트를 만드는 코드입니다.\n\n```python\nnumbers = [1, 2, 3, 4, 5]\n\nsquares = []\nfor n in numbers:\n    squares.append(n * n)\n\nprint(squares)\n```\n\n결과:\n\n```text\n[1, 4, 9, 16, 25]\n```\n\n리스트 컴프리헨션을 사용하면 더 짧게 쓸 수 있습니다.\n\n```python\nnumbers = [1, 2, 3, 4, 5]\n\nsquares = [n * n for n in numbers]\n\nprint(squares)\n```\n\n결과:\n\n```text\n[1, 4, 9, 16, 25]\n```\n\n---\n\n## 2. 문자열 변환\n\n```python\nnames = [\"alice\", \"bob\", \"carol\"]\n\nupper_names = [name.upper() for name in names]\n\nprint(upper_names)\n```\n\n결과:\n\n```text\n['ALICE', 'BOB', 'CAROL']\n```\n\n---\n\n## 3. 조건을 넣는 경우\n\n짝수만 가져오고 싶습니다.\n\n```python\nnumbers = [1, 2, 3, 4, 5, 6]\n\neven_numbers = [n for n in numbers if n % 2 == 0]\n\nprint(even_numbers)\n```\n\n결과:\n\n```text\n[2, 4, 6]\n```\n\n`for` 문으로 바꾸면 이렇게 됩니다.\n\n```python\nnumbers = [1, 2, 3, 4, 5, 6]\n\neven_numbers = []\nfor n in numbers:\n    if n % 2 == 0:\n        even_numbers.append(n)\n\nprint(even_numbers)\n```\n\n---\n\n## 4. 여러 값을 사용하는 경우\n\n```python\nwords = [\"apple\", \"banana\", \"cherry\"]\n\nlengths = [len(word) for word in words]\n\nprint(lengths)\n```\n\n결과:\n\n```text\n[5, 6, 6]\n```\n\n---\n\n## 5. 값 변환과 조건을 함께 사용\n\n```python\nscores = [80, 45, 70, 95, 30]\n\npassed_scores = [score for score in scores if score >= 60]\n\nprint(passed_scores)\n```\n\n결과:\n\n```text\n[80, 70, 95]\n```\n\n조건을 넣지 않고 결과를 바꾸는 경우입니다.\n\n```python\nscores = [80, 45, 70, 95, 30]\n\nresult = [\"pass\" if score >= 60 else \"fail\" for score in scores]\n\nprint(result)\n```\n\n결과:\n\n```text\n['pass', 'fail', 'pass', 'pass', 'fail']\n```\n\n`if ... else`는 리스트 컴프리헨션 앞에서 쓰입니다.\n\n---\n\n## 6. 중첩 리스트에서 사용\n\n```python\nmatrix = [\n    [1, 2, 3],\n    [4, 5, 6],\n    [7, 8, 9],\n]\n\nflat = [num for row in matrix for num in row]\n\nprint(flat)\n```\n\n결과:\n\n```text\n[1, 2, 3, 4, 5, 6, 7, 8, 9]\n```\n\n`for` 문으로 바꾸면 다음과 같습니다.\n\n```python\nmatrix = [\n    [1, 2, 3],\n    [4, 5, 6],\n    [7, 8, 9],\n]\n\nflat = []\nfor row in matrix:\n    for num in row:\n        flat.append(num)\n\nprint(flat)\n```\n\n---\n\n## 7. 사용 팁\n\n간단한 변환이나 조건에는 리스트 컴프리헨션이 좋습니다.\n\n```python\nresult = [x * 2 for x in range(5) if x % 2 == 0]\n```\n\n하지만 너무 길고 복잡하면 `for` 문을 쓰는 편이 더 읽기 좋습니다.\n\n나쁜 예처럼 너무 복잡하게 쓸 필요는 없습니다.\n\n```python\ncomplex_result = [x + y + z for x in a for y in b for z in c if x != y if y != z]\n```\n\n이런 경우에는 `for` 문을 나누는 것이 좋습니다.\n\n```python\ncomplex_result = []\nfor x in a:\n    for y in b:\n        for z in c:\n            if x != y and y != z:\n                complex_result.append(x + y + z)\n```",
+    "thinking": "We need answer in Korean. User asks: explain Python list comprehensions with example code. We can final directly. Need ensure no Hanja. Need likely provide clear explanation, syntax, examples: basic, filtering, nested? Mention avoid over-complex. Use markdown code. No Chinese characters. Also maybe mention generator? Could include list comprehension vs for loop. Need answer concise but thorough. Ensure Korean only no Hanja. Check no parentheses with Hanja. Use '파이썬 리스트 컴프리헨션' etc. English okay. Need avoid one character like '예' no hanja? The instruction: no hanja, Korean words only. Avoid \"문법\"? fine. \"코드\". \"리스트\". \"반복문\". \"조건\". \"표현식\". Need no CJK characters. Ensure code no Hanja comments? Comments can Korean but avoid hanja. Use # example. Need final.\n",
+    "han_answer": 0,
+    "han_thinking": 0,
+    "han_gloss": 0,
+    "han_inline": 0,
+    "paren_repeat": 0,
+    "alt_reading": 0,
+    "alt_latin": 1,
+    "other_scripts": {},
+    "tokens": 1313,
+    "tok_per_s": 35.5,
+    "examples_answer": [],
+    "examples_thinking": [],
+    "stop": "end_turn",
+    "headers": {},
+    "expected": [
+     "for",
+     "in",
+     "```"
+    ],
+    "ok": true
+   },
+   {
+    "id": "ko_git",
+    "question": "git에서 rebase와 merge의 차이를 명령어 예시와 함께 한국어로 설명해줘.",
+    "answer": "Git에서 `merge`와 `rebase`의 핵심 차이는 **브랜치 역사를 어떻게 유지하느냐**입니다.\n\n- `merge`: 두 브랜치의 역사를 그대로 이어 붙이고, 필요하면 **병합 커밋**을 만듭니다.\n- `rebase`: 내 커밋을 다른 브랜치 뒤에 **다시 놓듯이** 옮겨서, 역사를 **선형적으로** 만든 뒤 커밋 ID를 바꿀 수 있습니다.\n\n---\n\n## 1. 기본 브랜치 구조 예시\n\n예를 들어 `main` 브랜치에서 `feature` 브랜치를 만들었다고 가정합니다.\n\n```text\nmain:   A - B - C\n                 \\\nfeature:          D - E\n```\n\n이 상태에서 두 브랜치를 합치려고 합니다.\n\n---\n\n## 2. `merge` 사용 예시\n\n### 브랜치를 합치기\n\n```bash\ngit checkout main\ngit merge feature\n```\n\n결과는 대략 이렇게 됩니다.\n\n```text\nmain:   A - B - C - M\n                 \\     \\\nfeature:          D --- E\n```\n\n`merge`는 보통 이렇게 동작합니다.\n\n- `main`과 `feature`의 역사를 유지합니다.\n- 브랜치가 분리되었던 사실을 볼 수 있습니다.\n- 필요하면 병합 커밋 `M`이 생성됩니다.\n- `feature` 브랜치의 커밋 D, E는 그대로 유지됩니다.\n\n---\n\n## 3. `merge --no-ff` 사용 예시\n\n기본적으로 `merge`는 가능하면 **fast-forward**로 진행되어 새 병합 커밋을 만들지 않을 수 있습니다.\n\n병합 흔적을 확실히 남기려면 `--no-ff`를 사용합니다.\n\n```bash\ngit checkout main\ngit merge --no-ff feature\n```\n\n결과는 명확하게 병합 커밋을 남깁니다.\n\n```text\nmain:   A - B - C - M\n                 \\     \\\nfeature:          D --- E\n```\n\n이 방식은 다음과 같은 경우에 좋습니다.\n\n- 팀 프로젝트에서 어떤 브랜치에서 어떤 기능이 들어왔는지 남기고 싶을 때\n- 코드 리뷰나 PR 병합 이력을 명확히 보존하고 싶을 때\n- 브랜치별 작업 내용을 시각적으로 구분하고 싶을 때\n\n---\n\n## 4. `rebase` 사용 예시\n\n`rebase`는 내 브랜치의 커밋을 기준 브랜치 뒤에 다시 붙이는 느낌입니다.\n\n```bash\ngit checkout feature\ngit rebase main\n```\n\n기본 구조가 이랬다면,\n\n```text\nmain:   A - B - C\n                 \\\nfeature:          D - E\n```\n\n`git rebase main` 후 `feature`는 이렇게 됩니다.\n\n```text\nmain:    A - B - C\n                  \\\nfeature:           D' - E'\n```\n\n여기서 `D'`, `E'`는 원래 D, E를 `main` 마지막 커밋 C 뒤에 다시 적용한 새로운 커밋입니다.\n\n즉, `rebase`는 다음과 같은 특징을 가집니다.\n\n- 커밋 내용을 그대로 두되, 부모 커밋을 바꿉니다.\n- 역사에 새로운 커밋이 생성되므로 커밋 ID가 바뀝니다.\n- 결과를 보면 선형적인 역사로 보입니다.\n- 이미 원격 저장소에 push한 커밋을 `rebase`하면 force push가 필요할 수 있습니다.\n\n---\n\n## 5. `rebase` 중 충돌이 났을 때\n\n`main`과 `feature`가 같은 파일을 수정해서 충돌이 날 수 있습니다.\n\n```bash\ngit checkout feature\ngit rebase main\n```\n\n충돌이 발생하면 Git은 작업을 멈춥니다.\n\n```text\nCONFLICT (content): Merge conflict in file.txt\n```\n\n이때는 먼저 충돌을 해결해야 합니다.\n\n### 충돌 파일 수정\n\n```bash\ncode file.txt\n```\n\n또는 다른 에디터로 열어 충돌 표시를 정리합니다.\n\n충돌 부분을 해결한 뒤 staged 합니다.\n\n```bash\ngit add file.txt\n```\n\nrebase를 계속 진행합니다.\n\n```bash\ngit rebase --continue\n```\n\n만약 충돌 해결 전에 모든 것을 취소하고 싶다면:\n\n```bash\ngit rebase --abort\n```\n\n---\n\n## 6. `merge` 중 충돌이 났을 때\n\n```bash\ngit checkout main\ngit merge feature\n```\n\n충돌 발생 후 해결:\n\n```bash\ngit add file.txt\ngit commit\n```\n\n`merge` 충돌은 rebase와 달리 보통 한 번의 충돌을 해결하고 commit하면 됩니다.\n\n반면에 `rebase`는 여러 커밋을 순서대로 다시 적용하기 때문에, 커밋마다 충돌이 반복될 수 있습니다.\n\n---\n\n## 7. 원격 브랜치를 최신 상태로 만들 때\n\n`main`이 원격에서 더 진전된 경우가 많습니다.\n\n### merge 방식\n\n```bash\ngit checkout feature\ngit pull origin main\n```\n\n이 명령은 원격 `main`을 가져와 현재 `feature` 브랜치에 merge합니다.\n\n필요하면 병합 커밋이 생깁니다.\n\n```text\nfeature: D - E - M\n              /\nmain:   A - B - C\n```\n\n### rebase 방식\n\n먼저 `main`을 최신 상태로 만든 후,\n\n```bash\ngit checkout main\ngit pull origin main\n```\n\n그 다음 `feature` 브랜치로 돌아가 rebase합니다.\n\n```bash\ngit checkout feature\ngit rebase main\n```\n\n이렇게 하면 `feature`가 최신 `main` 뒤에 놓입니다.\n\n```text\nmain:    A - B - C\n                  \\\nfeature:           D' - E'\n```\n\n---\n\n## 8. `rebase` 후 원격 브랜치에 올리기\n\n`rebase`를 하면 커밋 역사가 다시 쓰일 수 있습니다.  \n이때 원격 브랜치에 이미 기존 커밋이 있으면 push가 거부될 수 있습니다.\n\n```bash\ngit push origin feature\n```\n\n에러가 나면 강제 push가 필요할 수 있습니다.\n\n```bash\ngit push --force-with-lease origin feature\n```\n\n`--force-with-lease`는 단순히 `--force`보다 상대적으로 안전합니다.  \n원격 브랜치가 내가 마지막으로 확인한 상태와 다르면 push를 막아줍니다.\n\n다만 공유 브랜치에서 남들이 작업 중이라면 강제 push가 위험할 수 있습니다.\n\n---\n\n## 9. Interactive Rebase 예시\n\n`rebase -i`를 사용하면 여러 커밋을 정리할 수 있습니다.\n\n```bash\ngit checkout feature\ngit rebase -i main\n```\n\n여기서 `HEAD~5`처럼 최근 커밋 5개만 정리하고 싶다면:\n\n```bash\ngit rebase -i HEAD~5\n```\n\n에디터가 열리면 각 커밋 앞에 다음 명령을 넣을 수 있습니다.\n\n- `pick`: 그대로 유지\n- `reword`: 커밋 메시지 수정\n- `edit`: 해당 커밋에서 멈추고 수정\n- `squash`: 이전 커밋과 하나로 합치되 메시지는 남김\n- `fixup`: 이전 커밋과 하나로 합치고 메시지는 버림\n- `drop`: 커밋 삭제\n\n예를 들어 세 개의 커밋을 하나로 합치려면:\n\n```text\npick abc123 첫 번째 커밋\nsquash def456 두 번째 커밋\nsquash ghi789 세 번째 커밋\n```\n\n이후 메시지가 합쳐집니다.\n\n이 방식은 “임시 커밋”을 정리하고 싶을 때 특히 유용합니다.\n\n---\n\n## 10. `merge`와 `rebase` 비교\n\n| 구분 | `merge` | `rebase` |\n|---|---|---|\n| 역사 | 실제 병합 흔적을 남김 | 커밋을 다시 적용하여 선형으로 만듦 |\n| 커밋 ID | 기존 커밋 유지 | 부모가 바뀌면서 새 커밋 ID 생성 가능 |\n| 충돌 | 한 번의 병합 충돌 해결 | 여러 커밋을 다시 적용하면서 충돌 반복 가능 |\n| 브랜치 구조 | 브랜치 분기가 명확히 남음 | 브랜치 분기가 거의 남지 않음 |\n| 사용 적합성 | 공유 브랜치, PR 병합, 팀 협업 | 개인 브랜치 정리, 최신 기준 위에 커밋 올리기 |\n| 위험 요소 | 역사가 복잡해 보일 수 있음 | 공유 브랜치에서 강제 push 위험 발생 |\n\n---\n\n## 11. 언제 무엇을 쓸까?\n\n### `merge`가 좋은 경우\n\n- 이미 여러 사람이 사용하는 브랜치를 합칠 때\n- “이 브랜치에서 이 기능이 들어왔다”는 이력을 남기고 싶을 때\n- PR/MR 병합 시 팀 규칙으로 `merge commit`을 요구할 때\n- 커밋 역사를 크게 바꾸고 싶지 않을 때\n\n예시:\n\n```bash\ngit checkout main\ngit merge --no-ff feature/login\n```\n\n---\n\n### `rebase`가 좋은 경우\n\n- 아직 push하지 않은 개인 작업 브랜치를 정리할 때\n- `main`이 최신이 되었고, 내 브랜치를 최신 `main` 위에 올리고 싶을 때\n- 커밋 이력을 깔끔하게 만들고 싶을 때\n- 사소한 커밋을 하나로 합치고 싶을 때\n\n예시:\n\n```bash\ngit checkout feature/login\ngit rebase main\n```\n\n정리용 예시:\n\n```bash\ngit checkout feature/login\ngit rebase -i HEAD~4\n```\n\n---\n\n## 12. 실무에서 자주 쓰는 흐름\n\n### 개인 기능 브랜치를 만들고 최신 main 기준 유지\n\n```bash\ngit checkout main\ngit pull origin main\ngit checkout -b feature/login\n```\n\n작업 후 커밋:\n\n```bash\ngit add .\ngit commit -m \"Add login form\"\ngit commit -m \"Fix login validation\"\ngit commit -m \"Add tests\"\n```\n\nmain에 최신 변경이 생겼다면:\n\n```bash\ngit checkout main\ngit pull origin main\ngit checkout feature/login\ngit rebase main\n```\n\n충돌 해결 후:\n\n```bash\ngit add .\ngit rebase --continue\n```\n\n원격 브랜치가 이미 있고, rebase로 history가 바뀌었다면:\n\n```bash\ngit push --force-with-lease origin feature/login\n```\n\n마지막에 main에 합칠 때는 팀 규칙에 따라 merge 또는 squash merge를 사용합니다.\n\n```bash\ngit checkout main\ngit merge --no-ff feature/login\n```\n\n---\n\n## 13. 한 줄 요약\n\n```bash\ngit merge feature\n```\n\n는 **브랜치 이력을 남기며 합치는 방식**입니다.\n\n```bash\ngit rebase main\n```\n\n는 **내 커밋을 main 뒤에 다시 붙여 이력을 깔끔하게 만드는 방식**입니다.\n\n실무에서는 보통 이렇게 정리할 수 있습니다.\n\n```text\n개인 브랜치를 깔끔하게 만들고 싶다: rebase\n팀이 함께 보는 브랜치를 합친다: merge\n```",
+    "thinking": "We need answer in Korean. User asks: git에서 rebase와 merge의 차이를 명령어 예시와 함께 한국어로 설명해줘. System says no hanja when Korean. Must avoid hanja, no parenthesized hanja. Need final Korean only? Could include English command terms okay. Need detailed with command examples. Ensure no Chinese characters. Avoid hanja words? It says hanja only for Chinese characters; Korean hanjae words in hangul okay. Avoid writing like (仁). Good.\n\nNeed explain differences. Include merge: git merge feature, creates merge commit, preserves branch topology, non-linear history. Rebase: git rebase main then feature replays commits, linear history, rewrite history, dangerous if shared. Examples:\ngit checkout feature\ngit pull origin main\ngit rebase main\nresolve conflicts:\nedit files\ngit add .\ngit rebase --continue\nabort git rebase --abort\nMerge:\ngit checkout main\ngit merge feature --no-ff -m \"Merge feature\"\nOr feature merge main.\nMaybe explain fast-forward vs no-ff. When to use: personal branch rebase; shared branch merge. Team policies. Interactive rebase: git rebase -i main. Force push: git push --force-with-lease. Need no hanja.\n\nNeed final with no hanja. Ensure no parentheses? Parentheses fine. But not Chinese chars. Use Korean words. Maybe include table. Table okay. Use commands in code blocks.\n\nCheck no Hanja: \"병기\" okay? no. Avoid \"합병\"? Korean. \"변경\". No hanja.\n\nFinal in Korean.\n",
+    "han_answer": 0,
+    "han_thinking": 1,
+    "han_gloss": 0,
+    "han_inline": 0,
+    "paren_repeat": 0,
+    "alt_reading": 0,
+    "alt_latin": 0,
+    "other_scripts": {},
+    "tokens": 2784,
+    "tok_per_s": 56.3,
+    "examples_answer": [],
+    "examples_thinking": [
+     "writing like (仁). Good.  Need"
+    ],
+    "stop": "end_turn",
+    "headers": {},
+    "expected": [
+     "git rebase",
+     "git merge"
+    ],
+    "ok": true
+   },
+   {
+    "id": "ko_http",
+    "question": "HTTP 상태 코드 404와 500의 차이를 설명하고, curl로 확인하는 명령을 알려줘.",
+    "answer": "- **404**: 서버는 정상적으로 응답했지만, 요청한 URL 경로에 해당하는 페이지나 자원이 없다는 의미입니다. URL 오타, 삭제된 페이지, 라우팅 누락 등에서 발생할 수 있습니다.\n- **500**: 서버가 요청을 처리하던 중 내부 오류가 났다는 의미입니다. 서버 코드 오류, DB 연결 실패, 예외 처리 실패 등에서 발생할 수 있습니다.\n\n`curl`로 상태 코드만 확인하는 명령:\n\n```bash\ncurl -sS -o /dev/null -w '%{http_code}\\n' https://example.com/missing-path\n```\n\n응답 헤더까지 포함해 확인하려면:\n\n```bash\ncurl -i https://example.com/missing-path\n```\n\n`HEAD` 요청으로 확인하려면:\n\n```bash\ncurl -I https://example.com/missing-path\n```\n\nURL을 실제로 테스트하려는 경로로 바꾸면 됩니다.",
+    "thinking": "We need answer in Korean without Hanja. User asks: Explain difference between HTTP status code 404 and 500, and give curl command to check. We already called. Need final answer. Include no Hanja. Could include English terms/curl commands. Explain 404 Not Found client/server says resource missing; 500 Internal Server Error server error. curl commands: -i -sS -o /dev/null -w for code, example for 404 and 500 maybe. Also show how to see status only: curl -I -sS -o /dev/null -w '%{http_code}\\n' URL. Maybe for POST with data? Provide command for checking status code and headers. Mention -I only HEAD may not be supported; use GET -o /dev/null for full request. Maybe simulate? Could mention local error pages. Need be concise. Ensure no Hanja characters. Check Korean: HTTP, curl ok. Avoid hanja. No parenthetical Hanja. Use 한글. Also ensure not using 漢字. \"한자\" itself okay. Maybe \"500\" and \"404\". Let's craft with commands:\n\n# 상태 코드만 확인\ncurl -s -o /dev/null -w '%{http_code}\\n' http://example.com/missing\ncurl -s -o /dev/null -w '%{http_code}\\n' http://example.com/broken\n\n# 응답 헤더 확인\ncurl -i http://example.com/missing\ncurl -I http://example.com/missing\n\n# POST also: curl -s -o /dev/null -w '%{http_code}\\n' -X POST http://example.com/api\n\nExplain difference:\n404: 서버는 정상 작동하지만 요청한 경로/리소스 없음, URL 오탈자, 리소스 삭제, 라우팅 누락. 클라이언트 수정, 링크 수정, URL 확인.\n500: 서버가 요청 처리 중 오류, 애플리케이션 예외, DB 연결 실패, 서버 코드 오류. 서버측 로그 확인 필요.\n\nCould include -v for verbose, -s silent, -L follow redirect, --fail-with-body? For curl check command: maybe curl -sI ...? Use --head? Better robust:\ncurl -sS -o /dev/null -w 'status=%{http_code}\\n' https://example.com\nIf want headers: curl -sS -D - -o /dev/null -w ...\nCould mention -I uses HEAD only. If server requires GET, use -o /dev/null.\n\nNeed no Hanja. Ensure not accidentally hanja. Use \"응답\", \"경로\", \"오류\". Good.\n\nDouble-check if \"HTTP\" English ok. No hanja.\n\nPotential final format Korean:\n\"- 404 Not Found: ...\"\nEnglish term maybe ok. Could say 404는 서버가 요청을 이해했지만 URL 경로를 찾을 수 없다는 의미. \"URL\" ok.\n\nNeed include \"curl로 확인하는 명령\".\n\nCould answer:\n```bash\n# 상태 코드만 확인 (GET)\ncurl -sS -o /dev/null -w '%{http_code}\\n' http://example.com/missing-path\n```\nFor 500? cannot guarantee; just command generic. Also if want verbose:\n```bash\ncurl -i http://example.com/missing-path\ncurl -i http://example.com/server-error-path\n```\nBut 500 path example not predictable. Could mention replace URL.\n\nNeed maybe distinguish from curl exit code. Add note: curl exit code is connection level; http code via -w.\n\nNo Hanja.\n",
+    "han_answer": 0,
+    "han_thinking": 2,
+    "han_gloss": 0,
+    "han_inline": 0,
+    "paren_repeat": 0,
+    "alt_reading": 0,
+    "alt_latin": 0,
+    "other_scripts": {},
+    "tokens": 990,
+    "tok_per_s": 25.0,
+    "examples_answer": [],
+    "examples_thinking": [
+     "ure not using 漢字. \"한자\" itself"
+    ],
+    "stop": "end_turn",
+    "headers": {},
+    "expected": [
+     "curl",
+     "404",
+     "500"
+    ],
+    "ok": true
+   }
+  ],
+  "route": "messages",
+  "system_prompt": null
+ },
+ "S8": {
+  "questions": [
+   {
+    "id": "ko_listcomp",
+    "question": "파이썬 리스트 컴프리헨션을 예제 코드와 함께 설명해줘.",
+    "answer": "파이썬 리스트 컴프리헨션은 리스트를 만들 때 사용하는 간결한 구문입니다.\n\n```python\n[표현식 for 요소 in 반복 대상]\n```\n\n기본 예제는 아래와 같습니다.\n\n```python\nsquares = [x * x for x in range(5)]\nprint(squares)\n# [0, 1, 4, 9, 16]\n```\n\n위 코드는 `range(5)`의 각 값을 `x`로 받아 제곱한 리스트를 만듭니다.\n\n---\n\n조건을 넣을 수도 있습니다.\n\n```python\nnumbers = [1, 2, 3, 4, 5, 6]\nevens = [n for n in numbers if n % 2 == 0]\nprint(evens)\n# [2, 4, 6]\n```\n\n조건문 `if`는 `for` 뒤에 와서 조건에 맞는 요소만 선택합니다.\n\n---\n\n값을 바꾸는 조건도 사용할 수 있습니다.\n\n```python\nresult = [x if x % 2 == 0 else -x for x in range(1, 6)]\nprint(result)\n# [-1, 2, -3, 4, -5]\n```\n\n이 경우에는 `표현식 if 조건 else 다른 표현식 for ...` 형태를 사용합니다.\n\n---\n\n중첩 리스트에서 값을 뽑을 때도 쓸 수 있습니다.\n\n```python\nmatrix = [\n    [1, 2, 3],\n    [4, 5, 6],\n    [7, 8, 9]\n]\n\nflat = [num for row in matrix for num in row]\nprint(flat)\n# [1, 2, 3, 4, 5, 6, 7, 8, 9]\n```\n\n중첩 리스트 컴프리헨션은 읽기 어려울 수 있으므로 너무 복잡하면 일반 `for` 반복문을 쓰는 것이 더 좋습니다.\n\n---\n\n간단히 정리하면 다음과 같습니다.\n\n```python\n# 모든 값\n[x for x in iterable]\n\n# 조건에 맞는 값만\n[x for x in iterable if condition]\n\n# 조건에 따라 값 변경\n[a if condition else b for x in iterable]\n\n# 중첩 반복\n[x for row in matrix for x in row]\n```\n\n리스트 컴프리헨션은 짧고 명확할 때 사용하면 좋습니다.",
+    "thinking": "We need answer in Korean. User asks: \"파이썬 리스트 컴프리헨션을 예제 코드와 함께 설명해줘.\" We must obey no Chinese chars. Could use English terms/code okay. Need provide explanation with examples. Final only Korean, no hanja in parentheses. Ensure not use non-Korean/English words other than code? English terms okay: list comprehension? They said English terms, abbreviations, code, commands, file names, markdown ok. Use English words okay? \"list comprehension\" English okay. Avoid Chinese characters. Maybe \"파이썬 리스트 컴프리헨션\". Provide examples, syntax, nested, conditional, dict/set comp maybe. Need be clear.\n\nDouble-check: no hanja. No Chinese characters. If mention words? Don't use Japanese/Vietnamese/Chinese non-English. Use Korean. Could include English terms list comprehension, for, if, in. Markdown code blocks. No parentheses containing Hanja. Also avoid any CJK punctuation? Not issue.\n\nPotential final:\n# 파이썬 리스트 컴프리헨션\n리스트 컴프리헨션은 리스트를 만드는 간결한 표현식...\n기본 문법 [expr for item in iterable]\nif [expr for item in iterable if condition]\nnested [[... for ... for ...]\nExamples.\nMaybe mention when to avoid too complex.\n\nNeed ensure \"예제 코드와 함께\". Good.\n\nNeed final in Korean only. No Chinese chars. Use code blocks with Python. English in code ok. Markdown ok. Use code. Let's craft thorough but not too long. Ensure no hanja. Words like \"반복 가능한 객체\" (iterable). English iterable ok? It says English terms okay. But maybe keep Korean. \"이터러블\" is transliteration? not Chinese/Japanese. okay. Could use 반복 대상. \"조건문\", \"표현식\". Avoid \"리스트 내포\" maybe hanja? 내포 is Korean hanja-derived but written Korean okay. Rule only Chinese chars. Fine.\n\nCheck code for any non Korean English only. Good.\n\nPotential final:\n파이썬 리스트 컴프리헨션은 ...\n```python\nsquares = [x * x for x in range(5)]\nprint(squares)\n```\nOut maybe not necessary.\n\nBasic: numbers = [1,2,3,4,5]; evens = [n for n in numbers if n % 2 == 0]\n\nNested: matrix -> [num for row in matrix for num in row]\nConditional: [x if x % 2 == 0 else -x for x in range(1,6)]\nDictionary? User specifically list comprehension. Could mention briefly. Need maybe mention \"리스트 컴프리헨션과 딕셔너리 컴프리헨션\". But keep focus.\n\nAdd caution: complex nested condition hard to read.\n\nNeed ensure no Hanja: e.g. \"문법\" okay Korean. \"코드\" okay. \"예제\" okay. \"함수\" Korean. \"값\" Korean. \"문자열\" Korean. \"연산\" Korean. \"객체\" Korean. \"중첩\" maybe hanja-derived but no characters. Rule says no Chinese characters, not avoid hanja words? They specifically \"한자(중국 글자)는 쓰지 않습니다. 한자어는 한글로만 적고, 괄호 안에 한자를 병기하지 않습니다.\" So okay.\n\nNeed final.\n",
+    "han_answer": 0,
+    "han_thinking": 0,
+    "han_gloss": 0,
+    "han_inline": 0,
+    "paren_repeat": 0,
+    "alt_reading": 0,
+    "alt_latin": 0,
+    "other_scripts": {},
+    "tokens": 1260,
+    "tok_per_s": 38.1,
+    "examples_answer": [],
+    "examples_thinking": [],
+    "stop": "end_turn",
+    "headers": {},
+    "expected": [
+     "for",
+     "in",
+     "```"
+    ],
+    "ok": true
+   },
+   {
+    "id": "ko_git",
+    "question": "git에서 rebase와 merge의 차이를 명령어 예시와 함께 한국어로 설명해줘.",
+    "answer": "`git merge`와 `git rebase`는 둘 다 브랜치 간 변경 사항을 합치는 명령어지만, **이력과 작업 방식**이 다릅니다.\n\n---\n\n## 1. `merge`: 브랜치 이력을 그대로 합침\n\n`merge`는 현재 브랜치에 다른 브랜치의 변경 사항을 합칠 때, **두 브랜치의 이력을 유지하면서 병합 커밋**을 생성할 수 있습니다.\n\n### 예시\n\n`main`과 `feature` 브랜치가 있다고假设하겠습니다.\n\n```bash\ngit checkout main\ngit merge feature\n```\n\n이력 개념상으로는 대략 이렇게 됩니다.\n\n```text\n      A---B---C feature\n     /         \\\nD---E-----------F main\n```\n\n- `feature` 브랜치의 작업 이력이 남아 있음\n- 병합 시 `merge commit`이 생길 수 있음\n- 실제 협업에서 원본 이력을 보존하기 좋음\n\n---\n\n## 2. `rebase`: 브랜치를 새로운 base로 옮김\n\n`rebase`는 현재 브랜치의 커밋을 **다른 브랜치의 최신 상태 뒤에 다시 쌓아 올리듯이** 옮깁니다.\n\n### 예시\n\n`feature` 브랜치를 최신 `main` 위에 다시 붙이고 싶을 때\n\n```bash\ngit checkout feature\ngit rebase main\n```\n\n이력 개념상으로는 이렇게 바뀝니다.\n\n```text\nD---E---C' feature\n     \\\n      A---B\n```\n\n원래는 `A`, `B`가 `feature` 브랜치에 있었지만, `main`의 최신 커밋인 `E` 뒤에 `C'`, `D'`처럼 새로 쌓이는 것처럼 이력이 정리됩니다.\n\n- 이력이 깔끔한 직선형으로 정리됨\n- 병합 커밋이 줄어듦\n- 다만 커밋 해시가 새로 생기는 경우가 많음\n\n---\n\n## 3. 핵심 차이\n\n| 구분 | `merge` | `rebase` |\n|---|---|---|\n| 목적 | 변경 사항을 합침 | 브랜치를 최신 base 위에 다시 올림 |\n| 이력 | 병합 이력 포함 | 더 깔끔한 직선 이력 |\n| 커밋 | 기존 커밋 유지 가능 | 새 커밋처럼 재작성될 수 있음 |\n| 협업 안전성 | 상대적으로 안전 | 공유 브랜치에서 주의 필요 |\n| 충돌 처리 | 한 번에 병합 충돌 처리 가능 | 커밋 단위로 충돌이 반복될 수 있음 |\n\n---\n\n## 4. 실제 사용 예시\n\n### 예시 1: 기능 브랜치를 main에 합칠 때\n\n```bash\ngit checkout main\ngit pull origin main\ngit merge feature\n```\n\n이 방식은 가장 일반적이고 안전합니다.\n\n---\n\n### 예시 2: 내 기능 브랜치를 최신 main 기준으로 업데이트할 때\n\n```bash\ngit checkout feature\ngit fetch origin\ngit rebase origin/main\n```\n\n이 경우 `feature` 브랜치는 최신 `main` 뒤에 다시 쌓이게 됩니다.\n\n---\n\n### 예시 3: rebase 중 충돌이 생겼을 때\n\n```bash\ngit rebase main\n```\n\n충돌이 발생하면 수동으로 수정 후\n\n```bash\ngit add .\ngit rebase --continue\n```\n\n포기가 필요하면\n\n```bash\ngit rebase --abort\n```\n\n---\n\n## 5. 주의: 이미 push한 브랜치에서 rebase\n\n`rebase`는 커밋을 새로 만들 수 있기 때문에, 이미 원격에 push한 공유 브랜치에서 무조건 쓰기에는 위험합니다.\n\n특히 다른 사람과 같이 쓰는 브랜치에서는 이력이 꼬일 수 있습니다.\n\n### 강제로 push해야 할 때\n\n```bash\ngit push --force-with-lease\n```\n\n`--force`보다는 `--force-with-lease`가 더 안전합니다.  \n하지만 가능하면 **혼자 쓰는 브랜치**에만 `rebase`를 쓰는 것을 추천합니다.\n\n---\n\n## 6. 언제 무엇을 쓸까?\n\n### `merge` 추천\n- 여러 사람이 같이 쓰는 브랜치\n- 실제 병합 기록을 남기고 싶을 때\n- 단순하고 안전하게 합칠 때\n\n### `rebase` 추천\n- 최신 `main` 기준으로 내 브랜치를 깔끔하게 정리할 때\n- 병합 커밋이 많아 지저분한 이력을 줄이고 싶을 때\n- 개인 작업 브랜치를 정리할 때\n\n---\n\n## 7. 한 줄 요약\n\n- `merge`는 **두 브랜치의 이력을 합쳐서 병합 기록을 남기는 방식**\n- `rebase`는 **내 커밋을 최신 base 위에 다시 쌓아 이력을 깔끔하게 만드는 방식**\n\n쉽게 말하면:\n\n```bash\ngit merge   # 이력을 보존하며 합치기\ngit rebase  # 이력을 정리해서 다시 쌓기\n```",
+    "thinking": "We need answer in Korean. User asks: git rebase and merge difference with command examples. We can explain clearly. No hanja. Need include command examples. Could mention merge preserves branch history, rebase rewrites commits, commands. Also when to use each, warnings. Ensure Korean only, English terms allowed. Need final only.\n",
+    "han_answer": 2,
+    "han_thinking": 0,
+    "han_gloss": 0,
+    "han_inline": 2,
+    "paren_repeat": 0,
+    "alt_reading": 0,
+    "alt_latin": 0,
+    "other_scripts": {},
+    "tokens": 1130,
+    "tok_per_s": 31.0,
+    "examples_answer": [
+     "ture` 브랜치가 있다고假设하겠습니다.  ```ba"
+    ],
+    "examples_thinking": [],
+    "stop": "end_turn",
+    "headers": {},
+    "expected": [
+     "git rebase",
+     "git merge"
+    ],
+    "ok": true
+   },
+   {
+    "id": "ko_http",
+    "question": "HTTP 상태 코드 404와 500의 차이를 설명하고, curl로 확인하는 명령을 알려줘.",
+    "answer": "HTTP 상태 코드 404와 500의 차이는 간단히 다음과 같습니다.\n\n## 차이점\n\n### 404\n- 뜻: 요청한 경로 또는 자원을 찾을 수 없음\n- 주로 원인: 잘못된 URL, 파일 또는 페이지 삭제, 경로 변경, 라우팅 설정 누락\n- 특징: 서버 자체는 정상적으로 동작하고 있으나, 요청 대상이 없는 경우\n\n### 500\n- 뜻: 서버 내부 오류\n- 주로 원인: 코드 예외, DB 오류, 설정 오류, 서버 리소스 부족, 권한 문제\n- 특징: 서버가 요청을 처리하는 과정에서 문제가 생겨 정상 응답을 만들지 못함\n\n---\n\n## curl로 확인하는 명령\n\n### HTTP 상태 코드만 보기\n\n```bash\ncurl -s -o /dev/null -w '%{http_code}\\n' https://example.com\n```\n\n### 응답 헤더와 본문 보기\n\n```bash\ncurl -i https://example.com\n```\n\n### 404가 나올 경로로 확인하기\n\n```bash\ncurl -i https://example.com/nonexistent\n```\n\n상태 코드만 확인하려면:\n\n```bash\ncurl -s -o /dev/null -w '%{http_code}\\n' https://example.com/nonexistent\n```\n\n### 500을 확인하는 방법\n\n500은 서버가 실제로 오류를 발생시키는 경로가 있어야 확인됩니다.  \n테스트용 서비스에서는 아래처럼 확인할 수 있습니다.\n\n```bash\ncurl -i https://httpbin.org/status/500\n```\n\n상태 코드만 확인하려면:\n\n```bash\ncurl -s -o /dev/null -w '%{http_code}\\n' https://httpbin.org/status/500\n```\n\n---\n\n## 참고: 404/500을 오류로 처리하려면\n\n`curl`은 기본 상태에서 HTTP 상태 코드가 404나 500이어도 종료 코드가 성공일 수 있습니다.  \n원치 않는 응답이면 실패로 처리하려면 `-f` 또는 `--fail` 옵션을 사용합니다.\n\n```bash\ncurl -s -f -o /dev/null -w '%{http_code}\\n' https://example.com\n```\n\n이 경우 404나 500이 나오면 `curl`은 비정상 종료 코드로 종료될 수 있습니다.",
+    "thinking": "We need answer in Korean, no Chinese characters, no other language words except English terms allowed? User asks explain difference between HTTP status codes 404 and 500, and command to check with curl. Need satisfy. Need think. Need ensure no Hanja. Use Korean only. English terms like HTTP, curl OK. Maybe examples URLs. Commands: curl -i URL; check status: curl -s -o /dev/null -w \"%{http_code}\\n\" https://example.com; to test 404 nonexistent path, 500 maybe cannot guarantee, use server that returns 500 or own server. Could show curl -I? Need explain. Maybe mention 404 Not Found client request resource missing; 500 Internal Server Error server-side error. Difference responsibility and typical causes. Commands:\ncurl -i https://example.com/ -> 200\ncurl -i https://example.com/nonexistent-page -> 404\ncurl -sI -o /dev/null -w \"%{http_code}\\n\" ... for status only\ncurl -s -o /dev/null -w \"%{http_code}\\n\" ... -X GET\nFor 500, if you have endpoint known error: curl -i https://your-domain/error ; or locally:\npython -m http.server? That returns 404 but not 500. Could use a simple Flask? But command? Could say 500은 서버가 일부러 오류를 내는 URL이 필요, 또는 로컬에서 Flask로 500을 보내는 예:\npython - <<'PY' ... maybe okay. But user likely wants curl command. Need keep concise but thorough. Ensure no Chinese characters. Need avoid \"내\" okay? no issue. Need not mention hanja. Need not use Chinese-Japanese. Use \"예\" okay Korean. English terms allowed.\nCheck for any Chinese characters accidentally? Use only Hangul, English. Maybe \"URL\" English. \"HTTP\" English. \"curl\" English.\nPotential answer:\n404는 클라이언트가 요청한 경로/자원을 서버가 찾을 수 없다는 뜻. 보통 오타, 경로 변경, 파일 삭제, 라우팅 누락. 서버 자체는 동작.\n500은 서버가 요청 처리 중 예상치 못한 오류로 응답을 못 만들었다는 뜻. 보통 코드 예외, DB 오류, 설정 오류, 권한/디스크 문제. 서버 동작/배포/환경 점검 필요.\n\ncurl 확인:\n- 상태 코드만:\ncurl -s -o /dev/null -w '%{http_code}\\n' https://example.com\n- 헤더/본문 포함:\ncurl -i https://example.com\n- 404 확인:\ncurl -i https://example.com/존재하지-않는-경로\n- 500은 대상 서버가 500을 반환하는 URL이 있어야 확인. 예:\ncurl -i https://your-site/error-endpoint\nIf testing local Flask:\ncreate app.py with route /error returns 500, run python app.py, curl -i http://127.0.0.1:5000/error.\nBut maybe too long. Need command only. Could include one-liner for Flask not installed? Maybe python -m? No.\nCould show using netcat to send malformed? But to get 500 need server endpoint. Maybe use httpbin.org/status/500? That's external service. curl -i https://httpbin.org/status/500. That's a known URL returns 500. But relying on third party. Use as example:\ncurl -i https://httpbin.org/status/500\nFor 404: curl -i https://httpbin.org/status/404. But if no internet maybe local.\nCould also show with -w:\ncurl -s -o /dev/null -w '%{http_code}\\n' https://httpbin.org/status/404\ncurl -s -o /dev/null -w '%{http_code}\\n' https://httpbin.org/status/500\n\nNeed note if using https, -k? not necessary. Maybe include -L if redirects. Need not.\nNeed mention exit code? curl by default exits 0 even HTTP error; to fail on >=400: --fail-with-body or -f? curl --fail. Command: curl -i --fail-with-body URL? Need mention -f. For script checking: curl -sf -o /dev/null -w '%{http_code}\\n' or if error fail. But -f suppresses body and exits 22. Could include.\nNeed ensure no \"코드\" okay. \"상태 코드\". \"서버\". Good.\nNeed final Korean only. Also user requested \"한자(중국 글자)는 쓰지 않습니다.\" We must comply. No Chinese. Need avoid terms with Chinese chars? In Hangul only.\nPotential final:\nHTTP 상태 코드 404와 500의 차이\n- 404 Not Found ... But Not Found English okay.\nMaybe avoid \"Not Found\"? English allowed. It's okay. But maybe better Korean: 404는 자원을 찾지 못했다는 응답. 500은 서버 내부 오류.\n\nCommands:\n1) HTTP 상태 코드만 확인:\ncurl -s -o /dev/null -w '%{http_code}\\n' https://example.com\n2) 응답 헤더와 본문 확인:\ncurl -i https://example.com\n3) 404가 나올 만한 경로로 확인:\ncurl -i https://example.com/nonexistent\ncurl -s -o /dev/null -w '%{http_code}\\n' https://example.com/nonexistent\n4) 500을 확인할 때는 서버가 500을 보내는 경로가 필요:\ncurl -i https://httpbin.org/status/500\ncurl -s -o /dev/null -w '%{http_code}\\n' https://httpbin.org/status/500\n\n5) 스크립트에서 4xx/5xx를 오류로 처리:\ncurl -s -f -o /dev/null -w '%{http_code}\\n' https://example.com\nBut if -f and non 2xx, exit non-zero. But if you want output code even error? -s -o -w; -f exits 22 but w still? yes. Need maybe --fail-with-body newer. Use -f.\n\nNeed maybe explain curl default doesn't fail on 404/500 unless -f/--fail. Important.\nNeed maybe use \"응답\" \"경로\" \"본문\". No Hanja. Need ensure \"스크립트\" okay loanword. \"exit code\" maybe English. Could use \"종료 코드\".\nNeed no Chinese. Need final.\n",
+    "han_answer": 0,
+    "han_thinking": 0,
+    "han_gloss": 0,
+    "han_inline": 0,
+    "paren_repeat": 0,
+    "alt_reading": 0,
+    "alt_latin": 0,
+    "other_scripts": {},
+    "tokens": 1983,
+    "tok_per_s": 51.1,
+    "examples_answer": [],
+    "examples_thinking": [],
+    "stop": "end_turn",
+    "headers": {},
+    "expected": [
+     "curl",
+     "404",
+     "500"
+    ],
+    "ok": true
+   }
+  ],
+  "route": "messages",
+  "system_prompt": null
+ },
+ "S9": {
+  "questions": [
+   {
+    "id": "ko_listcomp",
+    "question": "파이썬 리스트 컴프리헨션을 예제 코드와 함께 설명해줘.",
+    "answer": "파이썬 리스트 컴프리헨션은 리스트를 간단하고 빠르게 만들 때 쓰는 표현식입니다. 기존 반복문 `for`를 짧게 한 줄로 쓸 수 있습니다.\n\n기본 형식은 다음과 같습니다.\n\n```python\n[표현식 for 변수 in 순환 가능한 데이터]\n```\n\n## 1. 기본 예제\n\n### 기존 `for`문 방식\n\n```python\nnumbers = [1, 2, 3, 4, 5]\nsquares = []\n\nfor n in numbers:\n    squares.append(n ** 2)\n\nprint(squares)\n```\n\n실행 결과:\n\n```python\n[1, 4, 9, 16, 25]\n```\n\n### 리스트 컴프리헨션 방식\n\n```python\nnumbers = [1, 2, 3, 4, 5]\nsquares = [n ** 2 for n in numbers]\n\nprint(squares)\n```\n\n실행 결과:\n\n```python\n[1, 4, 9, 16, 25]\n```\n\n`n ** 2`는 `n`을 제곱한다는 뜻입니다.  \n`for n in numbers`는 `numbers` 리스트의 값을 하나씩 `n`에 넣는다는 뜻입니다.\n\n---\n\n## 2. 조건을 넣는 방법\n\n리스트 컴프리헨션에는 `if`를 넣을 수 있습니다.\n\n기본 형식:\n\n```python\n[표현식 for 변수 in 순환 가능한 데이터 if 조건]\n```\n\n### 예제: 홀수만 고르기\n\n```python\nnumbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]\nodd_numbers = [n for n in numbers if n % 2 == 1]\n\nprint(odd_numbers)\n```\n\n실행 결과:\n\n```python\n[1, 3, 5, 7, 9]\n```\n\n설명:\n\n- `n % 2 == 1`은 `n`을 2로 나눈 나머지가 1이라는 뜻입니다.\n- 즉, 홀수라는 뜻입니다.\n- 조건이 참인 값만 리스트에 포함됩니다.\n\n---\n\n## 3. 조건이 참일 때와 거짓일 때 값을 다르게 넣기\n\n값의 선택 기준을 바꾸고 싶으면 조건식을 표현식 안에 쓸 수 있습니다.\n\n형식:\n\n```python\n[참일 때 값 if 조건 else 거짓일 때 값 for 변수 in 순환 가능한 데이터]\n```\n\n### 예제: 홀수는 그대로, 짝수는 음수로 변환\n\n```python\nnumbers = [1, 2, 3, 4, 5]\nresult = [n if n % 2 == 1 else -n for n in numbers]\n\nprint(result)\n```\n\n실행 결과:\n\n```python\n[1, -2, 3, -4, 5]\n```\n\n---\n\n## 4. 문자열 처리 예제\n\n### 예제: 대문자로 만들기\n\n```python\nnames = [\"alice\", \"bob\", \"charlie\"]\nupper_names = [name.upper() for name in names]\n\nprint(upper_names)\n```\n\n실행 결과:\n\n```python\n[\"ALICE\", \"BOB\", \"CHARLIE\"]\n```\n\n### 예제: 특정 조건을 만족하는 값만 처리하기\n\n```python\nscores = [80, 55, 70, 95, 42]\npassed = [score for score in scores if score >= 60]\n\nprint(passed)\n```\n\n실행 결과:\n\n```python\n[80, 70, 95]\n```\n\n---\n\n## 5. 중첩 리스트 컴프리헨션\n\n안과 밖에 `for`를 둘 이상 사용할 수 있습니다.\n\n형식:\n\n```python\n[표현식 for 바깥 변수 in 바깥 순환 for 안쪽 변수 in 안쪽 순환]\n```\n\n### 예제: 2차원 리스트 만들기\n\n```python\nmatrix = [[j for j in range(3)] for i in range(3)]\n\nprint(matrix)\n```\n\n실행 결과:\n\n```python\n[[0, 1, 2],\n [0, 1, 2],\n [0, 1, 2]]\n```\n\n### 기존 `for`문과 비교\n\n리스트 컴프리헨션:\n\n```python\nmatrix = [[j for j in range(3)] for i in range(3)]\n```\n\n기존 `for`문:\n\n```python\nmatrix = []\n\nfor i in range(3):\n    row = []\n\n    for j in range(3):\n        row.append(j)\n\n    matrix.append(row)\n```\n\n둘 다 같은 결과를 만듭니다.\n\n---\n\n## 6. 딕셔너리를 리스트로 변환하는 예제\n\n```python\nperson = {\"name\": \"홍길동\", \"age\": 30, \"city\": \"서울\"}\n\nitems = [f\"{key}: {value}\" for key, value in person.items()]\n\nprint(items)\n```\n\n실행 결과:\n\n```python\n[\"name: 홍길동\", \"age: 30\", \"city: 서울\"]\n```\n\n---\n\n## 7. 리스트 컴프리헨션이 더 짧은 예제\n\n### 기존 방식\n\n```python\nwords = [\"apple\", \"banana\", \"cherry\"]\nfirst_letters = []\n\nfor word in words:\n    first_letters.append(word[0])\n\nprint(first_letters)\n```\n\n### 리스트 컴프리헨션 방식\n\n```python\nwords = [\"apple\", \"banana\", \"cherry\"]\nfirst_letters = [word[0] for word in words]\n\nprint(first_letters)\n```\n\n실행 결과:\n\n```python\n[\"a\", \"b\", \"c\"]\n```\n\n---\n\n## 8. 언제 사용하면 좋은가?\n\n리스트 컴프리헨션은 다음과 같은 경우에 잘 맞습니다.\n\n- 리스트를 만들어야 할 때\n- 각 항목에 간단한 변환을 적용할 때\n- 조건에 맞는 항목만 고를 때\n- 코드를 짧고 읽기 쉽게 쓰고 싶을 때\n\n예:\n\n```python\nnumbers = [1, 2, 3, 4, 5]\nresult = [n * 2 for n in numbers if n % 2 == 0]\n```\n\n이 코드는 짝수만 2배로 만들어 리스트로 만듭니다.\n\n실행 결과:\n\n```python\n[4, 8]\n```\n\n---\n\n## 9. 언제 피하면 좋은가?\n\n리스트 컴프리헨션이 너무 길어지면 오히려 읽기 어려워집니다.\n\n예를 들어 이런 방식은 피하는 편이 좋습니다.\n\n```python\nresult = [\n    x ** 2\n    for x in numbers\n    if x > 0\n    if x % 2 == 0\n    for y in something(x)\n    if y < x\n]\n```\n\n이렇게 복잡한 경우는 일반 `for`문을 사용하는 것이 더 명확합니다.\n\n```python\nresult = []\n\nfor x in numbers:\n    if x > 0 and x % 2 == 0:\n        for y in something(x):\n            if y < x:\n                result.append(x ** 2)\n```\n\n---\n\n## 10. 핵심 정리\n\n리스트 컴프리헨션은 리스트를 만드는 축약 표현입니다.\n\n```python\n[값 for 변수 in 리스트]\n```\n\n조건 포함:\n\n```python\n[값 for 변수 in 리스트 if 조건]\n```\n\n참/거짓 선택 포함:\n\n```python\n[참일 때 값 if 조건 else 거짓일 때 값 for 변수 in 리스트]\n```\n\n가장 쉬운 예:\n\n```python\nnumbers = [1, 2, 3, 4, 5]\neven_squares = [n ** 2 for n in numbers if n % 2 == 0]\n\nprint(even_squares)\n```\n\n실행 결과:\n\n```python\n[4, 16]\n```\n\n즉, 짝수만 골라서 제곱한 리스트를 한 줄로 만들었습니다.",
+    "thinking": "We need answer in Korean. User asks: explain Python list comprehensions with example code. Need comply: Korean, no Hanja, no non-Korean/English words mixed. English terms OK. Need final only. Ensure no Chinese characters. Could include markdown code blocks. Explain syntax, examples, nested, with if, dict/set/gen maybe mention. Avoid Hanja in Korean text. Need be careful not to include any Chinese characters. Could avoid \"列表\"? no. Use 한글. Need maybe not mention. Let's craft concise but thorough.\n",
+    "han_answer": 0,
+    "han_thinking": 2,
+    "han_gloss": 0,
+    "han_inline": 0,
+    "paren_repeat": 0,
+    "alt_reading": 0,
+    "alt_latin": 0,
+    "other_scripts": {},
+    "tokens": 1926,
+    "tok_per_s": 39.7,
+    "examples_answer": [],
+    "examples_thinking": [
+     " Could avoid \"列表\"? no. Use 한글"
+    ],
+    "stop": "end_turn",
+    "headers": {},
+    "expected": [
+     "for",
+     "in",
+     "```"
+    ],
+    "ok": true
+   },
+   {
+    "id": "ko_git",
+    "question": "git에서 rebase와 merge의 차이를 명령어 예시와 함께 한국어로 설명해줘.",
+    "answer": "# git rebase와 git merge의 차이\n\n`git merge`와 `git rebase`는 둘 다 브랜치끼리의 변경 사항을 합치는 기능입니다.  \n차이는 **브랜치 기록을 어떤 형태로 만드는지**에 있습니다.\n\n---\n\n## 1. git merge\n\n### 개념\n\n`merge`는 두 브랜치를 실제로 합쳐서 **병합 커밋**을 만들 수 있습니다.\n\n원본 커밋 기록을 크게 바꾸지 않고, 브랜치가 합쳐진 사실을 명확하게 남깁니다.\n\n### 예시\n\n`feature` 브랜치에 `main` 브랜치의 최신 변경을 가져오기:\n\n```bash\ngit checkout feature\ngit merge main\n```\n\n또는 `feature` 브랜치를 `main` 브랜치에 합치기:\n\n```bash\ngit checkout main\ngit merge feature\n```\n\n병합 커밋을 꼭 남기고 싶을 때는 이렇게 할 수 있습니다.\n\n```bash\ngit checkout main\ngit merge --no-ff feature\n```\n\n### 기록 형태\n\n예를 들어 아래처럼 브랜치가 나뉘었다고 생각해 봅시다.\n\n```text\nmain:    A --- B --- C\n                  \\\nfeature:           D --- E\n```\n\n`feature`에서 `main`을 `merge`하면:\n\n```text\nmain:    A --- B --- C --------- F\n                  \\             /\nfeature:           D --- E ----\n```\n\n`F`는 병합 커밋입니다.\n\n### 장점\n\n- 원래 커밋 기록을 그대로 보존합니다.\n- 협업 중인 브랜치에서 비교적 안전합니다.\n- 병합 사실을 기록으로 명확히 남길 수 있습니다.\n\n### 단점\n\n- 병합 커밋이 많아지면 기록이 복잡해질 수 있습니다.\n- 브랜치 흐름이 직선형으로 정리되지 않을 수 있습니다.\n\n---\n\n## 2. git rebase\n\n### 개념\n\n`rebase`는 브랜치의 커밋을 **다른 브랜치의 최신 위치 위에 다시 얹는 것처럼** 기록을 정리합니다.\n\n`merge`처럼 병합 커밋을 만들지 않고, 브랜치 기록을 더 깔끔하게 만들 수 있습니다.\n\n하지만 커밋을 다시 만들기 때문에 **커밋 해시가 바뀝니다.**  \n이 점이 중요합니다.\n\n### 예시\n\n`feature` 브랜치를 최신 `main` 위에 올리기:\n\n```bash\ngit checkout feature\ngit rebase main\n```\n\n### 기록 형태\n\n아래처럼 브랜치가 나뉘었다고 해 봅시다.\n\n```text\nmain:    A --- B --- C\n                  \\\nfeature:           D --- E\n```\n\n`feature`에서 `main`을 `rebase`하면:\n\n```text\nmain:    A --- B --- C\n                    \\\nfeature:             D' --- E'\n```\n\n`D'`, `E'`는 `D`, `E`를 `main` 위치 위에서 다시 만든 커밋입니다.  \n내용은 비슷하지만 커밋 해시는 바뀝니다.\n\n### 장점\n\n- 브랜치 기록을 직선형으로 정리할 수 있습니다.\n- 코드 리뷰나 변경 추적에서 흐름을 이해하기 쉽습니다.\n- 불필요한 병합 커밋을 줄일 수 있습니다.\n\n### 단점\n\n- 커밋 해시가 바뀌므로 이미 다른 사람과 공유된 브랜치에서는 주의해야 합니다.\n- 재작성이 끝나면 원격 브랜치에 강제 푸시를 해야 할 수 있습니다.\n- 충돌 처리가 여러 커밋에서 반복될 수 있습니다.\n\n---\n\n## 3. 충돌 발생 시 처리\n\n### merge 충돌\n\n`merge` 중에 충돌이 나면 다음처럼 해결합니다.\n\n```bash\ngit status\n```\n\n충돌 파일을 수정한 뒤:\n\n```bash\ngit add <충돌 파일>\ngit commit\n```\n\nmerge 자체는 한 번의 커밋으로 마무리됩니다.\n\n---\n\n### rebase 충돌\n\n`rebase` 중에 충돌이 나면:\n\n```bash\ngit status\n```\n\n충돌 파일을 수정한 뒤:\n\n```bash\ngit add <충돌 파일>\ngit rebase --continue\n```\n\n중간에 멈추고 싶으면:\n\n```bash\ngit rebase --abort\n```\n\n특정 커밋을 건너뛰고 싶으면:\n\n```bash\ngit rebase --skip\n```\n\n---\n\n## 4. rebase 이후 push\n\n개인 브랜치에서 `rebase`를 하면 원격 저장소의 기록과 다를 수 있습니다.\n\n이럴 때는 이렇게 푸시합니다.\n\n```bash\ngit push --force-with-lease origin feature\n```\n\n`--force-with-lease`는 원격 저장소에 다른 사람의 변경이 없는지 확인하면서 푸시하므로, 단순히 `--force`를 쓰는 것보다 안전합니다.\n\n---\n\n## 5. git pull과 함께 쓰기\n\n기본 `pull`은 `fetch` 뒤에 `merge`를 합니다.\n\n```bash\ngit pull\n```\n\n`rebase` 방식으로 가져오려면:\n\n```bash\ngit pull --rebase\n```\n\n전체 저장소에서 항상 `rebase` 방식으로 `pull`하게 하려면:\n\n```bash\ngit config --global pull.rebase true\n```\n\n---\n\n## 6. interactive rebase로 커밋 정리하기\n\n브랜치 커밋을 순서 바꾸기, 합치기, 수정하기 같은 작업을 하려면:\n\n```bash\ngit checkout feature\ngit rebase -i main\n```\n\n이 명령은 편집기에서 커밋 목록을 열어줍니다.\n\n예를 들어:\n\n```text\npick 1111 커밋 A\npick 2222 커밋 B\npick 3333 커밋 C\n```\n\n이걸 아래처럼 바꾸면:\n\n```text\npick 1111 커밋 A\nsquash 2222 커밋 B\nsquash 3333 커밋 C\n```\n\n`2222`, `3333` 커밋을 `1111` 커밋과 하나로 합칠 수 있습니다.\n\n다른 옵션:\n\n- `reword`: 커밋 메시지 수정\n- `edit`: 커밋을 직접 수정\n- `drop`: 커밋 삭제\n- `fixup`: 커밋 메시지는 버리고 합치기\n\n`reword`를 쓰고 커밋 수정을 마친 뒤에는:\n\n```bash\ngit rebase --continue\n```\n\n로 이어갑니다.\n\n---\n\n## 7. 언제 merge를 쓰고 언제 rebase를 쓰는가\n\n### merge를 추천하는 경우\n\n- 이미 다른 사람과 공유한 브랜치에 합칠 때\n- 병합 사실을 명확히 남기고 싶을 때\n- 기록을 크게 바꾸는 것이 불안할 때\n- 팀 전략이 merge를 선호할 때\n\n### rebase를 추천하는 경우\n\n- 아직 본인만 사용하는 브랜치일 때\n- 커밋 기록을 깔끔하게 정리하고 싶을 때\n- `main` 브랜치를 최신 상태로 가져와 개발하고 싶을 때\n- 리뷰 전에 작은 커밋들을 정리하고 싶을 때\n\n---\n\n## 8. 중요한 주의 사항\n\n다음은 이미 다른 사람이 쓰고 있는 브랜치에서 `rebase`를 한 뒤 강제 푸시한 경우입니다.\n\n```bash\ngit checkout feature\ngit rebase main\ngit push --force-with-lease origin feature\n```\n\n이 작업은 커밋 해시를 바꾸므로, 다른 사람이 같은 브랜치를 쓰고 있으면 문제가 생길 수 있습니다.\n\n가능하면 아래 기준으로 사용하는 것이 좋습니다.\n\n- 본인 전용 브랜치: `rebase` 가능\n- 공유된 브랜치: `merge` 우선\n- 반드시 `rebase`가 필요하면 팀원과 먼저 약속하고 진행\n\n---\n\n## 9. 한 줄 요약\n\n```bash\ngit merge main\n```\n\n브랜치를 합치면서 병합 사실을 기록에 남깁니다.\n\n```bash\ngit rebase main\n```\n\n내 브랜치 커밋을 `main` 최신 위치 위에 다시 얹어 기록을 정리합니다.",
+    "thinking": "We need answer in Korean. User asks: git rebase vs merge difference with command examples. Also system says no hanja, no foreign non-Korean mixed except English terms etc. Need avoid hanja. Need likely provide clear explanation. Need maybe mention commands.\n\nNeed ensure Korean only no Chinese characters. English allowed. Use markdown. Need explain git merge, git rebase, differences, pros cons, examples, common commands, caution. Ensure no hanja. Check for Chinese characters. Avoid terms maybe \"합치기\" \"되감기\"? Use Korean. Use English terms git merge, rebase. No hanja in parentheses. Avoid Japanese etc. Need not use \"차이\" maybe fine. Could include diagrams. Need ensure no non-Korean non-English words? English terms okay. Markdown okay. No hanja. Need maybe command examples:\ngit checkout feature\ngit merge main\ngit checkout feature\ngit rebase main\ngit rebase --abort\ngit rebase --continue\ngit push --force-with-lease\n\nNeed explain history graph: merge creates merge commit and preserves branch commits. rebase rewrites commits on top of main, linear history. Use when safe: personal branch not shared. Shared history rewrite problematic.\n\nNeed maybe include \"git merge --no-ff\" to preserve branch. \"git pull --rebase\". \"git rebase -i main\" interactive. Need include conflict resolution:\n# git status\nedit files\ngit add ...\ngit rebase --continue\n# or git rebase --skip\n# git rebase --abort\n\nNeed mention merge conflict: git add, git commit. rebase conflict repeat across commits.\n\nNeed ensure Korean no hanja. Words like \"원본\" Korean ok. \"순서\" ok. \"이력\" ok? Korean. \"커밋\" English loan allowed? It's Korean loanword in hangul, okay? The rule says English terms, abbreviations, code okay. Korean loan words in Hangul? likely okay. \"브랜치\" ok. \"머지\"? maybe use English merge/rebase to avoid non-Korean? Korean text can include English terms. Need maybe avoid hanja. Check final text for CJK chars. None.\n\nNeed mention \"강제 푸시\" \"force-with-lease\".\n\nPotential issue: user's request says \"한국어로\". Answer in Korean. Need final only. No hanja. Good.\n\nLet's draft:\n\n# git rebase vs merge\n\n두 기능 모두 브랜치 변경을 다른 브랜치에 가져오지만 목적과 결과 기록이 다릅니다.\n\n## merge\n- 예: feature에 main 변경 포함\ngit checkout feature\ngit merge main\n또는 feature를 main에 합침:\ngit checkout main\ngit merge feature\n\n결과: merge commit 생성 가능. 기록은 실제 병합 발생 순서대로 남아 비 linear graph. 되돌리기 쉬움.\n\n장점: 안전, 원본 커밋 보존, 협업에 유리.\n단점: 기록에 병합 커밋이 많아짐.\n\n## rebase\n- feature를 최신 main 위에 올림\ngit checkout feature\ngit rebase main\n\n내부: main 기준점에 feature 커밋을 복사해 붙이는 개념. 기존 커밋 해시 바뀌므로 shared branch 재작성 위험.\ngit rebase -i main (reorder, squash, edit)\ngit rebase --abort\ngit rebase --continue\n\nconflict:\nedit files\ngit add <file>\ngit rebase --continue\n\npush after rebase personal branch:\ngit push --force-with-lease origin feature\n\n장점: linear history, review easier.\n단점: 커밋 해시 변경, shared history rewrite risk.\n\n## 예시 시나리오\nmain A-B-C\nfeature A-B-D-E\n\nmerge: feature merge main -> F, graph:\nD-E\n/ \nA-B-C-F\n? Actually after git merge main on feature: feature had D-E, main C. Merge creates F with parents E and C. graph: A-B-C-F? E branch: A-B-D-E-F, C-F. Good.\n\nrebase: D' E' on top of C.\n\nNeed diagrams with English characters. Good.\n\nNeed no hanja. Words like \"원본\", \"되돌리기\", \"위험\". ok.\n\nNeed mention \"pull\":\ngit pull --rebase\nvs\ngit pull\n\nCould mention. Need answer with command examples. Need maybe mention \"merge --no-ff\":\ngit checkout main\ngit merge --no-ff feature\n\nUse Korean terms no hanja. Check text for CJK: \"A\", \"B\", \"C\", \"D\", \"E\", \"F\" Latin. \"git\" ok. \"feature\", \"main\" English. Markdown ok.\n\nNeed ensure no non-Korean non-English words besides English? \"linear\" maybe English adjective, okay. \"linear한\"? Korean + English maybe okay but to avoid? Korean: \"직선적인 기록\". Good. \"linear history\" can write \"직선형 기록\". Good.\n\nPotential issue: \"rebase\" is English term allowed. Need no Hanja in terms. \"merge\" allowed.\n\nNeed final robust. Also maybe include \"rebase interactive\" command. Need examples with commands. Could include \"git branch --no-merged\"? Not necessary.\n\nLet's craft final with headings. Ensure no Chinese chars. Use Korean only except English code. Need not use parentheses for Hanja. Avoid \"예: 인(仁)\". No issue. Need maybe avoid \"원본\"? Korean. Fine.\n\nCheck for any Chinese characters: \"원본\" no, \"병합\" no, \"기록\" no, \"브랜치\" no, \"커밋\" no, \"머지\" maybe loan but okay. No CJK. \n\nPotential Korean: \"되감기\"? \"rebase\" is not \"되감기\"? Use English term. Fine.\n\nLet's final. Need be helpful. Include summary table? Markdown table English terms okay. No hanja. Good.\n",
+    "han_answer": 0,
+    "han_thinking": 1,
+    "han_gloss": 0,
+    "han_inline": 0,
+    "paren_repeat": 0,
+    "alt_reading": 0,
+    "alt_latin": 0,
+    "other_scripts": {},
+    "tokens": 3035,
+    "tok_per_s": 57.6,
+    "examples_answer": [],
+    "examples_thinking": [
+     ". Avoid \"예: 인(仁)\". No issue. "
+    ],
+    "stop": "end_turn",
+    "headers": {},
+    "expected": [
+     "git rebase",
+     "git merge"
+    ],
+    "ok": true
+   },
+   {
+    "id": "ko_http",
+    "question": "HTTP 상태 코드 404와 500의 차이를 설명하고, curl로 확인하는 명령을 알려줘.",
+    "answer": "HTTP 상태 코드 404와 500의 차이는 다음과 같습니다.\n\n## 404 Not Found\n- 요청한 URL이나 자원이 서버에 없다는 의미입니다.\n- 주로 클라이언트가 잘못된 경로를 요청했을 때 발생합니다.\n- 예: 존재하지 않는 페이지 URL을 입력했을 때\n\n## 500 Internal Server Error\n- 서버 내부에서 요청을 처리하는 중 오류가 발생했다는 의미입니다.\n- URL은 존재할 수 있지만 서버 코드, 데이터베이스, 설정, 파일 권한 등에서 문제가 생긴 경우가 많습니다.\n- 예: PHP, Python, Java, Node.js 서버가 실행 중 예외가 발생했을 때\n\n## curl로 확인하는 명령\n\n### 응답 헤더만 간단히 보기\n```bash\ncurl -I https://example.com\n```\n\n### 상태 코드만 보기\n```bash\ncurl -I https://example.com -o /dev/null -w \"%{http_code}\\n\"\n```\n\n### 요청 헤더와 응답 헤더 모두 보기\n```bash\ncurl -v https://example.com\n```\n\n### 응답 본문을 포함해 보기\n```bash\ncurl -i https://example.com\n```\n\n### POST 요청으로 확인\n```bash\ncurl -X POST https://example.com -v\n```\n\n### 로컬 서버에서 확인\n```bash\ncurl -I http://localhost:8080/path\n```\n\n### 404 확인 예시\n```bash\ncurl -I https://example.com/does-not-exist -o /dev/null -w \"%{http_code}\\n\"\n```\n\n### 500 확인 예시\n```bash\ncurl -I http://localhost:8080/error -o /dev/null -w \"%{http_code}\\n\"\n```\n\n실제로는 `example.com` 대신 확인할 도메인이나 경로를 넣으면 됩니다.",
+    "thinking": "We need answer in Korean. Need explain difference between HTTP 404 and 500 and curl commands. Also obey no hanja. We need think? Final concise but detailed. Ensure no Chinese characters. Use Korean only. Include curl examples maybe -I, -i, -v. Mention 404 Not Found client/resource issue, 500 Internal Server Error server issue. Also curl exit codes? Maybe -w. Need no hanja. English terms allowed. Markdown ok.\n",
+    "han_answer": 0,
+    "han_thinking": 0,
+    "han_gloss": 0,
+    "han_inline": 0,
+    "paren_repeat": 0,
+    "alt_reading": 0,
+    "alt_latin": 0,
+    "other_scripts": {},
+    "tokens": 504,
+    "tok_per_s": 28.8,
+    "examples_answer": [],
+    "examples_thinking": [],
+    "stop": "end_turn",
+    "headers": {},
+    "expected": [
+     "curl",
+     "404",
+     "500"
+    ],
+    "ok": true
+   }
+  ],
+  "route": "messages",
+  "system_prompt": null
+ }
+}
