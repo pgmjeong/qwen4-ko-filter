@@ -227,6 +227,13 @@ DGX Spark, A 병합 팩, `--parallel 2`, 넓은 질문 23개 × 3회(한자가 �
 - 이 모델은 코딩 과제에서 생각 구간만 4,500 ~ 13,000토큰을 씁니다. 컨텍스트 8192로는 모자라서 32768, `max_tokens` 16000으로 쟀습니다.
 - 자세한 결과는 [basalt/RESULTS-basalt-coding.md](basalt/RESULTS-basalt-coding.md), 시험 지시서는 [HANDOFF-basalt-coding.md](HANDOFF-basalt-coding.md)입니다.
 
+**일본어·중국어 낱말 섞임 (S8, S9).** 실제 사용에서 `常に`, `nào` 같은 낱말이 드물게 섞여, 이를 막는 줄을 더한 S8과 예시까지 넣은 S9를 S6과 비교했습니다. 긴 시스템 프롬프트, 도구 4개, 300 ~ 640줄 코드를 넘기는 여러 턴 대화(18개 × 4회)와 코딩 과제, 넓은 질문으로 쟀습니다.
+
+- **S6을 그대로 씁니다.** 실제 사용 재현에서 섞인 답변이 S6 3/72, S8 4/72, S9 2/72로 차이가 없었습니다.
+- 섞임은 모델이 도구를 부르기 직전에 쓰는 짧은 문장("…를 先看하겠습니다")에 몰려 있었습니다.
+- S8은 넓은 질문의 한자를 줄였지만(25 → 4자) 코드 주석에 새 섞임을 만들었고, S9는 영어 용어와 코딩 품질을 떨어뜨렸습니다.
+- 자세한 결과는 [basalt/RESULTS-basalt-sysprompt-s8.md](basalt/RESULTS-basalt-sysprompt-s8.md), 시험 지시서는 [HANDOFF-basalt-sysprompt-s8.md](HANDOFF-basalt-sysprompt-s8.md)입니다.
+
 `basalt/run_basalt_ko.py`와 `run-basalt-ko.bat`은 이 방식(`KO_MODE=system`)이 기본입니다. 금지 목록 방식은 `KO_MODE=bias`입니다. 자세한 결과는 [basalt/RESULTS-basalt-sysprompt.md](basalt/RESULTS-basalt-sysprompt.md), 시험 지시서는 [HANDOFF-basalt-sysprompt.md](HANDOFF-basalt-sysprompt.md)입니다.
 
 ### 윈도우 배치 파일에 넣는 예
