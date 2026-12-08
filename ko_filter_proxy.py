@@ -523,7 +523,8 @@ class Proxy(BaseHTTPRequestHandler):
         if path == "/v1/messages":
             cur = obj.get("system")
             if isinstance(cur, list):
-                obj["system"] = cur + [{"type": "text", "text": text}]
+                # Basalt 는 system 블록을 구분자 없이 이어 붙인다. 앞 블록 끝 줄(예: 작업 디렉터리)에 붙지 않게 빈 줄을 둔다.
+                obj["system"] = cur + [{"type": "text", "text": "\n\n" + text}]
             elif isinstance(cur, str) and cur.strip():
                 obj["system"] = cur.rstrip() + "\n\n" + text
             else:
@@ -544,7 +545,8 @@ class Proxy(BaseHTTPRequestHandler):
                 m = dict(msgs[last])
                 c = m.get("content")
                 if isinstance(c, list):
-                    m["content"] = c + [{"type": "text", "text": text}]
+                    # 위 /v1/messages 와 같은 까닭으로 빈 줄을 둔다.
+                    m["content"] = c + [{"type": "text", "text": "\n\n" + text}]
                 elif isinstance(c, str) and c.strip():
                     m["content"] = c.rstrip() + "\n\n" + text
                 else:
